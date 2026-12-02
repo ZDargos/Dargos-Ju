@@ -9,6 +9,8 @@
 //   source "human" are native-speaker recordings that replaced the neural audio: never overwritten.
 // - Dialogue ("A: ... B: ...") uses a different voice for each speaker.
 // - Prints "more" when --limit stopped it early, so the workflow can commit and continue.
+// - Stays within a monthly character budget (AUDIO_MONTHLY_BUDGET, default 400,000; the free tier
+//   allows 500,000), counted in data/audio-usage.json, and stops when the next file would pass it.
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -18,6 +20,9 @@ import { toSapi } from '../src/lib/pinyin.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const manifestPath = join(root, 'data', 'audio-manifest.json');
+// Characters sent to Azure per month (UTC), so runs stop before the free tier's 500,000 a month.
+const usagePath = join(root, 'data', 'audio-usage.json');
+const BUDGET = Number(process.env.AUDIO_MONTHLY_BUDGET) || 400_000;
 
 /** Voices per language: speaker A (and plain sentences), speaker B. Changing these remakes all neural audio. */
 const VOICES: Record<AudioLang, { locale: string; a: string; b: string }> = {
@@ -112,6 +117,17 @@ function ssml(lang: AudioLang, text: string, py?: string): string {
   return `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="${v.locale}">${body}</speak>`;
 }
 
+/**
+ * Characters Azure bills for: every character spoken, Chinese/Japanese/Korean ones counted twice,
+ * plus the reading in a <phoneme> tag. Counted on the generous side so the budget is never passed.
+ */
+function billable(lang: AudioLang, text: string, py?: string): number {
+  const t = text.trim();
+  const cjk = (t.match(/[\u2e80-\u9fff\uf900-\ufaff\uff00-\uffef\u3000-\u303f]/g) ?? []).length;
+  const sapi = py && lang === 'zh' ? toSapi(py) : null;
+  return t.length + cjk + (sapi ? sapi.length + 40 : 0);
+}
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function synthesize(lang: AudioLang, text: string, py?: string): Promise<Buffer> {
@@ -142,7 +158,7 @@ function saveManifest() {
   writeFileSync(manifestPath, JSON.stringify(sorted, null, 1) + '\n');
 }
 
-console.log(`${wanted.size} sentences need audio; ${todo.length} missing or outdated.`);
+console.log(`${wanted.size} sentences need audio; ${todo.length} missing or outdated (about ${todo.reduce((n, [, w]) => n + billable(w.lang, w.text, w.py), 0).toLocaleString('en')} billable characters).`);
 if (process.argv.includes('--dry-run')) {
   const dialogue = [...wanted.values()].find((w) => /^A[:：]/.test(w.text));
   if (dialogue) console.log(ssml(dialogue.lang, dialogue.text));
@@ -152,9 +168,20 @@ if (todo.length && (!key || !region)) {
   console.log('AZURE_SPEECH_KEY / AZURE_SPEECH_REGION not set; skipping. The app falls back to device speech.');
   process.exit(0);
 }
+const usage: Record<string, number> = existsSync(usagePath) ? JSON.parse(readFileSync(usagePath, 'utf8')) : {};
+const month = new Date().toISOString().slice(0, 7);
 let made = 0;
+let overBudget = false;
 for (const [k, w] of todo) {
   if (made >= limit) break;
+  const cost = billable(w.lang, w.text, w.py);
+  if ((usage[month] ?? 0) + cost > BUDGET) {
+    overBudget = true;
+    break;
+  }
+  // Counted before the request, so a failed request still counts against the budget.
+  usage[month] = (usage[month] ?? 0) + cost;
+  writeFileSync(usagePath, JSON.stringify(usage, null, 1) + '\n');
   const audio = await synthesize(w.lang, w.text, w.py);
   mkdirSync(dirname(fileOf(w.lang, k)), { recursive: true });
   writeFileSync(fileOf(w.lang, k), audio);
@@ -167,5 +194,6 @@ for (const [k, w] of todo) {
   await sleep(GAP_MS);
 }
 saveManifest();
-console.log(`Made ${made} audio files.`);
-if (made < todo.length) console.log('more');
+console.log(`Made ${made} audio files; ${(usage[month] ?? 0).toLocaleString('en')} of ${BUDGET.toLocaleString('en')} characters used this month.`);
+if (overBudget) console.log(`Stopped: this month's budget is used up. The rest is made next month; the app uses device speech until then.`);
+else if (made < todo.length) console.log('more');

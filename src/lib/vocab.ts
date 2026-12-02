@@ -13,6 +13,8 @@ import type { LearnLang } from './learn';
 import type { Sentence } from '../types';
 import { getState } from './store';
 import { shortGloss } from './vocabGame';
+import { HSK_BASE, isHskLevel } from './hsk';
+import { levelIn } from './levels';
 
 export type WordKind = 'words' | 'chars' | 'both';
 
@@ -49,14 +51,15 @@ function allItems(content: Content, lang: LearnLang): VocabItem[] {
   const hit = byLang.get(lang);
   if (hit) return hit;
   const items = new Map<string, VocabItem>();
-  const add = (text: string, level: number, isWord: boolean, s: Sentence, py: string, gloss: string) => {
+  const add = (text: string, level: number, isWord: boolean, s: Sentence | undefined, py: string, gloss: string) => {
     const id = WORD_PREFIX + text;
     const cur = items.get(id);
     if (cur) {
-      items.set(id, { ...cur, isWord: cur.isWord || isWord, ...(level < cur.level ? { level, exampleId: s.id } : {}) });
+      items.set(id, { ...cur, isWord: cur.isWord || isWord, ...(level < cur.level && s ? { level, exampleId: s.id } : {}) });
       return;
     }
-    items.set(id, { id, text, lang, level, py, gloss, isWord, isChar: lang === 'zh' && [...text].length === 1, exampleId: s.id, ...(lang === 'zh' && content.readings[text] ? { pys: content.readings[text] } : {}) });
+    const exampleId = s?.id ?? content.wordIndex.get(text)?.[0];
+    items.set(id, { id, text, lang, level, py, gloss, isWord, isChar: lang === 'zh' && [...text].length === 1, ...(exampleId ? { exampleId } : {}), ...(lang === 'zh' && content.readings[text] ? { pys: content.readings[text] } : {}) });
   };
   for (const s of content.sentences) {
     if (lang === 'zh') {
@@ -80,12 +83,27 @@ function allItems(content: Content, lang: LearnLang): VocabItem[] {
       }
     }
   }
+  // HSK words and characters that no sentence uses (once the HSK lists are loaded).
+  if (lang === 'zh' && content.hsk) {
+    for (const [w, [level]] of Object.entries(content.hsk.words)) {
+      const e = content.lexicon[w];
+      if (e?.en) add(w, HSK_BASE + level, true, undefined, e.py, e.en);
+    }
+    for (const [c, [level]] of Object.entries(content.hsk.chars)) {
+      const e = content.lexicon[c];
+      if (e?.en) add(c, HSK_BASE + level, false, undefined, e.py, e.en);
+    }
+  }
   const list = [...items.values()];
   byLang.set(lang, list);
   return list;
 }
 
-/** The vocabulary for the selected levels, without duplicates. Characters exist only in Chinese mode. */
+/**
+ * The vocabulary for the selected levels, without duplicates. Characters exist only in Chinese mode.
+ * Mandarin Blueprint levels: the words of their sentences. HSK levels in Chinese mode: the HSK word
+ * and character lists themselves. HSK levels in English mode: the words of the sentences at those levels.
+ */
 export function vocabFor(content: Content, lang: LearnLang, levels: number[], kind: WordKind = 'both'): VocabItem[] {
   const set = new Set(levels);
   // Which selected level uses each item first, and whether it's used as a word there or only
@@ -97,15 +115,20 @@ export function vocabFor(content: Content, lang: LearnLang, levels: number[], ki
     if (!firstLevel.has(id) || level < firstLevel.get(id)!) firstLevel.set(id, level);
     if (word) asWord.add(id);
   };
-  for (const s of content.sentences) {
-    if (!set.has(s.level)) continue;
-    if (lang === 'zh') {
-      for (const w of s.tokens.filter(isHanWord)) {
-        note(w, s.level, true);
-        if ([...w].length > 1) for (const c of w) note(c, s.level, false);
-      }
-    } else for (const tok of s.enTokens.filter(isEnglishWord)) note(content.enLemma[tok.toLowerCase()] ?? tok.toLowerCase(), s.level, true);
-  }
+  if (lang === 'zh' && levels.some(isHskLevel)) {
+    for (const [w, [level]] of Object.entries(content.hsk?.words ?? {})) if (set.has(HSK_BASE + level)) note(w, HSK_BASE + level, true);
+    for (const [c, [level]] of Object.entries(content.hsk?.chars ?? {})) if (set.has(HSK_BASE + level)) note(c, HSK_BASE + level, false);
+  } else
+    for (const s of content.sentences) {
+      const level = levelIn(s, set);
+      if (level === undefined) continue;
+      if (lang === 'zh') {
+        for (const w of s.tokens.filter(isHanWord)) {
+          note(w, level, true);
+          if ([...w].length > 1) for (const c of w) note(c, level, false);
+        }
+      } else for (const tok of s.enTokens.filter(isEnglishWord)) note(content.enLemma[tok.toLowerCase()] ?? tok.toLowerCase(), level, true);
+    }
   return allItems(content, lang)
     .filter((v) => firstLevel.has(v.id))
     .filter((v) => lang === 'en' || kind === 'both' || (kind === 'chars' ? v.isChar : asWord.has(v.id)))

@@ -9,6 +9,7 @@ on:
     branches: [main]
     paths:
       - 'data/sentences/**'
+      - 'data/passages/**'
       - 'data/english-corrections.json'
       - 'scripts/make-audio.ts'
       - 'src/lib/audioKey.ts'

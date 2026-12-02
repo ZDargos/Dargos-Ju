@@ -7,7 +7,30 @@ import built from '../generated/sentences.json';
 import { supabase } from './supabase';
 import { wordsOf } from './segmenter';
 import { cleanEnglish, isEnglishWord, tokenizeEnglish } from './english';
+import { gradeTokens, HSK_BASE, type HskLevel } from './hsk';
+import type { Passage } from './passages';
 import type { LexEntry, Level, Sentence } from '../types';
+
+/** HSK word lists (src/generated/hsk.json): word → [level, pinyin, short meaning]. */
+export interface HskData {
+  words: Record<string, [number, string, string]>;
+  chars: Record<string, [number, string, string]>;
+  readings: Record<string, string[]>;
+}
+
+interface PassageData {
+  passages: Passage[];
+  lexicon: Record<string, LexEntry>;
+  enLexicon: Record<string, LexEntry>;
+  enLemma: Record<string, string>;
+}
+
+interface Extras {
+  hsk: HskData | null;
+  hskLevels: Map<string, { level: HskLevel }> | null;
+  hskCharLevels: Map<string, { level: HskLevel }> | null;
+  passages: PassageData | null;
+}
 
 interface Remote {
   custom: {
@@ -40,17 +63,36 @@ export interface Content {
   enProper: Set<string>;
   /** English dictionary form → ids of sentences containing it. */
   enWordIndex: Map<string, string[]>;
+  /** HSK word lists, once loaded (loadExtras). */
+  hsk: HskData | null;
+  /** Reading passages, once loaded (loadExtras). */
+  passages: Passage[] | null;
 }
 
 const CACHE_KEY = 'dj:content';
 const listeners = new Set<() => void>();
 let remote: Remote = { custom: [], overrides: [] };
+let extras: Extras = { hsk: null, hskLevels: null, hskCharLevels: null, passages: null };
 let content = assemble(remote);
 
 function assemble(r: Remote): Content {
-  const lexicon: Record<string, LexEntry> = { ...(built.lexicon as Record<string, LexEntry>) };
-  const enLexicon: Record<string, LexEntry> = { ...(built.enLexicon as Record<string, LexEntry>) };
-  const enLemma = built.enLemma as Record<string, string>;
+  // Built-in words win; HSK and passage words fill in the rest once loaded.
+  const lexicon: Record<string, LexEntry> = {};
+  const enLexicon: Record<string, LexEntry> = {};
+  const readings: Record<string, string[]> = {};
+  if (extras.hsk) {
+    for (const [w, [, py, en]] of Object.entries(extras.hsk.chars)) if (en) lexicon[w] = { py, en };
+    for (const [w, [, py, en]] of Object.entries(extras.hsk.words)) if (en) lexicon[w] = { py, en };
+    Object.assign(readings, extras.hsk.readings);
+  }
+  if (extras.passages) {
+    Object.assign(lexicon, extras.passages.lexicon);
+    Object.assign(enLexicon, extras.passages.enLexicon);
+  }
+  Object.assign(lexicon, built.lexicon as Record<string, LexEntry>);
+  Object.assign(enLexicon, built.enLexicon as Record<string, LexEntry>);
+  Object.assign(readings, built.readings ?? {});
+  const enLemma = { ...(extras.passages?.enLemma ?? {}), ...(built.enLemma as Record<string, string>) };
   const overrides = new Map(r.overrides.map((o) => [o.sentence_id, o]));
   const sentences: Sentence[] = [];
   for (const s of built.sentences as Sentence[]) {
@@ -61,13 +103,17 @@ function assemble(r: Remote): Content {
   for (const c of r.custom) {
     const o = overrides.get(c.id);
     const enClean = c.en_clean || cleanEnglish(c.en);
-    sentences.push({ id: c.id, level: c.level, zh: c.zh, en: c.en, tokens: o?.tokens ?? c.tokens, enClean, enTokens: tokenizeEnglish(enClean), custom: true });
+    const tokens = o?.tokens ?? c.tokens;
+    const hsk = extras.hskLevels ? gradeTokens(tokens, extras.hskLevels, extras.hskCharLevels ?? undefined) : 0;
+    sentences.push({ id: c.id, level: c.level, zh: c.zh, en: c.en, tokens, enClean, enTokens: tokenizeEnglish(enClean), hsk, custom: true });
     Object.assign(lexicon, c.lex, o?.lex);
     Object.assign(enLexicon, c.en_lex);
   }
 
+  // Mandarin Blueprint levels (the CSV levels); HSK levels are listed by lib/levels.ts.
   const levelMap = new Map<number, Level>();
   for (const s of sentences) {
+    if (s.level >= HSK_BASE) continue;
     const l = levelMap.get(s.level) ?? { level: s.level, name: `Level ${s.level}`, count: 0 };
     l.count++;
     levelMap.set(s.level, l);
@@ -95,12 +141,14 @@ function assemble(r: Remote): Content {
     byId: new Map(sentences.map((s) => [s.id, s])),
     levels,
     lexicon,
-    readings: (built.readings ?? {}) as Record<string, string[]>,
+    readings,
     wordIndex,
     enLexicon,
     enLemma,
     enProper: new Set(built.enProper as string[]),
     enWordIndex,
+    hsk: extras.hsk,
+    passages: extras.passages?.passages ?? null,
   };
 }
 
@@ -142,6 +190,28 @@ export async function refreshRemoteContent() {
   const next: Remote = { custom: c.data ?? [], overrides: o.data ?? [] };
   publish(next);
   set(CACHE_KEY, next).catch(() => undefined);
+}
+
+const toLevels = (rec: Record<string, [number, string, string]>) => new Map(Object.entries(rec).map(([w, [level]]) => [w, { level: level as HskLevel }]));
+
+let extrasLoad: Promise<void> | null = null;
+
+/**
+ * Loads the HSK word lists and the reading passages (separate files, so the first screen doesn't
+ * wait for them) and adds their words to the content. Safe to call more than once.
+ */
+export function loadExtras(): Promise<void> {
+  extrasLoad ??= Promise.all([import('../generated/hsk.json'), import('../generated/passages.json')])
+    .then(([h, p]) => {
+      const hsk = h.default as unknown as HskData;
+      extras = { hsk, hskLevels: toLevels(hsk.words), hskCharLevels: toLevels(hsk.chars), passages: p.default as unknown as PassageData };
+      publish(remote);
+    })
+    .catch((e) => {
+      extrasLoad = null;
+      throw e;
+    });
+  return extrasLoad;
 }
 
 export const builtInSentenceIds = new Set((built.sentences as Sentence[]).map((s) => s.id));

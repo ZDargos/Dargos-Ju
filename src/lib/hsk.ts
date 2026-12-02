@@ -16,6 +16,13 @@ export interface HskWord {
   pos: string;
 }
 
+/**
+ * App level numbers for HSK levels: HSK n is level HSK_BASE + n (1001 … 1007), so HSK levels never
+ * collide with Mandarin Blueprint levels (the CSV levels) in settings, matches and card decks.
+ */
+export const HSK_BASE = 1000;
+export const isHskLevel = (level: number) => level > HSK_BASE;
+
 const BANDS: Record<string, HskLevel> = { 一级: 1, 二级: 2, 三级: 3, 四级: 4, 五级: 5, 六级: 6, '七-九级': 7 };
 
 /**
@@ -87,3 +94,13 @@ export function hskLevelOf(word: string, levels: Map<string, { level: HskLevel }
 
 /** Display name of an HSK level: "HSK 3", or "HSK 7–9" for the advanced band. */
 export const hskLabel = (level: number) => (level >= 7 ? 'HSK 7–9' : `HSK ${level}`);
+
+/** A sentence's HSK level: the hardest of its Chinese words (0 if none is graded). */
+export function gradeTokens(tokens: string[], levels: Map<string, { level: HskLevel }>, chars?: Map<string, { level: HskLevel }>): number {
+  let max = 0;
+  for (const t of tokens) {
+    if (!/^\p{Script=Han}+$/u.test(t)) continue;
+    max = Math.max(max, hskLevelOf(t, levels, chars) ?? 0);
+  }
+  return max;
+}

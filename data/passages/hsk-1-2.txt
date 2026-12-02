@@ -1,0 +1,17 @@
+// HSK 1–2 passages: HSK 1 words, with the emphasis on HSK 2 words in context.
+// Format: "# 中文标题 | English title", then one "Chinese | English" line per sentence; a blank line starts a new paragraph.
+
+# 我的爱好 | My hobby
+我从小就喜欢运动。 | I've loved sports since I was little.
+我最喜欢的运动是跑步。 | My favorite is running.
+
+我每天早上六点起床，出门跑步。 | Every morning I get up at six and go out for a run.
+我家离学校不远，我经常跑到学校门口，再走路回来。 | My home isn't far from the school, so I often run to the school gate and walk back.
+跑步的时候，我觉得身体很舒服。 | When I run, my body feels great.
+有时候下雨，我就在家里休息。 | Sometimes it rains, and then I rest at home.
+虽然跑步有点儿累，但是很有意思。 | Running is a bit tiring, but it's a lot of fun.
+
+上个星期，我和一个朋友一起跑了一个小时。 | Last week, a friend and I ran together for an hour.
+他跑得比我快，我跑得很慢。 | He ran faster than me, and I was very slow.
+他笑着说："没关系，你已经跑得很好了！" | He smiled and said, "That's OK, you already run really well!"
+我希望明年能跑得快一点儿。 | I hope I can run a little faster next year.

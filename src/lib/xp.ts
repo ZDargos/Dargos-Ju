@@ -9,6 +9,7 @@
 // - Answers given faster than anyone could read earn nothing, so tapping through doesn't pay.
 // - A streak day means the daily goal was reached. The streak bonus grows 10% a day and maxes out
 //   at +60% on day 7; missing a day resets it.
+// - Reading passages earn XP once each (per mode), on the day they're first finished.
 // - Voice lines earn XP only while they stay live, and that XP doesn't count toward daily goals,
 //   since a recording voted down later would otherwise rewrite past days.
 
@@ -24,6 +25,8 @@ export const XP_RULES = {
   vsMatch: 20,
   vsWin: 30,
   voice: 10,
+  /** Finishing a reading passage for the first time. */
+  passage: 15,
   challenge: 30,
   sweep: 50,
 } as const;
@@ -109,9 +112,11 @@ export interface DayStats {
   vsWins: number;
   /** Speed round answers: right minus wrong. */
   speedNet: number;
+  /** Reading passages finished for the first time. */
+  passages: number;
 }
 
-const emptyDay = (): DayStats => ({ cards: 0, newCards: 0, extraCards: 0, gameRight: 0, rightByGame: {}, gamesPlayed: new Set(), bestRun: 0, vsMatches: 0, vsWins: 0, speedNet: 0 });
+const emptyDay = (): DayStats => ({ cards: 0, newCards: 0, extraCards: 0, gameRight: 0, rightByGame: {}, gamesPlayed: new Set(), bestRun: 0, vsMatches: 0, vsWins: 0, speedNet: 0, passages: 0 });
 
 /** A finished vs match, for XP. */
 export interface VsResult {
@@ -120,7 +125,7 @@ export interface VsResult {
   win: boolean;
 }
 
-function dailyStats(logs: ReviewLog[], rounds: GameRound[], vs: VsResult[]): Map<string, DayStats> {
+function dailyStats(logs: ReviewLog[], rounds: GameRound[], vs: VsResult[], reads: string[] = []): Map<string, DayStats> {
   const days = new Map<string, DayStats>();
   const get = (day: string) => {
     let d = days.get(day);
@@ -161,12 +166,13 @@ function dailyStats(logs: ReviewLog[], rounds: GameRound[], vs: VsResult[]): Map
     d.vsMatches++;
     if (m.win) d.vsWins++;
   }
+  for (const at of reads) get(dayKey(at)).passages++;
   return days;
 }
 
 const activityXp = (d: DayStats) =>
   Math.max(0, d.speedNet) * XP_RULES.speedPoint +
-  d.cards * XP_RULES.card + d.extraCards * XP_RULES.extraCard + d.gameRight * XP_RULES.gameRight + d.vsMatches * XP_RULES.vsMatch + d.vsWins * XP_RULES.vsWin;
+  d.cards * XP_RULES.card + d.extraCards * XP_RULES.extraCard + d.gameRight * XP_RULES.gameRight + d.vsMatches * XP_RULES.vsMatch + d.vsWins * XP_RULES.vsWin + d.passages * XP_RULES.passage;
 
 // ---------- Daily challenges ----------
 
@@ -270,11 +276,13 @@ export interface XpInput {
   /** How many of your voice recordings are live. */
   liveVoices: number;
   goalHistory: GoalChange[] | undefined;
+  /** When each reading passage was first finished (settings.readPassages). */
+  reads?: string[];
   now?: number;
 }
 
-export function computeXp({ logs, rounds, vs, liveVoices, goalHistory, now = Date.now() }: XpInput): XpSummary {
-  const stats = dailyStats(logs, rounds, vs);
+export function computeXp({ logs, rounds, vs, liveVoices, goalHistory, reads = [], now = Date.now() }: XpInput): XpSummary {
+  const stats = dailyStats(logs, rounds, vs, reads);
   const today = dayKey(now);
   const firstDay = [...stats.keys()].sort()[0] ?? today;
   const days: DaySummary[] = [];

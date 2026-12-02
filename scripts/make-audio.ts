@@ -1,4 +1,4 @@
-// Makes natural-sounding audio for every sentence with Azure neural voices (free tier), so the app
+// Makes natural-sounding audio for every sentence and reading passage with Azure neural voices (free tier), so the app
 // doesn't depend on each phone's text-to-speech. Run after `npm run sentences`:
 //   AZURE_SPEECH_KEY=... AZURE_SPEECH_REGION=eastus node scripts/make-audio.ts [--limit 120]
 // The GitHub workflow .github/workflows/audio.yml runs it whenever sentences change.
@@ -58,6 +58,16 @@ for (const s of sentences) {
   want('en', s.enClean);
 }
 for (const [lang, text] of Object.entries(SAMPLE_SENTENCES) as [AudioLang, string][]) want(lang, text);
+// Reading passages: every sentence (and title) in both languages, played one by one by Listen.
+const passagesPath = join(root, 'src', 'generated', 'passages.json');
+if (existsSync(passagesPath)) {
+  const { passages } = JSON.parse(readFileSync(passagesPath, 'utf8')) as { passages: { title: { zh: string; en: string }; paragraphs: { zh: string; en: string }[][] }[] };
+  for (const p of passages)
+    for (const l of [p.title, ...p.paragraphs.flat()]) {
+      want('zh', l.zh);
+      want('en', l.en);
+    }
+}
 // Words and characters for word study (src/lib/vocab.ts): every Chinese word and character in the
 // sentences, said with its dictionary reading, and every English dictionary form.
 for (const [w, e] of Object.entries(lexicon)) want('zh', w, e.py);

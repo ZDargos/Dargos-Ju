@@ -6,8 +6,10 @@ import { fullDeckProgress, studyCounts } from '../lib/srs';
 import { studyUnits } from '../lib/studyUnits';
 import { useMyWords } from '../lib/myWords';
 import MyWords from '../components/MyWords';
+import ReadingList from '../components/ReadingList';
 import { langParams, useT } from '../i18n';
-import LevelPicker from '../components/LevelPicker';
+import LevelSelect from '../components/LevelSelect';
+import { selectedLevels } from '../lib/levels';
 import InstallHint from '../components/InstallHint';
 import { IconMic } from '../components/IconsExtra';
 import { useVoices, voiceProgress } from '../lib/voices';
@@ -23,9 +25,10 @@ export default function Study() {
   const navigate = useNavigate();
   const names = langParams(settings.learning);
 
-  const levels = settings.studyLevels.filter((l) => content.levels.some((x) => x.level === l));
+  const levels = selectedLevels(content, settings, 'study');
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const words = settings.studyDeck === 'words';
+  const reading = settings.studyDeck === 'reading';
   const wordKind = settings.learning === 'zh' ? settings.wordKind ?? 'both' : 'words';
   const myWords = useMyWords();
   const units = useMemo(
@@ -77,16 +80,17 @@ export default function Study() {
       <InstallHint />
 
       <div className="card">
-        <LevelPicker levels={content.levels} selected={levels} onChange={(studyLevels) => updateSettings({ studyLevels })} />
+        <LevelSelect which="study" />
       </div>
 
-      <div className="section-title">{t('Cards')}</div>
+      <div className="section-title">{t('Study')}</div>
       <div className="card">
         <div className="segmented" role="group" aria-label={t('What to study')} style={{ marginBottom: 10 }}>
           {(
             [
               ['sentences', t('Sentences')],
               ['words', t('Words')],
+              ['reading', t('Reading')],
             ] as const
           ).map(([v, label]) => (
             <button key={v} className={(settings.studyDeck ?? 'sentences') === v ? 'on' : ''} aria-pressed={(settings.studyDeck ?? 'sentences') === v} onClick={() => updateSettings({ studyDeck: v })}>
@@ -94,6 +98,7 @@ export default function Study() {
             </button>
           ))}
         </div>
+        {!reading && (<>
         {words && settings.learning === 'zh' && (
           <div className="segmented" role="group" aria-label={t('Words or characters')} style={{ marginBottom: 10 }}>
             {(
@@ -128,8 +133,12 @@ export default function Study() {
             ? t('Reading shows a {target} word and you give its meaning. Producing shows the meaning and you say the {target} word.', names)
             : t('Reading shows {target} and you translate it. Producing shows {native} and you say or write the {target}.', names)}
         </p>
+        </>)}
       </div>
 
+      {reading && <ReadingList />}
+
+      {!reading && (<>
       {words && <MyWords />}
 
       <div className="card" style={{ marginTop: 12, paddingTop: 4, paddingBottom: 4 }}>
@@ -191,6 +200,7 @@ export default function Study() {
           <p className="small muted center">{t("You've reached today's limit of {n} new cards. You can raise it in Settings.", { n: newLimit })}</p>
         )}
       </div>
+      </>)}
 
       <Link to="/voice" className="card voice-card">
         <span className="voice-icon"><IconMic /></span>

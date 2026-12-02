@@ -55,6 +55,17 @@ export function project(s: Sentence, lang: LearnLang): LearnSentence {
     : { id: s.id, level: s.level, lang, target: s.zh, native: s.en, tokens: mergeLabels(s.tokens), source: s };
 }
 
+/** A line of a reading passage seen from the learner's side (target = the language being learned). */
+export interface LearnLine {
+  target: string;
+  native: string;
+  tokens: string[];
+}
+
+export function projectLine(l: { zh: string; en: string; tokens: string[]; enTokens: string[] }, lang: LearnLang): LearnLine {
+  return lang === 'en' ? { target: l.en, native: l.zh, tokens: l.enTokens } : { target: l.zh, native: l.en, tokens: l.tokens };
+}
+
 export interface LangOps {
   lang: LearnLang;
   /** A vocabulary word that is tracked for difficulty and can be swapped in games. */

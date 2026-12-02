@@ -46,6 +46,8 @@ export function useXp(): XpSummary {
   const logs = useStore((s) => s.logs);
   const rounds = useStore((s) => s.rounds);
   const goalHistory = useStore((s) => s.settings.goalHistory);
+  const readPassages = useStore((s) => s.settings.readPassages);
+  const reads = useMemo(() => Object.values(readPassages ?? {}), [readPassages]);
   const me = useStore((s) => s.userId);
   const voices = useVoices();
   const results = useSyncExternalStore(
@@ -58,7 +60,7 @@ export function useXp(): XpSummary {
   const liveVoices = useMemo(() => [...voices.byKey.values()].filter((r) => r.user_id === me).length, [voices, me]);
   // Recomputed at most once a minute for the same inputs, so the day rolls over on its own.
   const minute = Math.floor(Date.now() / 60000);
-  return useMemo(() => computeXp({ logs, rounds, vs: results, liveVoices, goalHistory }), [logs, rounds, results, liveVoices, goalHistory, minute]); // eslint-disable-line react-hooks/exhaustive-deps
+  return useMemo(() => computeXp({ logs, rounds, vs: results, liveVoices, goalHistory, reads }), [logs, rounds, results, liveVoices, goalHistory, reads, minute]); // eslint-disable-line react-hooks/exhaustive-deps
 }
 
 let pushed: number | null = null;

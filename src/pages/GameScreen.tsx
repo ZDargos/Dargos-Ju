@@ -10,6 +10,7 @@ import { LearnContext, type LearnSentence } from '../lib/learn';
 import { drawSentence } from '../lib/deck';
 import { useT } from '../i18n';
 import { PinyinContext, PinyinToggle, usePinyin } from '../components/Pinyin';
+import { activeLevels } from '../lib/levels';
 
 /** Remounts per game, so score and round never carry over when going straight from one game to another. */
 export default function GameScreenRoute() {
@@ -28,7 +29,7 @@ function GameScreen() {
   const navigate = useNavigate();
   // Only the settings that change which sentences are eligible; other settings changes (like the
   // pinyin switch) must not rebuild the pool.
-  const levelsKey = settings.gameLevels.join(',');
+  const levelsKey = activeLevels(settings, 'game').join(',');
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const pool = useMemo(() => (game ? poolFor(game, content, settings, lang) : []), [game, content, levelsKey, settings.gameMaxTiles, lang]);
   const [round, setRound] = useState(0);

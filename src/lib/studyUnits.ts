@@ -4,9 +4,10 @@ import { sentenceUnits, type StudyUnit } from './srs';
 import { vocabFor } from './vocab';
 import { myVocab } from './myWords';
 import type { Content } from './content';
+import { activeLevels } from './levels';
 import type { Settings } from '../types';
 
-export function studyUnits(content: Content, settings: Settings, words: boolean, levels: number[] = settings.studyLevels): StudyUnit[] {
+export function studyUnits(content: Content, settings: Settings, words: boolean, levels: number[] = activeLevels(settings, 'study')): StudyUnit[] {
   if (!words) return sentenceUnits(content, levels);
   const kind = settings.learning === 'zh' ? settings.wordKind ?? 'both' : 'words';
   return [...myVocab(settings.learning), ...vocabFor(content, settings.learning, levels, kind)]

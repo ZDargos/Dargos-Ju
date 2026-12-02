@@ -1,10 +1,11 @@
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { useContent } from '../lib/content';
-import { updateSettings, useSettings } from '../lib/store';
+import { useSettings } from '../lib/store';
 import { ROUNDS } from '../lib/match';
 import { GAMES, gameName, isVocabGame, MIN_VOCAB, poolFor, vocabPoolFor } from '../games/registry';
 import { langParams, useT } from '../i18n';
-import LevelPicker from '../components/LevelPicker';
+import LevelSelect from '../components/LevelSelect';
+import { selectedLevels } from '../lib/levels';
 import GameStatsButton, { GameStatsOverview } from '../components/GameStats';
 
 export default function Games() {
@@ -14,7 +15,7 @@ export default function Games() {
   const navigate = useNavigate();
   const [params] = useSearchParams();
   const challengeFriend = params.get('challenge');
-  const levels = settings.gameLevels.filter((l) => content.levels.some((x) => x.level === l));
+  const levels = selectedLevels(content, settings, 'game');
   const names = langParams(settings.learning);
 
   return (
@@ -25,7 +26,7 @@ export default function Games() {
       </header>
       {challengeFriend && <div className="banner">{t("Pick a game to challenge your friend. You'll both get the same {n} sentences.", { n: ROUNDS })}</div>}
       <div className="card">
-        <LevelPicker levels={content.levels} selected={levels} onChange={(gameLevels) => updateSettings({ gameLevels })} />
+        <LevelSelect which="game" />
       </div>
       <div className="section-title">{t('Pick a game')}</div>
       <div className="game-grid">

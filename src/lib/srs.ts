@@ -9,6 +9,7 @@ import { t } from '../i18n';
 import type { Content } from './content';
 import { isWordId } from './vocab';
 import type { CardRecord, Dir, Grade, LearnLang, ReviewLog, ReviewMode, Sentence, Settings, StoredCard } from '../types';
+import { levelIn } from './levels';
 
 /** Card ids: "<sentence>|r" when learning Chinese, "en:<sentence>|r" when learning English. */
 export const cardKey = (sid: string, dir: Dir, lang: LearnLang = 'zh') => `${lang === 'en' ? 'en:' : ''}${sid}|${dir}`;
@@ -165,9 +166,15 @@ export interface StudyUnit {
   level: number;
 }
 
+/** The sentences of the selected levels (Mandarin Blueprint or HSK, lib/levels.ts). */
 export const sentenceUnits = (content: Content, levels: number[]): StudyUnit[] => {
   const set = new Set(levels);
-  return content.sentences.filter((s) => set.has(s.level)).map((s) => ({ id: s.id, level: s.level }));
+  const out: StudyUnit[] = [];
+  for (const s of content.sentences) {
+    const level = levelIn(s, set);
+    if (level !== undefined) out.push({ id: s.id, level });
+  }
+  return out;
 };
 
 const isWordDeck = (units: StudyUnit[]) => units.length > 0 && isWordId(units[0].id);

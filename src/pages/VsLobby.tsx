@@ -13,6 +13,7 @@ import { useT } from '../i18n';
 import NamePrompt from '../components/NamePrompt';
 import { sendChallenge } from '../lib/outgoing';
 import { IconBack } from '../components/Icons';
+import { activeLevels } from '../lib/levels';
 
 const WAIT_LIMIT_MS = 2 * 60 * 1000;
 // Friends get a little longer: they may be opening the app from a notification.
@@ -71,12 +72,12 @@ export default function VsLobby() {
     vocab
       ? {
           seed: newSeed(),
-          levels: settings.gameLevels,
+          levels: activeLevels(settings, 'game'),
           ...(game.kind === 'speed' ? { variant: answer } : game.kind === 'duel' ? { variant: duelLevel, pool_size: poolSize } : {}),
         }
       : undefined;
   const needed = vocab ? MIN_VOCAB : ROUNDS;
-  const poolSize = vocab ? vocabFor(getContent(), lang, settings.gameLevels, 'both').length : poolFor(game, getContent(), settings, lang).length;
+  const poolSize = vocab ? vocabFor(getContent(), lang, activeLevels(settings, 'game'), 'both').length : poolFor(game, getContent(), settings, lang).length;
   const needMore = vocab
     ? t('Pick more levels on the Games page: this game needs at least {n} words.', { n: MIN_VOCAB })
     : t('Pick more levels on the Games page: this game needs at least {n} sentences.', { n: ROUNDS });

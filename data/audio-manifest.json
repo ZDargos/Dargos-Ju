@@ -131,6 +131,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "0209e560a2ff1d00": {
+  "lang": "en",
+  "text": "Guests can farm and pick fruit with the villagers and gather to drink tea and chat in the evenings, enjoying a quiet that's rare in the city.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "022ab1c02f12c728": {
   "lang": "en",
   "text": "Mom, Old Zhong said he's coming back tomorrow to see you.",
@@ -302,6 +308,12 @@
  "049d8b01e3f37e14": {
   "lang": "zh",
   "text": "我骂过我的儿子。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "04b560982ca5d1e0": {
+  "lang": "zh",
+  "text": "在河北省的最北部，有一片面积超过一百万亩的人工林，它的名字叫塞罕坝。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -647,6 +659,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "095256987072e9a0": {
+  "lang": "en",
+  "text": "With its convenience and efficiency, facial recognition has rapidly spread into every aspect of life.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "09564c7b080603a0": {
   "lang": "zh",
   "text": "加",
@@ -773,6 +791,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "0b4cd778680b3934": {
+  "lang": "zh",
+  "text": "鉴于此，越来越多的人呼吁，应当为这项技术划定明确的边界。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0b6301ef61d8fd98": {
   "lang": "en",
   "text": "clean",
@@ -818,6 +842,12 @@
  "0c03ddc78029edb8": {
   "lang": "zh",
   "text": "认",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "0c041ac2aa7a63ac": {
+  "lang": "zh",
+  "text": "在孔子之前，只有贵族子弟才有资格接受教育。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -890,6 +920,12 @@
  "0c7bc6f8a395d056": {
   "lang": "en",
   "text": "ride",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "0c86d2b298adf024": {
+  "lang": "en",
+  "text": "Rather than blindly following others and drifting with the current, it's better to calm down and think about what kind of life you truly want.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -1091,6 +1127,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "0f5d55e89c947cd0": {
+  "lang": "zh",
+  "text": "意思是只学习而不思考，就会迷惑；只思考而不学习，就会陷入困境。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0f5ece57864fd9ae": {
   "lang": "en",
   "text": "Handle it however you see fit!",
@@ -1133,6 +1175,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "101bd8dc3fe0ca34": {
+  "lang": "en",
+  "text": "To save time, some riders have no choice but to run red lights or ride too fast, which not only breaks the rules but also puts them in danger.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "10300d5fca4f8a38": {
   "lang": "zh",
   "text": "每年春节前后，中国都会出现一场规模庞大的人口流动，人们把它叫作“春运”。",
@@ -1142,6 +1190,12 @@
  "10318513c68cf00e": {
   "lang": "en",
   "text": "you're",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "1037e3d30e8f01c0": {
+  "lang": "en",
+  "text": "He lived more than 2,500 years ago in the Spring and Autumn period and devoted his life to education; he is said to have had as many as three thousand disciples.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -1268,6 +1322,18 @@
  "11a2709f624207a0": {
   "lang": "en",
   "text": "But sweet or savory, what's wrapped inside every zongzi is people's good wishes for life.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "11bce71ae2a8d990": {
+  "lang": "zh",
+  "text": "中国的丝绸、瓷器和茶叶源源不断地运往西方，而葡萄、核桃、胡萝卜等物产也由此传入中国。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "11c125550c3fd100": {
+  "lang": "en",
+  "text": "Unlike a password, a face can't be changed, and if the data is leaked or misused, the consequences would be unimaginable.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -1901,6 +1967,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "19cf08a097607e34": {
+  "lang": "en",
+  "text": "Before Confucius, only the children of nobles were entitled to an education.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "19d3c134c24428b0": {
   "lang": "zh",
   "text": "下雪",
@@ -1928,6 +2000,12 @@
  "1a1425fb58c5b894": {
   "lang": "zh",
   "text": "我一点也不觉得丢人。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "1a162f8580bccf00": {
+  "lang": "zh",
+  "text": "1962年，一百多名年轻人响应国家的号召，来到这里植树造林。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -2147,6 +2225,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "1d03be00ca8ab0e0": {
+  "lang": "en",
+  "text": "In 2016, the twenty-four solar terms were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "1d08c28b69d439e0": {
   "lang": "en",
   "text": "I think that as society develops, it shouldn't ignore the needs of older people.",
@@ -2195,6 +2279,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "1de1e8a11a06a3f0": {
+  "lang": "en",
+  "text": "People who know how to be content tend to be calmer and more at ease inside.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "1df0eba3dde5407a": {
   "lang": "en",
   "text": "He's come back!",
@@ -2204,6 +2294,12 @@
  "1df48eb86b6555de": {
   "lang": "en",
   "text": "life",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "1dfa19f4596092c0": {
+  "lang": "en",
+  "text": "Indeed, some highly repetitive jobs, such as factory assembly-line work and simple data entry, are gradually being replaced by machines.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -2453,6 +2549,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "21498db40a5e5570": {
+  "lang": "zh",
+  "text": "两千多年前的汉朝，张骞奉皇帝之命出使西域，历经十几年的艰险，开辟了一条连接东西方的通道。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "21532a96696b1cfc": {
   "lang": "zh",
   "text": "杯子",
@@ -2522,6 +2624,12 @@
  "220cb0687d63834c": {
   "lang": "zh",
   "text": "随着普通话的普及，人们之间的交流越来越方便了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "2213875ab009c984": {
+  "lang": "zh",
+  "text": "这条通道从长安出发，穿越沙漠和高山，一直延伸到中亚、西亚，乃至地中海沿岸。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -2660,6 +2768,12 @@
  "2391ab1ced42ad76": {
   "lang": "en",
   "text": "bag",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "23a4818641272f54": {
+  "lang": "en",
+  "text": "In the history of Chinese calligraphy, the most renowned calligrapher is Wang Xizhi of the Eastern Jin.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -3107,6 +3221,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "29a4971ba8ebf834": {
+  "lang": "en",
+  "text": "Since Chinese silk was the most popular commodity along the way, later generations called it the \"Silk Road.\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "29cb218eaa8d6df0": {
   "lang": "en",
   "text": "well",
@@ -3182,6 +3302,12 @@
  "2a816ec62a23c8b2": {
   "lang": "en",
   "text": "cake",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "2a8bd891f98a15a4": {
+  "lang": "en",
+  "text": "Every spring, sandstorms from here would blow towards Beijing, seriously affecting the capital's environment.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -3563,6 +3689,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "3042cc1e59132bc8": {
+  "lang": "zh",
+  "text": "不同的民族在这里相遇，不同的文明在这里交融，彼此借鉴，共同繁荣。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "30485ee0d002dcf6": {
   "lang": "zh",
   "text": "她",
@@ -3863,6 +3995,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "3427784b08e36ad8": {
+  "lang": "zh",
+  "text": "每到春天，来自这里的风沙就会刮向北京，严重影响首都的环境。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "34290ed85e74db10": {
   "lang": "zh",
   "text": "有些人骑完车以后随意乱停，挡住了行人的路，甚至造成了交通事故。",
@@ -4145,6 +4283,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "37e5a9bc53278ba8": {
+  "lang": "en",
+  "text": "Suzhou owes much of its fine reputation to its exquisite classical gardens.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "37f957ed8a79180a": {
   "lang": "en",
   "text": "idea",
@@ -4292,6 +4436,12 @@
  "39108bcf7d101348": {
   "lang": "zh",
   "text": "家门",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "39350ddff16c9150": {
+  "lang": "zh",
+  "text": "为了节省时间，有些骑手不得不闯红灯、骑得飞快，这不仅违反交通规则，还让自己陷入了危险。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -4805,6 +4955,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "3f136a970d208ecc": {
+  "lang": "en",
+  "text": "More than two thousand years ago, during the Han dynasty, Zhang Qian was sent by the emperor on a mission to the Western Regions; after over a decade of hardship and danger, he opened up a route linking East and West.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "3f2651cd89d70ece": {
   "lang": "en",
   "text": "Pay me back next month, okay?",
@@ -5099,6 +5255,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "41da9528cb2ddd9c": {
+  "lang": "zh",
+  "text": "然而，“一考定终身”的模式也饱受争议，其弊端日益显现。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "41f46793dc07e580": {
   "lang": "zh",
   "text": "明年",
@@ -5278,6 +5440,12 @@
   "text": "地图",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "44da728a7eda1444": {
+  "lang": "en",
+  "text": "Fortunately, some have found a new way forward.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "44e1b1d8e42bb2a8": {
   "lang": "en",
@@ -5828,6 +5996,12 @@
  "4b1ab5449ba134b0": {
   "lang": "zh",
   "text": "我马上过来。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "4b3a7a3eb686ee74": {
+  "lang": "zh",
+  "text": "园中的假山、池塘、亭子、长廊和花木，都经过了精心的布局。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -6497,6 +6671,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "5301cf3ed8102f30": {
+  "lang": "zh",
+  "text": "客人们在这里可以跟着村民种地、摘水果，晚上围在一起喝茶聊天，体验城市里难得的安静。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "5338d7f97b2141bc": {
   "lang": "zh",
   "text": "会",
@@ -6857,6 +7037,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "584e7a824efbf410": {
+  "lang": "zh",
+  "text": "古人写字使用的是毛笔，墨、纸、砚与之一起，被称为“文房四宝”。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "5877db4400e3f900": {
   "lang": "en",
   "text": "I have a cell phone.",
@@ -7139,6 +7325,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "5c1738f4bbb7f040": {
+  "lang": "zh",
+  "text": "在中国书法史上，最负盛名的书法家当属东晋的王羲之。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "5c419f782040a186": {
   "lang": "zh",
   "text": "书包",
@@ -7168,6 +7360,12 @@
   "text": "我的儿子上午骂了我的马。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "5cd1b255fbf0a250": {
+  "lang": "en",
+  "text": "However, under the impact of the market economy, many time-honored brands have fallen on hard times.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "5cd32ac1544c7738": {
   "lang": "en",
@@ -8099,6 +8297,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "673f35fde154ab24": {
+  "lang": "en",
+  "text": "While developing the economy, they try to preserve old buildings and the original character of the place, avoiding cookie-cutter redevelopment.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "673f8090e98d94bc": {
   "lang": "en",
   "text": "tired",
@@ -8153,6 +8357,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "679a6af8667b1938": {
+  "lang": "zh",
+  "text": "在这个过程中，秦始皇统一文字是一个重要的转折点。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "67c169d8320b2efc": {
   "lang": "zh",
   "text": "最近几年，一些年轻人反而选择回到故乡创业。",
@@ -8204,6 +8414,12 @@
  "68578045c3a8048c": {
   "lang": "zh",
   "text": "对我来说，旅行最大的意义是了解更大的世界。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "688cc8e693318a50": {
+  "lang": "zh",
+  "text": "首先，很多博物馆改变了传统的展览方式，利用多媒体技术，让古老的文物“活”了起来。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -8783,6 +8999,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "6fa618b49c36c264": {
+  "lang": "zh",
+  "text": "但令人欣慰的是，书法课已经走进了中小学的课堂。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6fabaab33f4d0ff8": {
   "lang": "zh",
   "text": "A: 你为什么喜欢我？B: 因为你想法很独特。",
@@ -8963,6 +9185,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "72305ef93f338514": {
+  "lang": "zh",
+  "text": "只有在法律的规范下，在尊重个人意愿的前提下，人脸识别才能真正造福社会。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "7234694c10b1a45a": {
   "lang": "zh",
   "text": "记住",
@@ -9119,6 +9347,18 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "7429fae018766ba4": {
+  "lang": "zh",
+  "text": "可是现在，很多年轻人在外地工作，一年只能回家一两次，就算想照顾父母，也常常做不到。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "742c8d578e72d084": {
+  "lang": "en",
+  "text": "Suzhou's gardens are generally small, yet within a limited space they create the endless atmosphere of natural mountains and water.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "745e3baf507cdb6c": {
   "lang": "zh",
   "text": "没什么工作的话，那我去休息了。",
@@ -9184,6 +9424,12 @@
   "text": "will",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "752e9a4e441f2920": {
+  "lang": "zh",
+  "text": "然而，在市场经济的冲击下，不少老字号陷入了困境。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "753033ef7cc2950a": {
   "lang": "en",
@@ -9419,6 +9665,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "78bbb081080dde18": {
+  "lang": "zh",
+  "text": "在过去的四十年里，中国经历了人类历史上规模最大的城市化进程。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "78c9690ad4fb8fdc": {
   "lang": "en",
   "text": "In the morning I ate noodles and a piece of bread.",
@@ -9560,6 +9812,12 @@
  "79f61b554426f07e": {
   "lang": "en",
   "text": "mare",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "79f929184f957e7c": {
+  "lang": "en",
+  "text": "Over the following thousand-plus years, wave after wave of merchants drove their camels back and forth along this road.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -9935,9 +10193,21 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "7eb178c24965f7a0": {
+  "lang": "en",
+  "text": "When I'd finished, the room immediately felt spacious and tidy, and my mood became much lighter too.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "7ebbd0104351e804": {
   "lang": "zh",
   "text": "A: 门外有人在说话。你睡得着吗？B: 没问题。我睡得着。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "7ec157a1802f7eac": {
+  "lang": "zh",
+  "text": "有的老人住进了养老院，那里有专业的护士和医生，还有许多同龄人可以一起下棋、跳舞。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -10193,6 +10463,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "81a50709655b8e44": {
+  "lang": "zh",
+  "text": "当时的人们在龟甲和兽骨上刻下文字，用来记录占卜的结果。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "81c779e54ea50b94": {
   "lang": "en",
   "text": "A horse is bigger than a person.",
@@ -10367,6 +10643,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "83638b20af8472d0": {
+  "lang": "en",
+  "text": "It means that if you only learn without thinking, you will be confused; if you only think without learning, you will get into difficulty.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "83720829be02caa4": {
   "lang": "en",
   "text": "The giant panda is unique to China and one of the most popular animals in the world.",
@@ -10517,6 +10799,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "85eaa2202d0f2ff8": {
+  "lang": "zh",
+  "text": "与其盲目地追随他人、随波逐流，不如静下心来想一想，什么才是自己真正想要的生活。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "8611cd42c83ee0fa": {
   "lang": "zh",
   "text": "是",
@@ -10564,6 +10852,12 @@
   "text": "cry",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "868d17f06de90e7c": {
+  "lang": "zh",
+  "text": "据统计，曾经数以万计的老字号，如今能够正常经营的已经寥寥无几。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "869f8d4d482370b6": {
   "lang": "zh",
@@ -10787,6 +11081,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "897d19b3499c9f84": {
+  "lang": "en",
+  "text": "Yet the \"one exam decides your life\" model has also drawn plenty of criticism, and its drawbacks are becoming ever more apparent.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "899fb439d48d7e08": {
   "lang": "en",
   "text": "Everyone in this building is Chinese.",
@@ -10798,6 +11098,12 @@
   "text": "Luckily, I don't work.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "89d04007830ea8c8": {
+  "lang": "zh",
+  "text": "确实，一些重复性强的岗位，比如工厂里的流水线工作、简单的数据整理，正在逐渐被机器代替。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "89ebd79e994e9816": {
   "lang": "zh",
@@ -10868,6 +11174,12 @@
  "8a95647fdf7a03aa": {
   "lang": "zh",
   "text": "A: 你记下我的电话了吗？B: 对，记下了。A: 明年你来中国的话，来找我吧！",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "8aa397da45f36384": {
+  "lang": "zh",
+  "text": "它们在发展经济的同时，尽量保留古建筑和原有的风貌，避免千篇一律的改造。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -11261,6 +11573,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "8f8610f236e748a8": {
+  "lang": "zh",
+  "text": "有的端庄稳重，有的潇洒奔放，有的刚劲有力，有的柔美秀丽。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "8fc1ed75ba1c9d60": {
   "lang": "en",
   "text": "job",
@@ -11549,6 +11867,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "936f3c83f7a9ad9c": {
+  "lang": "en",
+  "text": "\"Above there is heaven; below there are Suzhou and Hangzhou.\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "93703d9021e22b0e": {
   "lang": "zh",
   "text": "你看，花开了！",
@@ -11813,6 +12137,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "9655ddaa6cd02d4c": {
+  "lang": "en",
+  "text": "Over time, some children become withdrawn, lacking in confidence and insecure, and some even become rebellious or lose all interest in school.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "96699e9307bf6a18": {
   "lang": "zh",
   "text": "相传，屈原是两千多年前一位热爱祖国的大臣。",
@@ -11830,6 +12160,12 @@
   "text": "next",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "96b5c64d8a4f20b0": {
+  "lang": "zh",
+  "text": "与密码不同，人脸是无法更改的，一旦相关数据被泄露或滥用，后果将不堪设想。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "96d10ee1983c6594": {
   "lang": "en",
@@ -12095,6 +12431,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "9ace538615fbd018": {
+  "lang": "en",
+  "text": "According to statistics, of the tens of thousands of time-honored brands that once existed, very few are still operating normally today.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "9addaede73fa2a44": {
   "lang": "zh",
   "text": "这只羊是白的。",
@@ -12293,6 +12635,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "9ccf8faa1632a498": {
+  "lang": "en",
+  "text": "This idea was groundbreaking at the time and broke the nobility's monopoly on knowledge.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "9cead0a8ccef06a4": {
   "lang": "en",
   "text": "yet",
@@ -12458,6 +12806,12 @@
  "9f033230378c7396": {
   "lang": "zh",
   "text": "诉",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "9f0aa848633f6530": {
+  "lang": "zh",
+  "text": "那种“故乡还在，却已回不去”的失落感，便是人们常说的“乡愁”。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -12821,6 +13175,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "a2cdc3b895bd3570": {
+  "lang": "zh",
+  "text": "游人每走几步，眼前的景色便会随之变化，这就是所谓的“移步换景”。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a2eda4606f1410fc": {
   "lang": "zh",
   "text": "我认识你。",
@@ -12848,6 +13208,12 @@
  "a34fe3b828447e70": {
   "lang": "en",
   "text": "sugar",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "a356a1e44fbd920c": {
+  "lang": "en",
+  "text": "First, many museums changed the traditional way of exhibiting, using multimedia technology to bring ancient relics \"to life.\"",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -13085,6 +13451,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "a72eced7df1a31dc": {
+  "lang": "zh",
+  "text": "他生活在两千五百多年前的春秋时期，一生致力于教育事业，据说弟子多达三千人。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a736363519e969b4": {
   "lang": "zh",
   "text": "从",
@@ -13114,6 +13486,12 @@
   "text": "服务",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "a7b7c1d354540750": {
+  "lang": "en",
+  "text": "Only by holding on to their essence while daring to change can time-honored brands find new life in the new era.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "a7c306bb8b431ab4": {
   "lang": "zh",
@@ -13156,6 +13534,12 @@
   "text": "Did the puppy move?",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "a83889eaf9e4c3a4": {
+  "lang": "zh",
+  "text": "房间显得杂乱无章，每次打扫卫生都要耗费大半天，想找一样东西更是难上加难。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "a84efdc2b41f7300": {
   "lang": "zh",
@@ -13262,6 +13646,12 @@
  "a97bc94f50c89e78": {
   "lang": "en",
   "text": "My phone is lagging.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "a9db24603436304c": {
+  "lang": "en",
+  "text": "Some are dignified and steady, some free and unrestrained, some vigorous and powerful, some soft and graceful.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -13559,6 +13949,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "ad55c9b5a8aca480": {
+  "lang": "en",
+  "text": "That sense of loss, of a hometown that is still there yet can no longer be returned to, is what people call \"xiangchou,\" homesickness.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "ad6f05f98dc4e47e": {
   "lang": "en",
   "text": "What events are there today?",
@@ -13709,6 +14105,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "af1a17805a19c234": {
+  "lang": "zh",
+  "text": "对于这种现象，社会上的看法截然不同。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "af22bfdae49f97e8": {
   "lang": "en",
   "text": "start",
@@ -13754,6 +14156,12 @@
  "b0397d4c9198b57a": {
   "lang": "en",
   "text": "He's gone back!",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "b03a1f60587759d0": {
+  "lang": "en",
+  "text": "Over the past forty years, China has gone through the largest urbanization process in human history.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -14303,6 +14711,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "b7e33466707037ee": {
+  "lang": "zh",
+  "text": "“上有天堂，下有苏杭。”",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "b809110f713b8cee": {
   "lang": "zh",
   "text": "生产",
@@ -14336,6 +14750,12 @@
  "b87d345e9e271f4e": {
   "lang": "en",
   "text": "little",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "b88077b3a6147b98": {
+  "lang": "en",
+  "text": "In view of this, more and more people are calling for clear boundaries to be drawn around the technology.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -14507,6 +14927,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "bb7a98e3bfc16b78": {
+  "lang": "zh",
+  "text": "懂得知足的人，内心往往更加平和、从容。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "bb811129cf0988c4": {
   "lang": "zh",
   "text": "我早上吐了，下午没吐。",
@@ -14540,6 +14966,12 @@
  "bc2c4dd70a018fd8": {
   "lang": "zh",
   "text": "间",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "bc3e8bce7710d194": {
+  "lang": "zh",
+  "text": "人脸识别技术凭借其便捷、高效的特点，迅速渗透到了生活的方方面面。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -15179,6 +15611,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "c37984ce1d02c578": {
+  "lang": "zh",
+  "text": "苏州之所以享有如此美誉，在很大程度上要归功于它精美的古典园林。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "c3b96a86720e5416": {
   "lang": "zh",
   "text": "一点",
@@ -15485,6 +15923,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "c7c1c8575e351d8c": {
+  "lang": "en",
+  "text": "People in ancient times wrote with brushes, which, together with ink, paper and inkstones, were known as \"the four treasures of the study.\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "c7c5df268a1c7520": {
   "lang": "zh",
   "text": "在路上，我们往往会遇到各种意外，比如错过火车、迷路等等。",
@@ -15707,6 +16151,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "cb3f7940dbda081c": {
+  "lang": "en",
+  "text": "The rockeries, ponds, pavilions, long corridors, flowers and trees are all carefully arranged.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "cb5c944d1ad93ce4": {
   "lang": "zh",
   "text": "A: 你想我吗？ B: 我不想你。",
@@ -15730,6 +16180,12 @@
   "text": "她花了半年时间进行市场调研，最后把店开在了一所大学附近。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "cbca9e6d39a718e4": {
+  "lang": "en",
+  "text": "Some older people have moved into care homes, where there are professional nurses and doctors and many people their own age to play chess and dance with.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "cbe7ce5b6d486580": {
   "lang": "en",
@@ -15940,6 +16396,12 @@
   "text": "回到家以后，我难免有些灰心，好几天都不愿意出门。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "ce204be45ed3ba8c": {
+  "lang": "en",
+  "text": "Views on this phenomenon are sharply divided.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "ce2b397b8aadd148": {
   "lang": "en",
@@ -16331,6 +16793,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "d2358127cd15cfb0": {
+  "lang": "en",
+  "text": "China's silk, porcelain and tea flowed steadily westward, while grapes, walnuts, carrots and other produce came into China by the same route.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "d23679e610cf32c2": {
   "lang": "zh",
   "text": "些",
@@ -16402,6 +16870,12 @@
   "text": "总算",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "d3febcbc47864e04": {
+  "lang": "en",
+  "text": "The route set out from Chang'an, crossed deserts and high mountains, and stretched all the way to Central and West Asia and even the shores of the Mediterranean.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "d4100a577191cfc4": {
   "lang": "en",
@@ -16720,6 +17194,12 @@
   "text": "Wait, he is about to close the door.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "d85d8ce6a8a60540": {
+  "lang": "zh",
+  "text": "2016年，二十四节气被列入联合国教科文组织人类非物质文化遗产代表作名录。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "d85eae14e88527a6": {
   "lang": "en",
@@ -17141,6 +17621,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "df38aab7c54e1028": {
+  "lang": "zh",
+  "text": "在世界上众多的文字中，汉字是少数能够发展成为一门独立艺术的文字。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "df3cb82916efecfc": {
   "lang": "zh",
   "text": "快给我十块RMB。",
@@ -17272,6 +17758,12 @@
   "text": "正如一位馆长所说：“每一件文物，都是一个等待被倾听的故事。”",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "e143fdf742aa37f0": {
+  "lang": "en",
+  "text": "In 1962, more than a hundred young people answered the country's call and came here to plant trees.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "e147e283e5807910": {
   "lang": "zh",
@@ -17429,6 +17921,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "e295a330870523c0": {
+  "lang": "en",
+  "text": "Only when regulated by law, and on the basis of respecting individual wishes, can facial recognition truly benefit society.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "e2aeba5c530afa90": {
   "lang": "en",
   "text": "wooden",
@@ -17444,6 +17942,12 @@
  "e2c25272316308bc": {
   "lang": "en",
   "text": "past",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "e304b13f88cc3ff0": {
+  "lang": "en",
+  "text": "But reassuringly, calligraphy classes have entered primary and secondary school classrooms.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -17747,6 +18251,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "e6eb5f2638505c64": {
+  "lang": "en",
+  "text": "Among the many writing systems in the world, Chinese characters are one of the few to have developed into an independent art.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "e6f2ae216bd8e334": {
   "lang": "en",
   "text": "such",
@@ -17963,6 +18473,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "e9a7e33aaef695f4": {
+  "lang": "zh",
+  "text": "整理完以后，房间顿时变得宽敞整洁，我的心情也随之舒畅了许多。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "e9b069378bb962dc": {
   "lang": "zh",
   "text": "当然，也有人担心，游客太多会破坏乡村原本的生态，这是值得大家认真思考的问题。",
@@ -18038,6 +18554,12 @@
  "eacb170bea45b00a": {
   "lang": "en",
   "text": "Mom, can I start?",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "eacba8f2cd6a670c": {
+  "lang": "en",
+  "text": "Every few steps a visitor takes, the view changes, which is what is known as \"the scene changes as you move.\"",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -18149,6 +18671,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "ec78a714bf8ab2a4": {
+  "lang": "en",
+  "text": "Different peoples met here, different civilizations blended here, learning from one another and flourishing together.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "ec7a8d89b788787a": {
   "lang": "en",
   "text": "I'm heading back now!",
@@ -18200,6 +18728,12 @@
  "ed1356f077a252f4": {
   "lang": "zh",
   "text": "过去，很多人觉得博物馆是一个安静又枯燥的地方，里面的文物离普通人的生活太遥远了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "ed1d888074f12428": {
+  "lang": "zh",
+  "text": "这一主张在当时可谓石破天惊，打破了贵族对知识的垄断。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -18299,6 +18833,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "eeb72a53e7517bb4": {
+  "lang": "en",
+  "text": "People at that time carved characters on tortoise shells and animal bones to record the results of divination.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "eebd701ca70e2260": {
   "lang": "en",
   "text": "He told me that making one piece of porcelain takes dozens of steps, from choosing the clay and shaping it to painting the pattern and firing it, and no step can be done carelessly.",
@@ -18308,6 +18848,12 @@
  "eec6067c0a4c7b34": {
   "lang": "en",
   "text": "weren't",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "eec87537151fc2c0": {
+  "lang": "en",
+  "text": "In the far north of Hebei province lies a planted forest of more than a million mu, called Saihanba.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -18362,6 +18908,12 @@
  "efe631c35c01bdf8": {
   "lang": "zh",
   "text": "人们很担心总统的身体。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "eff722b13268ce8c": {
+  "lang": "zh",
+  "text": "唯有守住本真，又勇于求变，老字号才能在新时代焕发新的生机。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -18431,6 +18983,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "f0f684516f916660": {
+  "lang": "zh",
+  "text": "所幸的是，也有一些老字号找到了新的出路。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "f0f6da7cc13e4cc0": {
   "lang": "en",
   "text": "noon",
@@ -18494,6 +19052,18 @@
  "f1cb694ef732c4e4": {
   "lang": "zh",
   "text": "他们总是很关心我们。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "f1d21df413475794": {
+  "lang": "en",
+  "text": "The room was a mess; cleaning took the better part of a day every time, and finding anything was harder still.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "f204561853ebc6ec": {
+  "lang": "zh",
+  "text": "久而久之，一些孩子变得沉默寡言、自卑、缺乏安全感，有的甚至出现了叛逆、厌学等问题。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -18887,6 +19457,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "f6ee132767edbee0": {
+  "lang": "zh",
+  "text": "由于中国的丝绸是沿途最受欢迎的商品，后人便称之为“丝绸之路”。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "f70ec1b8053d8b46": {
   "lang": "zh",
   "text": "花",
@@ -18917,6 +19493,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "f730845f0066075c": {
+  "lang": "en",
+  "text": "But now many young people work far away and can only go home once or twice a year, so even if they want to care for their parents, they often can't.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "f73229ec20ef1ec0": {
   "lang": "en",
   "text": "My mom is a real beauty.",
@@ -18928,6 +19510,12 @@
   "text": "以上",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "f765817f7aa40524": {
+  "lang": "en",
+  "text": "In this process, the First Emperor of Qin's unification of the script was an important turning point.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "f776852f8954a94c": {
   "lang": "zh",
@@ -19301,6 +19889,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "fc1174ae4cebaa08": {
+  "lang": "zh",
+  "text": "苏州园林的面积一般不大，却能在有限的空间里，营造出山水自然的无穷意境。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "fc21770b27fa3f8c": {
   "lang": "zh",
   "text": "男孩子",
@@ -19370,6 +19964,12 @@
  "fcb01e4e0a2317f0": {
   "lang": "zh",
   "text": "不了",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "fcb0706202cf0d90": {
+  "lang": "zh",
+  "text": "在此后的一千多年里，一批又一批的商人赶着骆驼，在这条路上往来不绝。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },

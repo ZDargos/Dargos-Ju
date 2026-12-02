@@ -9,6 +9,7 @@ import { langParams, levelName, t, useT } from '../i18n';
 import { msg } from '../i18n/msg';
 import { IconBack } from '../components/Icons';
 import { GoalRing } from '../components/XpBits';
+import { levelSystem } from '../lib/levels';
 
 const GOAL_NAMES: Record<number, string> = { 50: msg('Casual'), 100: msg('Regular'), 200: msg('Serious'), 300: msg('Intense') };
 
@@ -43,7 +44,7 @@ export default function Progress() {
   const inLevel = xp.total - xp.levelStart;
   const levelSize = xp.nextLevelAt - xp.levelStart;
   const bonusPct = Math.round((xp.today.multiplier - 1) * 100);
-  const mastery = levelProgress(content, cards, settings.learning);
+  const mastery = levelProgress(content, cards, settings.learning, levelSystem(settings));
   // The last 35 days, including days before any activity.
   const byDay = new Map(xp.days.map((d) => [d.day, d]));
   const calendar = Array.from({ length: 35 }, (_, i) => {
@@ -192,6 +193,7 @@ export default function Progress() {
           <li>{t('Extra practice card: {n} XP. Correct game answer: {m} XP.', { n: XP_RULES.extraCard, m: XP_RULES.gameRight })}</li>
           <li>{t('Speed rounds: {n} XP per point of your net score for the day (wrong answers count against it).', { n: XP_RULES.speedPoint })}</li>
           <li>{t('Vs match: {n} XP, plus {m} for a win.', { n: XP_RULES.vsMatch, m: XP_RULES.vsWin })}</li>
+          <li>{t('Reading passage: {n} XP the first time you finish it.', { n: XP_RULES.passage })}</li>
           <li>{t('Voice line: {n} XP while it stays live. If it gets voted down, the XP goes with it.', { n: XP_RULES.voice })}</li>
           <li>{t('Streak bonus: +10% XP for each day in a row you reach your goal, up to +60% on day 7. Missing a day resets it.')}</li>
           <li>{t('Daily challenges: +{n} XP each, +{m} for clearing all three.', { n: XP_RULES.challenge, m: XP_RULES.sweep })}</li>

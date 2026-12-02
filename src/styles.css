@@ -535,3 +535,34 @@ html.kbd-tight .pinned-game .review-top { margin-bottom: 2px; }
 .definition-picker .list { max-height: 45vh; overflow-y: auto; }
 .sense { width: 100%; text-align: left; background: none; border: 1px solid transparent; border-radius: 10px; padding: 8px 10px; color: inherit; font: inherit; cursor: pointer; display: flex; flex-direction: column; gap: 2px; }
 .sense.on { border-color: var(--accent); background: var(--accent-soft, var(--surface-2)); }
+
+/* ---------- Reading passages (pages/Reader.tsx, components/ReadingList.tsx) ---------- */
+.passage-row { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.passage-title { display: block; font-weight: 600; font-size: 17px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.passage-title.zh { font-size: 19px; }
+.passage-done { color: var(--right, #2e7d32); font-weight: 700; }
+.reader { padding-bottom: 24px; }
+.reader-title { font-size: 26px; font-weight: 700; margin: 4px 0 14px; line-height: 1.5; }
+.reader-text { font-size: 22px; line-height: 1.9; }
+.reader-text p { margin: 0 0 0.9em; }
+.reader.en .reader-text { font-size: 19px; line-height: 1.7; }
+.reader.en .reader-title { font-size: 23px; }
+.reader.with-py .reader-text { line-height: 1.5; }
+.read-line { border-radius: 6px; transition: background-color 0.2s; }
+.read-line.now { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.tap-word { cursor: pointer; border-radius: 4px; }
+.tap-word:hover, .tap-word:focus-visible { background: var(--surface-2); outline: none; }
+.pinyin-text.flow { display: inline; }
+.pinyin-text.flow .pinyin-word { display: inline-flex; vertical-align: bottom; margin: 0 1px 6px 0; }
+.pinyin-text.flow .py-group { display: inline-flex; vertical-align: bottom; white-space: nowrap; }
+.en-words.pinyin-text.flow .pinyin-word { margin-right: 0.3em; }
+.en-words.pinyin-text.flow .pinyin-word.punct { margin-left: -0.3em; }
+.reader-footer {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 15;
+  background: var(--surface); border-top: 1px solid var(--border); box-shadow: var(--shadow);
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+}
+.reader-footer-inner { max-width: 680px; margin: 0 auto; display: flex; gap: 8px; }
+.reader-footer .btn { flex: 1; min-width: 0; padding-left: 6px; padding-right: 6px; white-space: nowrap; }
+.reader-footer .btn.on { background: var(--ink); color: var(--ink-text); border-color: var(--ink); }
+.reader-footer .btn .zh { font-weight: 700; }

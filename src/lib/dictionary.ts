@@ -6,12 +6,23 @@ import type { FullEntry } from './segmenter';
 import type { EnFullEntry } from './englishDict';
 
 let zhCache: Promise<Record<string, FullEntry[]>> | null = null;
+let zhExtraCache: Promise<Record<string, FullEntry[]>> | null = null;
 let enCache: Promise<Record<string, EnFullEntry>> | null = null;
 
 export function loadDictionary(): Promise<Record<string, FullEntry[]>> {
   zhCache ??= import('../generated/dictionary.json').then((m) => m.default as Record<string, FullEntry[]>);
   zhCache.catch(() => (zhCache = null));
   return zhCache;
+}
+
+/**
+ * Entries for HSK and passage words that no sentence uses (a larger file), merged with the main
+ * dictionary. Only loaded when a word isn't in the main one.
+ */
+export function loadFullDictionary(): Promise<Record<string, FullEntry[]>> {
+  zhExtraCache ??= Promise.all([loadDictionary(), import('../generated/dictionary-extra.json')]).then(([main, extra]) => ({ ...(extra.default as Record<string, FullEntry[]>), ...main }));
+  zhExtraCache.catch(() => (zhExtraCache = null));
+  return zhExtraCache;
 }
 
 export function loadEnglishDictionary(): Promise<Record<string, EnFullEntry>> {

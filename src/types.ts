@@ -18,6 +18,8 @@ export interface Sentence {
   enClean: string;
   /** Tokens of `enClean`. */
   enTokens: string[];
+  /** HSK level (2025 syllabus) of the sentence's hardest word, 1–7 (7 = HSK 7–9); 0 if none is graded. */
+  hsk: number;
   custom?: boolean;
 }
 
@@ -109,8 +111,8 @@ export interface Settings {
   textSize: 'normal' | 'large' | 'xl';
   /** Set once the user has picked a learning mode (new accounts are asked first). */
   onboarded?: boolean;
-  /** What the Study page studies: sentence cards or word cards. */
-  studyDeck?: 'sentences' | 'words';
+  /** What the Study page studies: sentence cards, word cards or reading passages. */
+  studyDeck?: 'sentences' | 'words' | 'reading';
   /** Word study in Chinese mode: words, single characters, or both. */
   wordKind?: 'words' | 'chars' | 'both';
   /** New word cards per day (sentences use newPerDay). */
@@ -121,6 +123,10 @@ export interface Settings {
   hiddenCards?: string[];
   /** Definitions picked or written for words ("zh:我" → meaning), used on word cards and in word games. */
   glossOverrides?: Record<string, string>;
+  /** Which levels the Study and Games pages use: Mandarin Blueprint (the CSV levels) or HSK (lib/levels.ts). */
+  levelSystem?: 'mb' | 'hsk';
+  /** Reading passages finished: "<lang>:<passage id>" → when it was first finished (earns XP once). */
+  readPassages?: Record<string, string>;
   /** Daily XP goal changes (lib/xp.ts); each applies from its day on, so past days keep their goal. */
   goalHistory?: { from: string; xp: number }[];
 }

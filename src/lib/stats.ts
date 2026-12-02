@@ -13,6 +13,7 @@ import { cardKey, logLang, parseKey, weakness } from './srs';
 import { wordsFor } from './learn';
 import type { Content } from './content';
 import type { CardRecord, Dir, Grade, LearnLang, ReviewLog, Sentence, Settings } from '../types';
+import { levelIn, levelsFor, type LevelSystem } from './levels';
 
 /** Only the logs of one learning language. */
 export const logsFor = (logs: ReviewLog[], lang: LearnLang) => logs.filter((l) => logLang(l) === lang);
@@ -40,11 +41,15 @@ export interface LevelProgress {
 
 const emptyBuckets = (): Record<Bucket, number> => ({ new: 0, learning: 0, young: 0, mature: 0 });
 
-export function levelProgress(content: Content, cards: Record<string, CardRecord>, lang: LearnLang): LevelProgress[] {
+/** Sentence card progress per level of a level system (Mandarin Blueprint or HSK). */
+export function levelProgress(content: Content, cards: Record<string, CardRecord>, lang: LearnLang, system: LevelSystem = 'mb'): LevelProgress[] {
   const map = new Map<number, LevelProgress>();
-  for (const l of content.levels) map.set(l.level, { level: l.level, name: l.name, total: 0, counts: { r: emptyBuckets(), p: emptyBuckets() } });
+  for (const l of levelsFor(content, system)) map.set(l.level, { level: l.level, name: l.name, total: 0, counts: { r: emptyBuckets(), p: emptyBuckets() } });
+  const all = new Set(map.keys());
   for (const s of content.sentences) {
-    const lp = map.get(s.level)!;
+    const level = levelIn(s, all);
+    const lp = level === undefined ? undefined : map.get(level);
+    if (!lp) continue;
     lp.total++;
     for (const dir of ['r', 'p'] as Dir[]) lp.counts[dir][bucketOf(cards[cardKey(s.id, dir, lang)])]++;
   }

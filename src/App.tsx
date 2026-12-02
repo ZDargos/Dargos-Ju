@@ -32,6 +32,7 @@ import UpdateNotice from './components/UpdateNotice';
 import { loadVoices } from './lib/voices';
 import { loadMyWords } from './lib/myWords';
 import { msg } from './i18n/msg';
+import Reader from './pages/Reader';
 
 /** Theme, text size and the page language (for screen readers) follow the settings. */
 function useDocumentSettings() {
@@ -88,7 +89,7 @@ export default function App() {
   if (synced && !settings.onboarded && !hasHistory) return <Welcome />;
 
   // Full-screen activities hide the tab bar.
-  const immersive = location.pathname.startsWith('/review') || /^\/(games|vs|challenge)\/.+/.test(location.pathname);
+  const immersive = location.pathname.startsWith('/review') || location.pathname.startsWith('/read/') || /^\/(games|vs|challenge)\/.+/.test(location.pathname);
 
   return (
     <div className="app">
@@ -96,6 +97,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Study />} />
           <Route path="/review" element={<Review />} />
+          <Route path="/read/:id" element={<Reader />} />
           <Route path="/games" element={<Games />} />
           <Route path="/games/:id" element={<GameScreen />} />
           <Route path="/stats" element={<Stats />} />

@@ -10,6 +10,7 @@ import { msg } from '../i18n/msg';
 import { t } from '../i18n';
 import { vocabFor, type VocabItem } from '../lib/vocab';
 import { myVocab } from '../lib/myWords';
+import { activeLevels, levelIn } from '../lib/levels';
 
 export interface GameProps {
   /** The sentence for this round, from the player's side (target = language being learned). */
@@ -117,7 +118,7 @@ export const isVocabGame = (g: GameDef | undefined) => !!g && (g.kind === 'speed
 export const MIN_VOCAB = 12;
 
 /** Words for the vocabulary games: words and characters of the selected levels, plus "My words". */
-export function vocabPoolFor(content: Content, settings: Settings, lang: LearnLang, levels: number[] = settings.gameLevels): VocabItem[] {
+export function vocabPoolFor(content: Content, settings: Settings, lang: LearnLang, levels: number[] = activeLevels(settings, 'game')): VocabItem[] {
   const seen = new Set<string>();
   return [...vocabFor(content, lang, levels, 'both'), ...myVocab(lang)].filter((v) => v.gloss && (lang === 'en' || v.py) && !seen.has(v.id) && seen.add(v.id));
 }
@@ -127,10 +128,10 @@ export const gameById = (id: string) => GAMES.find((g) => g.id === id) ?? RETIRE
 /** The game's sentences for the selected levels, seen from the given learning language. */
 export function poolFor(game: GameDef, content: Content, settings: Settings, lang: LearnLang): LearnSentence[] {
   if (isVocabGame(game)) return [];
-  const levels = new Set(settings.gameLevels);
+  const levels = new Set(activeLevels(settings, 'game'));
   const out: LearnSentence[] = [];
   for (const s of content.sentences) {
-    if (!levels.has(s.level)) continue;
+    if (levelIn(s, levels) === undefined) continue;
     const ls = project(s, lang);
     const n = tilesFor(ls, content).length;
     if (n >= (game.minTiles ?? 1) && n <= settings.gameMaxTiles) out.push(ls);

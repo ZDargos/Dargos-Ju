@@ -52,5 +52,5 @@ export const langName = (lang: 'zh' | 'en') => t(lang === 'zh' ? 'Chinese' : 'En
 /** Placeholders for game texts: {target} = language being learned, {native} = the other one. */
 export const langParams = (lang: 'zh' | 'en') => ({ target: langName(lang), native: langName(lang === 'zh' ? 'en' : 'zh') });
 
-/** "Level 13" in the interface language. */
-export const levelName = (n: number) => t('Level {n}', { n });
+/** "Level 13" (Mandarin Blueprint) or "HSK 3" / "HSK 7–9" (HSK levels are 1001 … 1007, see lib/hsk.ts). */
+export const levelName = (n: number) => (n > 1000 ? (n - 1000 >= 7 ? 'HSK 7–9' : `HSK ${n - 1000}`) : t('Level {n}', { n }));

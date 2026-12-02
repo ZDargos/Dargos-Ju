@@ -49,6 +49,12 @@ function playFile(url: string, rate: number): Promise<void> {
   });
 }
 
+/** Stops whatever is being spoken; a pending speak() then resolves. */
+export function stopSpeaking() {
+  stopAudio();
+  if (!native && 'speechSynthesis' in window) window.speechSynthesis.cancel();
+}
+
 interface NativeStatus {
   ready: boolean;
   engine: string | null;

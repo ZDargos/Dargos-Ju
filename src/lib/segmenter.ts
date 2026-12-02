@@ -91,7 +91,8 @@ function syllableToMarks(syl: string): string {
 
 export const numberedToMarks = (py: string) => py.split(' ').map(syllableToMarks).join(' ');
 
-function shortGloss(defs: string[]): string {
+/** A short gloss from CC-CEDICT definitions: the first useful meanings. */
+export function shortDefs(defs: string[]): string {
   const useful = defs.filter(
     (d) => !/^(surname |variant of |old variant of |see |CL:|abbr\. for |used in )/i.test(d),
   );
@@ -128,7 +129,7 @@ export function parseCedict(text: string, maxLen = 6): Map<string, DictEntry> {
       (PREFERRED_READING[simp] === pyNum.toLowerCase() ? -10 : 0) + (/^[A-Z]/.test(pyNum) ? 4 : 0) + (defs.every((d) => reference.test(d)) ? 1 : 0);
     const existing = map.get(simp);
     if (existing && existing.rank <= rank) continue;
-    map.set(simp, { py: numberedToMarks(pyNum.toLowerCase()), en: shortGloss(defs), rank });
+    map.set(simp, { py: numberedToMarks(pyNum.toLowerCase()), en: shortDefs(defs), rank });
   }
   const out = new Map<string, DictEntry>();
   for (const [k, v] of map) out.set(k, { py: v.py, en: v.en });

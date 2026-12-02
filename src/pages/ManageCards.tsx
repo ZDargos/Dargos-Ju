@@ -9,7 +9,8 @@ import { glossOf, vocabItem } from '../lib/vocab';
 import { myVocab, useMyWords } from '../lib/myWords';
 import { levelName, useT } from '../i18n';
 import { IconBack } from '../components/Icons';
-import LevelPicker from '../components/LevelPicker';
+import LevelSelect from '../components/LevelSelect';
+import { selectedLevels } from '../lib/levels';
 import type { Dir } from '../types';
 
 const PAGE = 150;
@@ -30,7 +31,7 @@ export default function ManageCards() {
   const [word, setWord] = useState<string | null>(null);
   const [wordQuery, setWordQuery] = useState('');
   const [allWords, setAllWords] = useState(false);
-  const levels = settings.studyLevels.filter((l) => content.levels.some((x) => x.level === l));
+  const levels = selectedLevels(content, settings, 'study');
   const hidden = hiddenSet(settings);
   const key = (sid: string, dir: Dir) => cardKey(sid, dir, lang);
 
@@ -83,7 +84,7 @@ export default function ManageCards() {
         {t('Tap Reading or Producing to hide that card from study, or tap again to bring it back. Tap the text to switch both.')}
       </p>
       <div className="card">
-        <LevelPicker levels={content.levels} selected={levels} onChange={(studyLevels) => updateSettings({ studyLevels })} />
+        <LevelSelect which="study" />
       </div>
       <div className="row" style={{ margin: '12px 0', gap: 8 }}>
         <input className={`input grow${lang === 'zh' ? ' zh' : ''}`} value={query} onChange={(e) => { setQuery(e.target.value); setShown(PAGE); }} placeholder={t('Search')} aria-label={t('Search')} />

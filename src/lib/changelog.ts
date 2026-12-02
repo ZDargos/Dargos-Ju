@@ -12,6 +12,17 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: '2026-12-02',
+    items: [
+      msg('Levels: switch between Mandarin Blueprint and HSK (2025 syllabus, HSK 1 to 7–9)'),
+      msg('All 11,000 HSK words and 3,088 characters to study and play'),
+      msg('Reading: 90 short passages from HSK 1–2 to HSK 6–9'),
+      msg('Reading: pinyin, translate and listen from the bar at the bottom; tap any word'),
+      msg('New HSK 5, 6 and 7–9 sentences taken from the passages'),
+      msg('15 XP the first time you finish a passage'),
+    ],
+  },
+  {
     date: '2026-10-23',
     items: [
       msg('Word cards: Change definition (pick one or write your own)'),

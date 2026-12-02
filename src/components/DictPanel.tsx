@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { loadDictionary, loadEnglishDictionary } from '../lib/dictionary';
+import { loadDictionary, loadEnglishDictionary, loadFullDictionary } from '../lib/dictionary';
 import { useContent } from '../lib/content';
 import { speak, reportSpeechError, ttsAvailable } from '../lib/tts';
 import { useSettings } from '../lib/store';
@@ -66,8 +66,12 @@ function ChineseEntry({ word, open }: { word: string; open: (w: string) => void 
   const { lexicon } = useContent();
   const [dict, setDict] = useState<Record<string, FullEntry[]> | null>(null);
   useEffect(() => {
-    loadDictionary().then(setDict).catch(() => setDict({}));
-  }, []);
+    // Words outside the sentences (HSK lists, passages) are in a second, larger file.
+    loadDictionary()
+      .then((main) => (main[word] && [...word].every((c) => main[c]) ? main : loadFullDictionary()))
+      .then(setDict)
+      .catch(() => setDict({}));
+  }, [word]);
   const entries: FullEntry[] = dict?.[word] ?? (lexicon[word] ? [{ py: lexicon[word].py, defs: lexicon[word].en.split('; ') }] : []);
   const chars = Array.from(word);
   return (

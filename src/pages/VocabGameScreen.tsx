@@ -13,6 +13,7 @@ import { IconClose } from '../components/Icons';
 import { PinyinToggle, usePinyin } from '../components/Pinyin';
 import SpeedRound, { SpeedAnswerPicker, useSpeedAnswer, type SpeedResult } from '../games/SpeedRound';
 import DuelBoard, { DuelLevelPicker, useDuelLevel } from '../games/DuelBoard';
+import { activeLevels } from '../lib/levels';
 
 const bestKey = (game: string, lang: string) => `dj:best:${game}:${lang}`;
 function readBest(game: string, lang: string): number | null {
@@ -53,7 +54,7 @@ export default function VocabGameScreen({ game }: { game: GameDef }) {
   const settings = useSettings();
   const lang = settings.learning;
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  const pool = useMemo(() => vocabPoolFor(content, settings, lang), [content, settings.gameLevels.join(','), lang]);
+  const pool = useMemo(() => vocabPoolFor(content, settings, lang), [content, activeLevels(settings, 'game').join(','), lang]);
   if (pool.length < MIN_VOCAB)
     return (
       <>

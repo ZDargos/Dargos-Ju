@@ -5,7 +5,7 @@ import { SUPABASE_URL } from '../config';
 import { t } from '../i18n';
 import { clearUser, loadUser } from './store';
 import { pullRemote, pushPending } from './sync';
-import { loadRemoteContent } from './content';
+import { loadExtras, loadRemoteContent } from './content';
 
 export interface AuthState {
   status: 'loading' | 'signed-out' | 'signed-in';
@@ -40,6 +40,7 @@ export function useAuth(): AuthState {
     // Development-only demo mode for testing the UI without an account: localStorage dj:demo = 1.
     if (import.meta.env.DEV && localStorage.getItem('dj:demo') === '1') {
       loadUser('demo').then(() => setState({ status: 'signed-in', session: { user: { id: 'demo', email: 'demo@localhost' } } as Session, isAdmin: true }));
+      loadExtras().catch((e) => console.warn('Could not load HSK lists and passages', e));
       return;
     }
     let currentUser: string | null = null;
@@ -62,6 +63,7 @@ export function useAuth(): AuthState {
         .then(() => pushPending())
         .catch((e) => console.warn('Initial sync failed', e));
       loadRemoteContent().catch((e) => console.warn('Could not load added sentences', e));
+      loadExtras().catch((e) => console.warn('Could not load HSK lists and passages', e));
       checkAdmin(session.user.id)
         .then((isAdmin) => setState((s) => ({ ...s, isAdmin })))
         .catch(() => undefined);

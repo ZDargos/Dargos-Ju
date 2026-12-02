@@ -17,6 +17,14 @@ your hardest sentences, words and characters. Runs as a website and as an Androi
 - **Accounts**: Supabase email login. Progress is private per user (row-level security). Sign-ups
   are invite-only; the first account is the admin. Schema: `supabase/schema.sql`.
 
+## HSK word lists
+
+`data/hsk/` holds the official HSK word, character and grammar lists of the current (2025) syllabus,
+levels 1–6 and 7–9 (see its README for the source and license). `src/lib/hsk.ts` reads them and
+grades any word the segmenter produces. `node scripts/hsk-check.ts` shows how the sentences spread
+over HSK levels; `node scripts/hsk-check.ts --range 1-2 passage.txt` checks a reading passage for a
+level range.
+
 ## Two modes
 
 Settings → Language → "I'm learning" switches between learning Chinese and learning English. Both

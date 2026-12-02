@@ -1,4 +1,5 @@
 // HSK 1–2 passages: HSK 1 words, with the emphasis on HSK 2 words in context.
+// Simple sentences: 是 / 有 / 在, 了 and 过, 比, 得 complements, 因为…所以, 虽然…但是.
 // Format: "# 中文标题 | English title", then one "Chinese | English" line per sentence; a blank line starts a new paragraph.
 
 # 我的爱好 | My hobby
@@ -15,3 +16,187 @@
 他跑得比我快，我跑得很慢。 | He ran faster than me, and I was very slow.
 他笑着说："没关系，你已经跑得很好了！" | He smiled and said, "That's OK, you already run really well!"
 我希望明年能跑得快一点儿。 | I hope I can run a little faster next year.
+
+# 星期天去商场 | Sunday at the mall
+今天是星期天，我和妈妈一起去商场买衣服。 | Today was Sunday, and Mom and I went to the mall to buy clothes.
+商场离我家很近，我们走路去。 | The mall is close to our home, so we walked.
+
+商场里人很多，衣服也很多。 | The mall was full of people, and full of clothes too.
+妈妈想给我买一条红色的裤子。 | Mom wanted to buy me a pair of red trousers.
+我不喜欢红色，我喜欢黑色。 | I don't like red; I like black.
+妈妈说："黑色的也不错，你穿上看看。" | Mom said, "Black is nice too. Try them on."
+我穿上了，妈妈说很好看。 | I put them on, and Mom said they looked great.
+
+我们还买了一件白色的衣服。 | We also bought a white top.
+东西不太贵，妈妈很高兴。 | Things weren't too expensive, and Mom was very happy.
+回家的时候，我们已经很累了，但是我们都很快乐。 | By the time we went home we were very tired, but we were both happy.
+
+# 去机场 | Going to the airport
+我的爷爷奶奶住在外国。 | My grandpa and grandma live abroad.
+今天他们坐飞机回来，我和爸爸去机场等他们。 | Today they flew back, and Dad and I went to the airport to meet them.
+
+我们没有开车，我们坐地铁去。 | We didn't drive; we took the subway.
+地铁很快，一个小时就到了。 | The subway is fast, and we got there in an hour.
+飞机还没到，我们在门口等了一会儿。 | The plane hadn't landed yet, so we waited by the gate for a while.
+
+过了一会儿，我看见了爷爷奶奶。 | After a while, I saw Grandpa and Grandma.
+奶奶笑着说："你长高了！" | Grandma smiled and said, "You've grown taller!"
+爷爷给了我一个新书包。 | Grandpa gave me a new schoolbag.
+我们一起坐出租车回家，路上大家都很高兴。 | We all took a taxi home together, and everyone was happy on the way.
+
+# 我的新同学 | My new classmate
+我们班来了一个新同学。 | A new classmate has joined our class.
+老师给我们介绍他："他姓高，叫高小明。" | The teacher introduced him to us: "His surname is Gao, and he's called Gao Xiaoming."
+
+小明个子很高，眼睛很大。 | Xiaoming is very tall and has big eyes.
+他今年十六岁，家离学校很远。 | He's sixteen this year, and his home is far from the school.
+他喜欢运动，最喜欢踢足球。 | He likes sports, and his favorite is playing football.
+
+下课的时候，我问他："你会打篮球吗？" | After class I asked him, "Can you play basketball?"
+他说："会，但是打得不好。" | He said, "I can, but I'm not very good."
+我说："没关系，我教你！" | I said, "That's OK, I'll teach you!"
+现在我们每天下午一起打球。 | Now we play ball together every afternoon.
+我很高兴有了一个新朋友。 | I'm glad to have a new friend.
+
+# 生病了 | Feeling sick
+昨天晚上我觉得身体不舒服，头也很疼。 | Last night I felt unwell, and I had a bad headache.
+今天早上我没有去上学。 | This morning I didn't go to school.
+
+妈妈和我一起去医院看病。 | Mom went with me to the hospital to see a doctor.
+医生问我："你哪里不舒服？" | The doctor asked me, "Where does it hurt?"
+我说："我头疼，也不想吃饭。" | I said, "I have a headache, and I don't want to eat."
+医生说："你生病了，要多喝水，多休息。" | The doctor said, "You're sick. Drink lots of water and get plenty of rest."
+
+我们在医院旁边的药店买了药。 | We bought medicine at the pharmacy next to the hospital.
+回家后，我吃了药，睡了一个下午。 | After we got home I took the medicine and slept all afternoon.
+晚上我觉得好一点儿了。 | By the evening I felt a little better.
+我希望明天能去学校，因为明天有考试。 | I hope I can go to school tomorrow, because there's a test.
+
+# 过年 | Chinese New Year
+每年过年的时候，我们都回爷爷奶奶家。 | Every year at Chinese New Year we go back to Grandpa and Grandma's home.
+爷爷奶奶的家离我们家很远，我们要坐火车去。 | Their home is far from ours, so we have to take the train.
+
+过年的时候，家里人都在一起。 | At New Year the whole family is together.
+妈妈和奶奶一起做饺子，爸爸和爷爷喝茶、说话。 | Mom and Grandma make dumplings together, and Dad and Grandpa drink tea and chat.
+我和弟弟在外面玩儿。 | My little brother and I play outside.
+
+晚上，我们一起吃饭，饭菜非常好吃。 | In the evening we eat together, and the food is delicious.
+爷爷奶奶送给我们新衣服，衣服都是红色的。 | Grandpa and Grandma give us new clothes, and they're all red.
+大家笑着说："过年好！" | Everyone smiles and says, "Happy New Year!"
+我最喜欢过年了。 | Chinese New Year is my favorite time of year.
+
+# 我家的猫 | Our cat
+我家有一只小猫，它是白色的。 | We have a little cat, and she's white.
+它的眼睛很大，非常漂亮。 | She has big eyes and is very pretty.
+
+小猫每天都睡很长时间。 | The cat sleeps for a long time every day.
+它最喜欢睡在我的床上。 | Her favorite place to sleep is my bed.
+它也喜欢坐在门口，看外面的鸟。 | She also likes to sit by the door and watch the birds outside.
+
+小猫最爱吃鱼。 | The cat loves fish most of all.
+我们吃饭的时候，它就跑过来，坐在桌子旁边等着。 | When we eat, she runs over and sits next to the table, waiting.
+有时候它上了桌子，妈妈就说："下去！" | Sometimes she gets up on the table, and Mom says, "Get down!"
+虽然它有时候很坏，但是我们都很爱它。 | Although she's naughty sometimes, we all love her very much.
+
+# 第一次坐地铁 | My first subway ride
+上个月我去了中国，第一次坐地铁。 | Last month I went to China and rode the subway for the first time.
+地铁站里人非常多，我不知道往哪儿走。 | The subway station was very crowded, and I didn't know which way to go.
+
+我问了一位女士："请问，去机场怎么走？" | I asked a woman, "Excuse me, how do I get to the airport?"
+她说："你买票，再往左边走。" | She said, "Buy a ticket, then go to the left."
+我买了票，进去了，但是我走错了。 | I bought a ticket and went in, but I went the wrong way.
+
+我问了一个大学生，他说："你要坐右边的车。" | I asked a university student, and he said, "You need the train on the right."
+他还跟我一起走到了车站。 | He even walked to the platform with me.
+我坐了二十分钟就到了。 | Twenty minutes later I was there.
+出来的时候，我想：中国人真好！ | When I came out, I thought: people in China are really kind!
+
+# 在饭馆 | At the restaurant
+今天中午，我和朋友去了学校旁边的饭馆。 | At noon today, my friend and I went to the restaurant next to the school.
+这家饭馆的菜很好吃，也不贵。 | The food there is tasty and not expensive.
+
+我们点了一个鱼、一个肉，还有米饭。 | We ordered a fish dish, a meat dish and some rice.
+朋友想喝奶茶，我想喝绿茶。 | My friend wanted bubble tea, and I wanted green tea.
+菜来得很快，我们吃得很多。 | The food came quickly, and we ate a lot.
+
+吃完饭，朋友说："今天我请你。" | After we ate, my friend said, "It's my treat today."
+我说："不好意思，下次我请你吧。" | I said, "Thanks so much. Next time it's on me."
+我们出来的时候，外面下雨了。 | When we came out, it had started to rain.
+我们在门口等了一会儿，再走路回学校。 | We waited by the door for a while, then walked back to school.
+
+# 考试的一天 | Test day
+今天我们班有汉语考试。 | Today our class had a Chinese test.
+我早上七点就到了教室。 | I got to the classroom at seven in the morning.
+
+同学们都在看书，准备考试。 | All my classmates were reading, getting ready for the test.
+八点，老师来了，考试开始了。 | At eight the teacher arrived, and the test began.
+第一题我会，很快就写完了。 | I knew the first question and finished it quickly.
+但是第五题我看不懂，想了很长时间。 | But I couldn't understand question five and thought about it for a long time.
+
+考完后，我问同学第五题是什么意思。 | After the test, I asked a classmate what question five meant.
+他告诉我后，我知道我写错了。 | When he told me, I realized I'd got it wrong.
+虽然有一个题错了，但是我觉得考得还不错。 | Although I got one question wrong, I think the test went pretty well.
+
+# 下雨天 | A rainy day
+今天早上天很阴，可能要下雨。 | This morning the sky was cloudy, and it might rain.
+我出门的时候，妈妈说："多穿点儿衣服，别生病了！" | As I left, Mom said, "Wear something warm, don't get sick!"
+
+我坐公交车去学校。 | I took the bus to school.
+路上车很多，公交车走得很慢。 | There was a lot of traffic, and the bus moved very slowly.
+到学校的时候，已经下大雨了。 | By the time I got to school, it was pouring.
+
+下午天晴了。 | In the afternoon the sky cleared up.
+下课后，我和同学们在外面踢足球。 | After class, my classmates and I played football outside.
+我们玩得很高兴，回家的时候衣服都是水。 | We had a great time, and by the time I got home my clothes were soaking wet.
+
+# 生日 | My birthday
+今天是我的生日，我十八岁了。 | Today is my birthday. I'm eighteen.
+早上起床后，爸爸妈妈对我说："生日快乐！" | When I got up this morning, Mom and Dad said, "Happy birthday!"
+
+爸爸送给我一块新手表。 | Dad gave me a new watch.
+妈妈给我做了我最喜欢吃的面条儿。 | Mom made my favorite noodles.
+姐姐在外国工作，她给我打了电话。 | My older sister works abroad, and she called me.
+
+晚上，我的朋友们来我家，我们一起唱歌、跳舞。 | In the evening my friends came over, and we sang and danced together.
+一个朋友送给我一本书，书很有意思。 | One friend gave me a book, and it's really interesting.
+今天我过得非常快乐。 | I had a really happy day today.
+我希望每年的生日都这么快乐。 | I hope every birthday is this happy.
+
+# 出去旅游 | A little trip
+这个星期六，我和丈夫出去旅游了。 | This Saturday my husband and I went on a trip.
+我们坐了两个小时火车。 | We took a two-hour train ride.
+
+我们住的酒店离车站很近，房间很舒服。 | Our hotel was close to the station, and the room was very comfortable.
+下午我们去看花，门票不贵。 | In the afternoon we went to see the flowers, and the tickets weren't expensive.
+那里有很多花，红色的、白色的都有。 | There were lots of flowers, red ones and white ones.
+
+晚上我们走路去吃饭，路有点儿远。 | In the evening we walked to dinner, which was a bit far.
+虽然走得很累，但是我们觉得很有意思。 | Although the walk was tiring, we really enjoyed it.
+第二天我们去了一个商场，买了一些东西送给家人。 | The next day we went to a shopping center and bought some gifts for the family.
+我们希望下次还能来这里。 | We hope we can come back here next time.
+
+# 爷爷学上网 | Grandpa learns to go online
+我爷爷今年七十岁了。 | My grandpa is seventy this year.
+过去他不会玩手机，也不会上网。 | He never used to know how to use a phone or go online.
+
+上个月，爸爸给爷爷买了一个手机。 | Last month, Dad bought Grandpa a phone.
+我每天下午教爷爷玩手机。 | Every afternoon I teach Grandpa how to use it.
+我告诉他怎么打开手机，怎么打电话，怎么上网。 | I showed him how to turn it on, how to make calls and how to go online.
+开始的时候，爷爷说："我不会，我看不懂。" | At first Grandpa said, "I can't do it. I don't understand."
+
+但是现在，爷爷已经会上网了。 | But now, Grandpa can already go online.
+他经常在网上看电影，还跟外国的朋友说话。 | He often watches films online and even talks with friends abroad.
+爷爷笑着说："学东西，什么时候都不晚！" | Grandpa smiles and says, "It's never too late to learn!"
+
+# 我的房间 | My room
+我的房间不大，但是很舒服。 | My room isn't big, but it's very comfortable.
+房间里有床、桌子和椅子。 | There's a bed, a desk and a chair in my room.
+
+床在房间的左边，桌子在右边。 | The bed is on the left side of the room, and the desk is on the right.
+桌子上面有一个电脑，还有很多书和笔。 | On the desk there's a computer and lots of books and pens.
+桌子下面是我的书包。 | Under the desk is my schoolbag.
+床旁边有一个小桌子，上面有一个手表。 | Next to the bed is a little table with a watch on it.
+
+我最喜欢的颜色是绿色，所以我房间的门是绿色的。 | My favorite color is green, so my bedroom door is green.
+每天晚上，我在房间里看书、写字、听歌。 | Every evening I read, write and listen to music in my room.
+在家里，我最喜欢我的房间。 | Of all the rooms in our home, I like mine best.

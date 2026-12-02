@@ -63,33 +63,27 @@ export function rowsPerLevel(text: string): Record<HskLevel, number> {
 
 /**
  * The HSK level of a word as the segmenter splits it. Words not on the list are split into listed
- * words (longest first, so 中国人 → 中国 + 人 and 一个 → 一 + 个), with the character list for any
- * character left over (没 → level 1), and graded by the hardest part.
+ * words, with the character list for any character left over, choosing the split whose hardest part
+ * is easiest (每个人 → 每 + 个 + 人, not 每 + 个人), and graded by that hardest part.
  * Returns null when some part isn't on either list (names, rare words).
  */
 export function hskLevelOf(word: string, levels: Map<string, { level: HskLevel }>, chars?: Map<string, { level: HskLevel }>): HskLevel | null {
   const hit = levels.get(word);
   if (hit) return hit.level;
   const letters = [...word];
-  let max = 0;
-  for (let i = 0; i < letters.length; ) {
-    let j = Math.min(letters.length, i + 6);
-    for (; j > i; j--) {
-      const part = levels.get(letters.slice(i, j).join(''));
-      if (part) {
-        max = Math.max(max, part.level);
-        break;
-      }
+  // best[i]: easiest possible "hardest part" for the first i characters (Infinity: can't be split).
+  const best = new Array<number>(letters.length + 1).fill(Infinity);
+  best[0] = 0;
+  for (let i = 0; i < letters.length; i++) {
+    if (best[i] === Infinity) continue;
+    for (let j = i + 1; j <= Math.min(letters.length, i + 6); j++) {
+      const part = letters.slice(i, j).join('');
+      const level = levels.get(part)?.level ?? (j === i + 1 ? chars?.get(part)?.level : undefined);
+      if (level !== undefined) best[j] = Math.min(best[j], Math.max(best[i], level));
     }
-    if (j === i) {
-      const c = chars?.get(letters[i]);
-      if (!c) return null;
-      max = Math.max(max, c.level);
-      j = i + 1;
-    }
-    i = j;
   }
-  return max ? (max as HskLevel) : null;
+  const result = best[letters.length];
+  return result === Infinity || result === 0 ? null : (result as HskLevel);
 }
 
 /** Display name of an HSK level: "HSK 3", or "HSK 7–9" for the advanced band. */

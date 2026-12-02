@@ -47,8 +47,8 @@ jobs:
           while true; do
             out=$(node scripts/make-audio.ts --limit 100)
             echo "$out"
-            if [ -z "$(git status --porcelain public/audio data/audio-manifest.json)" ]; then break; fi
-            git add public/audio data/audio-manifest.json
+            if [ -z "$(git status --porcelain public/audio data/audio-manifest.json data/audio-usage.json)" ]; then break; fi
+            git add public/audio data/audio-manifest.json data/audio-usage.json
             git commit -q -m "Add sentence audio"
             git pull -q --rebase origin main
             git push -q origin HEAD:main

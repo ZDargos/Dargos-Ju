@@ -245,6 +245,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0402e1544d3a6874": {
+  "lang": "zh",
+  "text": "他告诉我，做一件瓷器要经过几十道工序，从选泥、做形到画图案、烧制，每一个步骤都不能马虎。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0406cbbe9084c81e": {
   "lang": "zh",
   "text": "说话",
@@ -254,6 +260,12 @@
  "0433cdff09e71630": {
   "lang": "en",
   "text": "Cities offer more jobs and better pay, and their healthcare, education and other facilities are far more developed than in the countryside.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "043e6bea26ad9650": {
+  "lang": "en",
+  "text": "Legend has it that Qu Yuan was a minister who loved his country more than two thousand years ago.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -329,6 +341,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "050b78f88e9d7b26": {
+  "lang": "en",
+  "text": "As AI becomes more widespread, many people have begun to worry: will their jobs be taken over by machines?",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "05108a95523c79e4": {
   "lang": "zh",
   "text": "住房越来越贵，物价不断上涨，很多人工作了十几年也买不起房子。",
@@ -350,6 +368,12 @@
  "053b7fa13e1b46e2": {
   "lang": "en",
   "text": "If you can't fall asleep, drink a cup of goat milk!",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "05609bc3d9c8d378": {
+  "lang": "en",
+  "text": "Now buying tickets online is very convenient, and high-speed rail has greatly shortened the journey.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -563,6 +587,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "08ad03aa27c50c60": {
+  "lang": "zh",
+  "text": "表姐并没有失去信心，她每个周末都在店里举办读书会和小型音乐会，吸引了很多学生。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "08b3efaddbdcb498": {
   "lang": "en",
   "text": "There wasn't a single cloud in the sky this morning.",
@@ -749,6 +779,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "0b77089a78f4c780": {
+  "lang": "en",
+  "text": "It used to be very hard to buy a train ticket: many people went to queue at the station before dawn, and even then they might not get one.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "0b8ca8077a84b7a8": {
   "lang": "zh",
   "text": "儿子, 你起来吃饭吧。",
@@ -778,6 +814,12 @@
   "text": "认",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "0c07aee4faa1ffd8": {
+  "lang": "en",
+  "text": "Northerners like sweet zongzi, while southerners prefer savory ones filled with meat and egg yolk.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "0c0c54341ab7e5be": {
   "lang": "zh",
@@ -911,6 +953,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0d86e702bf5ce690": {
+  "lang": "zh",
+  "text": "有一次，他去超市买东西，因为没带现金，又不会用手机支付，结果在那里站了很久，脸色很难看。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0d9653da645ff9a4": {
   "lang": "zh",
   "text": "我住在东边，不过我在西边工作。",
@@ -1007,6 +1055,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0f17b1b3b5114bf8": {
+  "lang": "zh",
+  "text": "民宿的发展也给村庄带来了活力。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0f1beee8161b3750": {
   "lang": "zh",
   "text": "我们住在一起。",
@@ -1037,6 +1091,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0f853daaca7f4728": {
+  "lang": "en",
+  "text": "Low-carbon living means using as little energy as possible in daily life, thereby cutting carbon dioxide emissions.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "0fbc1ef2902374e0": {
   "lang": "en",
   "text": "Okay, you can video call on this computer now.",
@@ -1052,6 +1112,12 @@
  "0fccfe676d514d38": {
   "lang": "zh",
   "text": "A: 他要肉吗？B: 要。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "10300d5fca4f8a38": {
+  "lang": "zh",
+  "text": "每年春节前后，中国都会出现一场规模庞大的人口流动，人们把它叫作“春运”。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -1403,6 +1469,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "143a9c822e7d0954": {
+  "lang": "zh",
+  "text": "然而，人脸识别引发的争议也从未停止。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1446bd70827c7ff0": {
   "lang": "zh",
   "text": "我还是明年去中国。",
@@ -1565,6 +1637,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "16d698e674e68d34": {
+  "lang": "zh",
+  "text": "低碳生活，指的是在日常生活中尽量减少能源的消耗，从而减少二氧化碳的排放。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "16e2d58706733df6": {
   "lang": "zh",
   "text": "你过来看一下我的木勺子，好吗？",
@@ -1628,6 +1706,12 @@
  "178de862ba6cf1dc": {
   "lang": "zh",
   "text": "我太太不来了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "17a94e4f8329ae98": {
+  "lang": "zh",
+  "text": "其次，外卖使用了大量的一次性餐具和塑料袋，造成了严重的浪费，给环境带来了很大的压力。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -1991,6 +2075,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "1cf0c4f188b97b10": {
+  "lang": "zh",
+  "text": "春运之所以规模这么大，是因为团圆是中国人最重视的传统。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1d08c28b69d439e0": {
   "lang": "en",
   "text": "I think that as society develops, it shouldn't ignore the needs of older people.",
@@ -2111,6 +2201,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "1ee63fa1218efd44": {
+  "lang": "zh",
+  "text": "北方人喜欢吃甜粽子；南方人则更爱吃咸粽子，里面有肉和蛋黄。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1efdb51b2f1d0310": {
   "lang": "en",
   "text": "People in different regions have different tea habits: southerners like green tea, while northerners tend to prefer flower teas.",
@@ -2206,6 +2302,12 @@
   "text": "内心",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "209378a10ae8c0f8": {
+  "lang": "en",
+  "text": "As living standards rise, people live longer and longer, and the proportion of older people in China keeps growing.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "209863d27bc3a59e": {
   "lang": "en",
@@ -2615,6 +2717,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "254e9c71ca08bba0": {
+  "lang": "zh",
+  "text": "至于平台，更应该合理安排送餐时间，切实保障骑手的安全和福利。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "255a70d56c349de4": {
   "lang": "en",
   "text": "I will come in a moment.",
@@ -2744,6 +2852,12 @@
  "274f4b481113ce34": {
   "lang": "zh",
   "text": "没有什么对不起的。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "27661295c5b59fc0": {
+  "lang": "zh",
+  "text": "车站里人山人海，车厢里拥挤得连站的地方都没有。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -2927,6 +3041,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "2a1a9019501715a4": {
+  "lang": "en",
+  "text": "Second, takeaway uses a huge amount of disposable cutlery and plastic bags, which causes serious waste and puts great strain on the environment.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "2a276c7abfa64252": {
   "lang": "zh",
   "text": "你接下来的打算是什么呢？",
@@ -2948,6 +3068,12 @@
  "2a5af2152c473498": {
   "lang": "en",
   "text": "I scolded my son this morning.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "2a5da3d3231d4898": {
+  "lang": "en",
+  "text": "These things seem small, but if everyone keeps them up, the effect will be astonishing.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -3125,6 +3251,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "2cd933ef578e5ca8": {
+  "lang": "en",
+  "text": "On a quiet little street, I visited an old master who has been making porcelain for more than forty years.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "2d0c96b8761759b4": {
   "lang": "en",
   "text": "I asked a question.",
@@ -3280,6 +3412,12 @@
   "text": "A：你想休息吗？B：我不想休息，我想吃面包。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "2f88602817ca4b08": {
+  "lang": "en",
+  "text": "My cousin didn't lose confidence; she held book clubs and small concerts in the café every weekend, which drew lots of students.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "2f993ef67d211416": {
   "lang": "en",
@@ -3473,6 +3611,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "31f9693eb5203420": {
+  "lang": "en",
+  "text": "People used to think of museums as quiet, dull places whose relics were far removed from ordinary life.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "320f84a1051754ac": {
   "lang": "zh",
   "text": "我的妈妈是最美的。",
@@ -3484,6 +3628,12 @@
   "text": "I sang on the stage today.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "321aa67392581c4c": {
+  "lang": "zh",
+  "text": "以前，买一张火车票非常困难，很多人凌晨就去车站排队，即便如此，也不一定能买到票。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "321b127a31077462": {
   "lang": "en",
@@ -4451,6 +4601,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "3e3a5906700ee1e0": {
+  "lang": "zh",
+  "text": "看着他专注的样子，我不禁对他产生了深深的佩服。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "3e4be5964fba1d5c": {
   "lang": "zh",
   "text": "原因",
@@ -4961,6 +5117,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "44b1500123cc2d5c": {
+  "lang": "en",
+  "text": "Doctors point out that once nearsightedness develops it's very hard to reverse, so prevention is crucial.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "44b8c4126c5e4120": {
   "lang": "zh",
   "text": "有好几个中国人在门口。",
@@ -5393,6 +5555,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "4981f58b87157c4c": {
+  "lang": "en",
+  "text": "Once a dialect disappears, this culture will be lost along with it.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "49ac79404487b864": {
   "lang": "en",
   "text": "I'll get in touch with you this weekend.",
@@ -5537,6 +5705,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "4b8c3506dc81bbd0": {
+  "lang": "zh",
+  "text": "为了减少浪费，前几年社会上开始提倡吃多少点多少，把盘子里的饭菜吃完，不剩下食物。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "4b92e13b30efc01e": {
   "lang": "zh",
   "text": "米饭打包了吗？",
@@ -5675,6 +5849,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "4d5f08857afe05c8": {
+  "lang": "en",
+  "text": "I suddenly got nervous, my mind went blank, and it was a while before I managed to say a few words.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "4d5fed43bcfb2238": {
   "lang": "zh",
   "text": "可见，一个好的发明能不能真正发挥作用，不仅要靠技术，还要靠每个人自觉遵守规则。",
@@ -5795,6 +5975,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "4eb80140c06e6088": {
+  "lang": "zh",
+  "text": "主播在镜头前介绍商品，观众一边看一边下单，一场直播的销售额有时能达到几千万元。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "4ef3dffd0cfda92c": {
   "lang": "zh",
   "text": "A:你在干什么？ B:我在吃饭。A:你在吃什么？B:我在吃面。",
@@ -5897,6 +6083,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "4fb60f86762fcaec": {
+  "lang": "en",
+  "text": "Yet the controversy around facial recognition has never stopped.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "4fb60fdf046c2076": {
   "lang": "en",
   "text": "be",
@@ -5908,6 +6100,12 @@
   "text": "我不住这栋楼，我住西边的那栋楼。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "4fdc1cf31e27090c": {
+  "lang": "en",
+  "text": "In recent years, \"involution\" and \"lying flat\" have become buzzwords on the Chinese internet.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "4feaa233a7f96c68": {
   "lang": "en",
@@ -5926,6 +6124,12 @@
   "text": "干净",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "5020cea726a4b228": {
+  "lang": "en",
+  "text": "At the same time, the country is vigorously developing new energy such as solar and wind power and encouraging people to buy energy-saving appliances and new-energy cars.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "50278041792d8ea6": {
   "lang": "en",
@@ -6104,6 +6308,12 @@
  "5275857d87d8eb7e": {
   "lang": "en",
   "text": "before",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "52a1d289d79169cc": {
+  "lang": "en",
+  "text": "Unexpectedly, the interviewer opened with a question I hadn't thought of at all: \"Tell me about your greatest weakness.\"",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -6383,6 +6593,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "56c17d25277c7834": {
+  "lang": "en",
+  "text": "Every year around Spring Festival, China sees a vast movement of people, which is known as the \"Spring Festival rush.\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "56d806fc8ba72e24": {
   "lang": "zh",
   "text": "不用",
@@ -6458,6 +6674,12 @@
  "580b38d81108c786": {
   "lang": "zh",
   "text": "我",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "580dd5fcb25e425c": {
+  "lang": "zh",
+  "text": "接下来的问题，我回答得也很不顺利，场面十分尴尬。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -6556,6 +6778,12 @@
   "text": "可见，一杯小小的茶，包含着中国人对生活的态度。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "59b6d5fd803d9c9c": {
+  "lang": "en",
+  "text": "At the same time, the authorities should strengthen supervision so as to build a fair and orderly market.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "59c44206eae480ae": {
   "lang": "zh",
@@ -6827,6 +7055,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "5d2a00560e068ea0": {
+  "lang": "en",
+  "text": "Online articles tend to be short, and once people are used to skimming, they actually find it hard to settle down and finish a whole book.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "5d3754b72c1dd798": {
   "lang": "zh",
   "text": "且",
@@ -6986,6 +7220,12 @@
  "5f7468ef557d0b6c": {
   "lang": "zh",
   "text": "行为",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "5f7afc38d13c1cbc": {
+  "lang": "zh",
+  "text": "如今，网上购票已经十分便捷，高铁也让路程大大缩短了。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -7169,6 +7409,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "61c1ec6fadb8cc40": {
+  "lang": "en",
+  "text": "As for the platforms, they should all the more set reasonable delivery times and genuinely protect riders' safety and welfare.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "61c382e04dfc3d28": {
   "lang": "en",
   "text": "father",
@@ -7259,6 +7505,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "623797405c357840": {
+  "lang": "zh",
+  "text": "更严重的是，一些骗子利用这些信息进行欺骗，使不少人遭受了巨大的经济损失。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6242c61897734f96": {
   "lang": "zh",
   "text": "你说得太快了！",
@@ -7334,6 +7586,12 @@
  "6375769952c5bcf4": {
   "lang": "zh",
   "text": "A: 你为什么想学汉语？B: 因为我的女朋友是中国人。A: 嗯！所以你想和她在一起。B: 对！我们在一起3年了。我想学好汉语，然后我就可以在中国找工作了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "637af855dbe60894": {
+  "lang": "zh",
+  "text": "不少游人说，住在这里，身心都得到了放松。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -7660,6 +7918,12 @@
   "text": "后",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "675a67fdd43b5560": {
+  "lang": "en",
+  "text": "Many older people live alone and can't help feeling lonely.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "676400b0af778bdc": {
   "lang": "en",
@@ -8147,6 +8411,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "6d9c91d150244be0": {
+  "lang": "zh",
+  "text": "医生指出，近视一旦形成，就很难恢复，因此预防至关重要。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6dbe8dde831790be": {
   "lang": "en",
   "text": "as",
@@ -8567,6 +8837,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "73bdf4221c1d9034": {
+  "lang": "en",
+  "text": "How to strike a balance between fairness and diversity is still a subject worth exploring in depth.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "73e18fd9385681b6": {
   "lang": "en",
   "text": "really",
@@ -8630,6 +8906,12 @@
  "74fd002f37398334": {
   "lang": "en",
   "text": "hasn't",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "74ff7d1eb4fb685c": {
+  "lang": "en",
+  "text": "Once he went shopping at the supermarket without cash, and since he didn't know how to pay by phone, he ended up standing there for ages, looking very upset.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -8855,6 +9137,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "787cc402a54bf0e4": {
+  "lang": "zh",
+  "text": "现在我也成为了一名老师，我希望能像李老师一样，用耐心和鼓励去改变更多学生的命运。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "78aacfb8872246d0": {
   "lang": "zh",
   "text": "我马上下来。",
@@ -8882,6 +9170,12 @@
  "78ed634d952141f2": {
   "lang": "zh",
   "text": "想要",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "7900555166ccc4d4": {
+  "lang": "zh",
+  "text": "在一条安静的小街上，我拜访了一位做了四十多年瓷器的老师父。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -8984,6 +9278,12 @@
  "79c6bdc486e351e4": {
   "lang": "en",
   "text": "Later we sang songs and played games together, and gradually they came to see me as a good friend.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "79d09f65b0cd1e28": {
+  "lang": "en",
+  "text": "At Chinese tables there has long been a habit: when you treat guests, you must order plenty of dishes so the host doesn't look stingy.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -9617,6 +9917,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "82007d6a66b97084": {
+  "lang": "en",
+  "text": "First, don't click on unfamiliar links or scan QR codes of unknown origin.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "821359f68b0f3ae2": {
   "lang": "zh",
   "text": "末",
@@ -9791,6 +10097,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "83c402e39837e2c8": {
+  "lang": "en",
+  "text": "Watching how focused he was, I couldn't help feeling deep admiration for him.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "83cff9a17f0a9ffe": {
   "lang": "en",
   "text": "he",
@@ -9890,6 +10202,12 @@
  "85794fc652f8bca4": {
   "lang": "zh",
   "text": "你打开门，我有话要说。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "85d15a7ee4b83934": {
+  "lang": "zh",
+  "text": "国家已经制定了相关的法律，对随意收集和出售个人信息的行为进行严厉的处罚。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -10349,6 +10667,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "8bf0d010e90c6624": {
+  "lang": "en",
+  "text": "Hosts present products on camera, viewers place orders as they watch, and a single livestream can sometimes sell tens of millions of yuan.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "8bf5ca64122e0ff4": {
   "lang": "en",
   "text": "wasn't",
@@ -10372,6 +10696,12 @@
   "text": "man",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "8c1dad574cfe134c": {
+  "lang": "zh",
+  "text": "与此同时，国家也在大力发展太阳能、风力发电等新能源，鼓励大家购买节能的电器和新能源汽车。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "8c42dc6ce7f91e32": {
   "lang": "en",
@@ -10426,6 +10756,12 @@
   "text": "Hello, Mom!",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "8d130cbc6a30ffec": {
+  "lang": "zh",
+  "text": "这些事情看起来微小，可是如果每个人都能坚持，效果将是惊人的。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "8d20beb8c3728228": {
   "lang": "en",
@@ -10799,6 +11135,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "92299418f1bf0fe8": {
+  "lang": "en",
+  "text": "The guesthouses have also brought new life to the village.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "922b102656ae1b42": {
   "lang": "zh",
   "text": "矛",
@@ -10961,6 +11303,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "9491d7bdcae790d8": {
+  "lang": "zh",
+  "text": "近几年，“内卷”和“躺平”成了中国网络上的热门词汇。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "9494d8a966db9448": {
   "lang": "zh",
   "text": "A: 几点钟了？B: 5点了",
@@ -11003,6 +11351,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "94eb9ab86d650b54": {
+  "lang": "zh",
+  "text": "不少老人独自生活，难免感到孤独和寂寞。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "94f757fb94401ce8": {
   "lang": "zh",
   "text": "A: 你下午吃面包吗？B: 我吃。",
@@ -11012,6 +11366,12 @@
  "94fae8cfbad05dae": {
   "lang": "en",
   "text": "expensive",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "95000db4c26d0e04": {
+  "lang": "en",
+  "text": "However busy work has been during the year, at Spring Festival every family longs to sit down together for New Year's Eve dinner.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -11126,6 +11486,12 @@
  "964a92725bd5435a": {
   "lang": "zh",
   "text": "察",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "96699e9307bf6a18": {
+  "lang": "zh",
+  "text": "相传，屈原是两千多年前一位热爱祖国的大臣。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -11555,6 +11921,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "9c843990738a7720": {
+  "lang": "en",
+  "text": "Of course, some worry that too many tourists will damage the village's original ecology, which is something everyone should think about seriously.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "9ca4824f2934ba7c": {
   "lang": "zh",
   "text": "啤酒",
@@ -11578,6 +11950,12 @@
   "text": "The A380 is a big plane.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "9cc86d873b5c1750": {
+  "lang": "zh",
+  "text": "另一方面，电子产品日益普及，很多孩子一有空闲就拿起手机或平板电脑玩游戏、看动漫。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "9cead0a8ccef06a4": {
   "lang": "en",
@@ -11614,6 +11992,12 @@
   "text": "A: Look at that woman in white; I want to go over and see if she's pretty. B: No need! I already looked; she's not that pretty.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "9d6a70847f8fee7c": {
+  "lang": "zh",
+  "text": "如何在公平与多元之间找到平衡，仍然是一个值得深入探讨的课题。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "9d71c0efbda290ac": {
   "lang": "zh",
@@ -11885,6 +12269,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "a0c40faa1b125ff0": {
+  "lang": "zh",
+  "text": "另外，直播间热烈的气氛也很容易让人冲动消费，买回很多根本用不上的东西。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a0c5919fa85455d4": {
   "lang": "en",
   "text": "Please close the door after you come in.",
@@ -12119,6 +12509,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "a35c80d8a8342084": {
+  "lang": "zh",
+  "text": "网上的文章往往很短，人们习惯了快速浏览以后，反而难以安静下来读完一本完整的书。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a3685adb81d6f81e": {
   "lang": "en",
   "text": "dry",
@@ -12262,6 +12658,12 @@
   "text": "做茶也很讲究，水的温度、茶叶的数量和等待的时间，都会影响茶的口味。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "a52db63dead29b44": {
+  "lang": "en",
+  "text": "Stations were packed with people, and the carriages were so crowded there wasn't even room to stand.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "a54e7c91d0182628": {
   "lang": "zh",
@@ -12617,6 +13019,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "ab713594c410ef38": {
+  "lang": "zh",
+  "text": "首先，不要随意点击陌生的链接，也不要随手扫描来路不明的二维码。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ab778175bb5c906e": {
   "lang": "zh",
   "text": "担心",
@@ -12713,9 +13121,21 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "ac56b5d68317f304": {
+  "lang": "zh",
+  "text": "同时，有关部门也应该加强监督，以便建立一个公正、有序的市场。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ac8fa3aa9d18c5ce": {
   "lang": "zh",
   "text": "还好",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "acc9bba16b6b31b0": {
+  "lang": "zh",
+  "text": "一旦方言消失了，这些文化也会随之丧失。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -12826,6 +13246,12 @@
   "text": "To our friendship, cheers!",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "ade3e1b201ec7c08": {
+  "lang": "zh",
+  "text": "他毫无保留地把自己的技艺传授给他们，希望这门古老的技艺能够一直传承下去。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "ae0023cdcae6c784": {
   "lang": "zh",
@@ -13247,6 +13673,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b413fd80d2694014": {
+  "lang": "en",
+  "text": "He passes on his skills to them without holding anything back, hoping this ancient craft will continue to be handed down.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b41925cae8f74efc": {
   "lang": "zh",
   "text": "四周",
@@ -13391,6 +13823,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b6b515225678d464": {
+  "lang": "en",
+  "text": "Now I'm a teacher too, and I hope that like Ms. Li, I can change more students' lives with patience and encouragement.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b6b521ba4d77bc48": {
   "lang": "zh",
   "text": "我的儿子坐在桌子上说话。",
@@ -13499,6 +13937,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b81e5a4597e7e4b8": {
+  "lang": "en",
+  "text": "However, experts believe that rather than feeling anxious, it's better to adapt actively to the change.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b84cbde127c1603c": {
   "lang": "en",
   "text": "Later I got into a very good university, and literature was exactly what I studied.",
@@ -13556,6 +14000,12 @@
  "b8e5feb980f86e34": {
   "lang": "en",
   "text": "won't",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "b94aa4b50736e630": {
+  "lang": "en",
+  "text": "But however thoughtful the services society provides, what older people need most is still the company and care of their families.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -13670,6 +14120,12 @@
  "bb4df2b175996fcc": {
   "lang": "zh",
   "text": "已",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "bb693ff72439362c": {
+  "lang": "zh",
+  "text": "随着生活水平的提高，人们的寿命越来越长，中国老年人口的比重也在不断增加。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -13919,6 +14375,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "be61baa9b97551f0": {
+  "lang": "zh",
+  "text": "面对这样的危机，“低碳生活”的理念日益受到人们的认可。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "be7b7a70304f2584": {
   "lang": "en",
   "text": "The advantages of reading on a phone are obvious: it's convenient, fast and full of varied content.",
@@ -13936,6 +14398,12 @@
   "text": "你的手机丢了吗？",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "bed329208af194b0": {
+  "lang": "en",
+  "text": "For rural areas, livestreams have also helped farmers sell local produce all over the country, helping many farmers escape poverty.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "bed584b414bd7c94": {
   "lang": "zh",
@@ -14345,6 +14813,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "c41922dbd060a194": {
+  "lang": "en",
+  "text": "However, under the logic of \"traffic above all,\" some problems have gradually come to light.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "c42512dc5b4d846e": {
   "lang": "zh",
   "text": "班",
@@ -14588,6 +15062,12 @@
  "c76414ca5ac5e818": {
   "lang": "zh",
   "text": "以为",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "c764a7ec27a98f24": {
+  "lang": "zh",
+  "text": "然而，专家认为，与其感到焦虑，不如积极地去适应变化。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -14975,6 +15455,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "cdc3c0660433d018": {
+  "lang": "en",
+  "text": "On the other, electronic devices are increasingly common, and many children pick up a phone or tablet to play games or watch cartoons as soon as they have free time.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "cdcaff0cb6154430": {
   "lang": "en",
   "text": "In recent years, some young people have done the opposite and gone back to their hometowns to start businesses.",
@@ -15038,6 +15524,12 @@
  "ce42980d898182dc": {
   "lang": "zh",
   "text": "我有三种桌子。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "ce5824bec86762d4": {
+  "lang": "zh",
+  "text": "不过，无论社会提供多么周到的服务，老人们最需要的，依旧是家人的陪伴和关怀。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -15206,6 +15698,12 @@
  "d017f653784e7eb0": {
   "lang": "zh",
   "text": "题",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "d02c2b3659179018": {
+  "lang": "zh",
+  "text": "然而，在流量至上的逻辑下，一些问题也逐渐暴露出来。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -15442,6 +15940,12 @@
   "text": "A: 这有什么？B: 什么都没有。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "d3cd3fddc9463208": {
+  "lang": "en",
+  "text": "Besides, the lively atmosphere of a livestream can easily lead to impulse buying of things you'll never use.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "d3fd3f83b603c27e": {
   "lang": "zh",
@@ -15779,6 +16283,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "d8b80474935df408": {
+  "lang": "zh",
+  "text": "我一下子紧张起来，脑子里什么都想不起来，过了好一会儿才勉强说了几句。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "d8c5d86e447e379e": {
   "lang": "en",
   "text": "How about resting for a day?",
@@ -15952,6 +16462,12 @@
   "text": "A: Should I come over? B: Come over! A: OK! I will come over right away.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "dc9458d2594311c4": {
+  "lang": "zh",
+  "text": "在中国的餐桌上，人们一直有一个习惯：请客吃饭的时候，菜一定要点得多一些，以免显得主人小气。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "dcc2f262b77ecf50": {
   "lang": "zh",
@@ -16199,6 +16715,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "e023d7452b716d8e": {
+  "lang": "zh",
+  "text": "不料，面试官一开始就问了一个我完全没想到的问题：“请你说一说自己最大的弱点。”",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "e0253ef04a42e516": {
   "lang": "zh",
   "text": "玉",
@@ -16232,6 +16754,12 @@
  "e06ec49147ed650c": {
   "lang": "en",
   "text": "Hello, beautiful.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "e07cb8286c0cf9b0": {
+  "lang": "en",
+  "text": "More seriously, some fraudsters use this information to cheat people, and many have suffered huge financial losses.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -16448,6 +16976,12 @@
  "e36189518978554a": {
   "lang": "en",
   "text": "bottom",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "e370a5804255e234": {
+  "lang": "en",
+  "text": "The country has passed relevant laws that severely punish illegally collecting and selling personal information.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -16895,6 +17429,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "e9b069378bb962dc": {
+  "lang": "zh",
+  "text": "当然，也有人担心，游客太多会破坏乡村原本的生态，这是值得大家认真思考的问题。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "e9c33e334c1f85d4": {
   "lang": "zh",
   "text": "我在台上唱歌。",
@@ -17123,6 +17663,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "ed1356f077a252f4": {
+  "lang": "zh",
+  "text": "过去，很多人觉得博物馆是一个安静又枯燥的地方，里面的文物离普通人的生活太遥远了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ed2a0c670e714af8": {
   "lang": "zh",
   "text": "的",
@@ -17156,6 +17702,12 @@
  "ed7d4682ae9e82f0": {
   "lang": "en",
   "text": "My buddy is coming over today, and I'm so happy.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "ed8dc6d0c61ae6a4": {
+  "lang": "en",
+  "text": "Lots of visitors say staying here relaxes both body and mind.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -17201,6 +17753,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "eebd701ca70e2260": {
+  "lang": "en",
+  "text": "He told me that making one piece of porcelain takes dozens of steps, from choosing the clay and shaping it to painting the pattern and firing it, and no step can be done carelessly.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "eec6067c0a4c7b34": {
   "lang": "en",
   "text": "weren't",
@@ -17212,6 +17770,12 @@
   "text": "边",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "ef0da8d9acdd95d8": {
+  "lang": "en",
+  "text": "Faced with this crisis, the idea of \"low-carbon living\" is gaining more and more acceptance.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "ef2ba6433be93f7c": {
   "lang": "en",
@@ -17561,6 +18125,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "f3f94f9cffd64c3e": {
+  "lang": "zh",
+  "text": "随着人工智能日益普及，不少人开始担忧：自己的工作会不会被机器取代？",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "f3fa44eead849e5e": {
   "lang": "en",
   "text": "row",
@@ -17632,6 +18202,12 @@
   "text": "I'm tired today because the company had meetings all day.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "f4e6a80f52e7fa14": {
+  "lang": "zh",
+  "text": "对于农村地区来说，直播还帮助农民把当地的农产品卖到了全国各地，帮助不少农民摆脱了贫困。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "f4fd77997b0ee740": {
   "lang": "zh",
@@ -17951,6 +18527,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "f9848d880ba58684": {
+  "lang": "en",
+  "text": "My answers to the following questions didn't go well either, and it was very awkward.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "f987126cdfa1c678": {
   "lang": "zh",
   "text": "我还是早上来吧。",
@@ -18044,6 +18626,12 @@
  "fade042ad29f96ce": {
   "lang": "en",
   "text": "love",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "faf3d8b311a48dec": {
+  "lang": "en",
+  "text": "The rush is so huge because reunion is the tradition Chinese people value most.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -18146,6 +18734,12 @@
  "fc2b9bea42a51840": {
   "lang": "en",
   "text": "Not sleeping enough for a long time leaves people with no energy during the day, unable to concentrate, and can even lead to all kinds of illness.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "fc2f03e082c546c4": {
+  "lang": "en",
+  "text": "To reduce waste, a few years ago people began to be encouraged to order only what they can eat and to finish the food on their plates, leaving nothing behind.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -18326,6 +18920,12 @@
  "fe9eea21937e522e": {
   "lang": "zh",
   "text": "三加几是十？",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "fea46fa0c52e5388": {
+  "lang": "zh",
+  "text": "不管一年里工作多么繁忙，到了春节，家家户户都盼望着一家人能坐在一起吃一顿年夜饭。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },

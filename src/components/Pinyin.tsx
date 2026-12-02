@@ -103,19 +103,42 @@ export function PinyinText({ tokens, text, lexicon, show, lang = 'zh', className
     );
   return (
     <span className={`${lang === 'zh' ? 'zh ' : 'en-words '}pinyin-text${flow ? ' flow' : ''} ${className ?? ''}`} style={style} lang={ops.speech}>
-      {tokens.map((tok, i) => {
-        const tap = onWord && ops.isWord(tok);
-        return (
-          <span
-            key={i}
-            className={`pinyin-word${lang === 'en' && /^[,.!?;:%)]$/.test(tok) ? ' punct' : ''}${tap ? ' tap-word' : ''}`}
-            {...(tap ? { role: 'button', tabIndex: 0, onClick: () => onWord(tok), onKeyDown: (e: React.KeyboardEvent) => e.key === 'Enter' && onWord(tok) } : {})}
-          >
-            <span className="py">{(ops.isWord(tok) && lookup(lexicon, tok)?.py) || ' '}</span>
-            <span>{tok}</span>
-          </span>
-        );
+      {(flow ? keepTogether(tokens) : tokens.map((_, i) => [i])).map((group) => {
+        const words = group.map((i) => {
+          const tok = tokens[i];
+          const tap = onWord && ops.isWord(tok);
+          return (
+            <span
+              key={i}
+              className={`pinyin-word${lang === 'en' && /^[,.!?;:%)]$/.test(tok) ? ' punct' : ''}${tap ? ' tap-word' : ''}`}
+              {...(tap ? { role: 'button', tabIndex: 0, onClick: () => onWord(tok), onKeyDown: (e: React.KeyboardEvent) => e.key === 'Enter' && onWord(tok) } : {})}
+            >
+              <span className="py">{(ops.isWord(tok) && lookup(lexicon, tok)?.py) || '\u00a0'}</span>
+              <span>{tok}</span>
+            </span>
+          );
+        });
+        return group.length === 1 ? words[0] : <span key={`g${group[0]}`} className="py-group">{words}</span>;
       })}
     </span>
   );
+}
+
+const CLOSING = /^[，。、；：！？”’）》…,.!?;:)%]+$/;
+const OPENING = /^[“‘（《(]+$/;
+
+/** Groups token indexes so punctuation never starts or ends a line on its own in flowing text. */
+function keepTogether(tokens: string[]): number[][] {
+  const groups: number[][] = [];
+  let open: number[] = [];
+  tokens.forEach((tok, i) => {
+    if (CLOSING.test(tok) && groups.length && !open.length) groups[groups.length - 1].push(i);
+    else if (OPENING.test(tok)) open.push(i);
+    else {
+      groups.push([...open, i]);
+      open = [];
+    }
+  });
+  if (open.length) groups.push(open);
+  return groups;
 }

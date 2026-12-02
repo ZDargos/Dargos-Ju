@@ -554,6 +554,7 @@ html.kbd-tight .pinned-game .review-top { margin-bottom: 2px; }
 .tap-word:hover, .tap-word:focus-visible { background: var(--surface-2); outline: none; }
 .pinyin-text.flow { display: inline; }
 .pinyin-text.flow .pinyin-word { display: inline-flex; vertical-align: bottom; margin: 0 1px 6px 0; }
+.pinyin-text.flow .py-group { display: inline-flex; vertical-align: bottom; white-space: nowrap; }
 .en-words.pinyin-text.flow .pinyin-word { margin-right: 0.3em; }
 .en-words.pinyin-text.flow .pinyin-word.punct { margin-left: -0.3em; }
 .reader-footer {

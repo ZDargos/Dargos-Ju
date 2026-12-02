@@ -43,6 +43,10 @@ export default function Reader() {
     run.current++;
     stopSpeaking();
   }, []);
+  // Open at the top, not wherever the list was scrolled to.
+  useLayoutEffect(() => {
+    window.scrollTo(0, 0);
+  }, [id]);
 
   // Switching languages keeps the sentence at the top of the screen in place.
   const flip = () => {

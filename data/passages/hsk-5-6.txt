@@ -2,7 +2,7 @@
 // Patterns: 之所以…是因为, 与其…不如, 即便…也, 以免, 以便, 至于, 难免, 依旧, 日益, 进而, 不禁, 不料, 毫无.
 
 # 春运 | The Spring Festival rush
-每年春节前后，中国都会出现一场规模庞大的人口流动，人们把它叫作"春运"。 | Every year around Spring Festival, China sees a vast movement of people, which is known as the "Spring Festival rush."
+每年春节前后，中国都会出现一场规模庞大的人口流动，人们把它叫作“春运”。 | Every year around Spring Festival, China sees a vast movement of people, which is known as the "Spring Festival rush."
 在短短四十天里，几亿人从城市回到家乡，再从家乡返回城市。 | In just forty days, hundreds of millions of people travel from the cities back to their hometowns, and then back to the cities again.
 
 春运之所以规模这么大，是因为团圆是中国人最重视的传统。 | The rush is so huge because reunion is the tradition Chinese people value most.
@@ -62,7 +62,7 @@
 大学毕业那年，我参加了一家知名公司的面试。 | The year I graduated from university, I had an interview at a well-known company.
 为了这次面试，我准备了整整一个星期，自认为把可能遇到的问题都想到了。 | I prepared for a whole week and thought I'd covered every possible question.
 
-不料，面试官一开始就问了一个我完全没想到的问题："请你说一说自己最大的弱点。" | Unexpectedly, the interviewer opened with a question I hadn't thought of at all: "Tell me about your greatest weakness."
+不料，面试官一开始就问了一个我完全没想到的问题：“请你说一说自己最大的弱点。” | Unexpectedly, the interviewer opened with a question I hadn't thought of at all: "Tell me about your greatest weakness."
 我一下子紧张起来，脑子里什么都想不起来，过了好一会儿才勉强说了几句。 | I suddenly got nervous, my mind went blank, and it was a while before I managed to say a few words.
 接下来的问题，我回答得也很不顺利，场面十分尴尬。 | My answers to the following questions didn't go well either, and it was very awkward.
 
@@ -121,14 +121,14 @@
 可是最近几年，去博物馆参观成了年轻人的一种时尚。 | But in recent years, visiting museums has become fashionable among young people.
 节假日的时候，一些著名的博物馆门口排起了长队，门票往往要提前好几天预约。 | On holidays, long queues form outside some famous museums, and tickets often need to be booked days in advance.
 
-这种"博物馆热"是怎么兴起的呢？ | How did this museum craze start?
-首先，很多博物馆改变了传统的展览方式，利用多媒体技术，让古老的文物"活"了起来。 | First, many museums changed the traditional way of exhibiting, using multimedia technology to bring ancient relics "to life."
+这种“博物馆热”是怎么兴起的呢？ | How did this museum craze start?
+首先，很多博物馆改变了传统的展览方式，利用多媒体技术，让古老的文物“活”了起来。 | First, many museums changed the traditional way of exhibiting, using multimedia technology to bring ancient relics "to life."
 其次，一些电视节目用讲故事的方法介绍文物背后的历史，引发了观众浓厚的兴趣。 | Second, some TV programs introduced the history behind relics by telling stories, sparking viewers' keen interest.
 此外，博物馆还推出了各种各样精美的纪念品，比如印着古代图案的书包和杯子，深受年轻人的欢迎。 | Museums have also launched all kinds of beautiful souvenirs, such as bags and cups printed with ancient patterns, which are very popular with young people.
 
 在我看来，博物馆热是一件好事。 | In my view, the museum craze is a good thing.
 走进博物馆，我们可以看到古人的智慧，感受中华文明的魅力，进而更加了解自己的文化。 | Walking into a museum, we can see the wisdom of the ancients and feel the charm of Chinese civilization, and in turn understand our own culture better.
-正如一位馆长所说："每一件文物，都是一个等待被倾听的故事。" | As one museum director put it, "Every relic is a story waiting to be heard."
+正如一位馆长所说：“每一件文物，都是一个等待被倾听的故事。” | As one museum director put it, "Every relic is a story waiting to be heard."
 
 # 谁来照顾老人 | Who will look after the elderly?
 随着生活水平的提高，人们的寿命越来越长，中国老年人口的比重也在不断增加。 | As living standards rise, people live longer and longer, and the proportion of older people in China keeps growing.
@@ -140,7 +140,7 @@
 
 近年来，养老的方式日益多元。 | In recent years, ways of caring for the elderly have become more diverse.
 有的老人住进了养老院，那里有专业的护士和医生，还有许多同龄人可以一起下棋、跳舞。 | Some older people have moved into care homes, where there are professional nurses and doctors and many people their own age to play chess and dance with.
-有的社区建立了"老年食堂"，为老人提供实惠又营养的饭菜。 | Some neighborhoods have set up "seniors' canteens" that provide good-value, nutritious meals.
+有的社区建立了“老年食堂”，为老人提供实惠又营养的饭菜。 | Some neighborhoods have set up "seniors' canteens" that provide good-value, nutritious meals.
 还有的城市鼓励年轻志愿者定期上门看望老人，陪他们聊聊天。 | Some cities encourage young volunteers to visit older people at home regularly and chat with them.
 
 不过，无论社会提供多么周到的服务，老人们最需要的，依旧是家人的陪伴和关怀。 | But however thoughtful the services society provides, what older people need most is still the company and care of their families.
@@ -155,8 +155,8 @@
 这样的对比，不得不让人感到心疼。 | Such a contrast can't help but make your heart ache.
 
 为了减少浪费，前几年社会上开始提倡吃多少点多少，把盘子里的饭菜吃完，不剩下食物。 | To reduce waste, a few years ago people began to be encouraged to order only what they can eat and to finish the food on their plates, leaving nothing behind.
-许多餐厅也积极行动起来，推出了"小份菜"和"半份菜"，以便顾客按需要点菜。 | Many restaurants responded actively by offering "small portions" and "half portions" so customers can order according to their needs.
-有的餐厅还会主动提醒顾客："菜已经够了，不够的话再加。" | Some restaurants even remind customers, "That's enough food; you can order more if needed."
+许多餐厅也积极行动起来，推出了“小份菜”和“半份菜”，以便顾客按需要点菜。 | Many restaurants responded actively by offering "small portions" and "half portions" so customers can order according to their needs.
+有的餐厅还会主动提醒顾客：“菜已经够了，不够的话再加。” | Some restaurants even remind customers, "That's enough food; you can order more if needed."
 吃不完的饭菜，服务员也会帮忙打包带走。 | Waiters will also help pack up any food you can't finish to take home.
 
 每一粒粮食，都包含着农民的汗水。 | Every grain contains the sweat of farmers.
@@ -182,7 +182,7 @@
 众所周知，二氧化碳排放过多，是造成全球气候变暖的主要原因。 | As everyone knows, excessive carbon dioxide emissions are the main cause of global warming.
 近年来，各地极端天气频繁出现，夏天越来越炎热，有的地方发生了严重的干旱，有的地方却遭遇了洪水。 | In recent years extreme weather has become frequent: summers are hotter and hotter, some places have suffered severe drought, while others have been hit by floods.
 
-面对这样的危机，"低碳生活"的理念日益受到人们的认可。 | Faced with this crisis, the idea of "low-carbon living" is gaining more and more acceptance.
+面对这样的危机，“低碳生活”的理念日益受到人们的认可。 | Faced with this crisis, the idea of "low-carbon living" is gaining more and more acceptance.
 低碳生活，指的是在日常生活中尽量减少能源的消耗，从而减少二氧化碳的排放。 | Low-carbon living means using as little energy as possible in daily life, thereby cutting carbon dioxide emissions.
 
 其实，低碳生活并不难，从身边的小事就可以做起。 | In fact, low-carbon living isn't hard; you can start with small everyday things.
@@ -200,8 +200,8 @@
 他告诉我，做一件瓷器要经过几十道工序，从选泥、做形到画图案、烧制，每一个步骤都不能马虎。 | He told me that making one piece of porcelain takes dozens of steps, from choosing the clay and shaping it to painting the pattern and firing it, and no step can be done carelessly.
 有时候，花了一个多月精心做出来的作品，在最后烧制的时候坏了，所有的努力就白白浪费了。 | Sometimes a piece he has spent over a month carefully making breaks in the final firing, and all the effort is wasted.
 
-"难道您不觉得可惜吗？"我问。 | "Don't you feel that's a pity?" I asked.
-老师父笑了笑说："做瓷器就像做人，急不得。失败了，就重新再来。" | The master smiled and said, "Making porcelain is like being a person: you can't rush it. If you fail, you start again from the beginning."
+“难道您不觉得可惜吗？”我问。 | "Don't you feel that's a pity?" I asked.
+老师父笑了笑说：“做瓷器就像做人，急不得。失败了，就重新再来。” | The master smiled and said, "Making porcelain is like being a person: you can't rush it. If you fail, you start again from the beginning."
 
 这些年，老师父收了十几个徒弟，其中有好几个是大学毕业的年轻人。 | Over the years, the master has taken on a dozen or so apprentices, several of them young university graduates.
 他毫无保留地把自己的技艺传授给他们，希望这门古老的技艺能够一直传承下去。 | He passes on his skills to them without holding anything back, hoping this ancient craft will continue to be handed down.

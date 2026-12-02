@@ -2,11 +2,11 @@
 // Written register: 鉴于, 乃至, 况且, 何况, 势必, 归根结底, 显而易见, 与此同时, 就…而言, 以至于, 不容忽视, idioms.
 
 # 内卷与躺平 | Involution and lying flat
-近几年，"内卷"和"躺平"成了中国网络上的热门词汇。 | In recent years, "involution" and "lying flat" have become buzzwords on the Chinese internet.
-所谓"内卷"，是指在资源有限的情况下，人们为了争夺同样的机会而不断加大投入，结果每个人都更加疲惫，整体的收益却并没有提高。 | "Involution" refers to people pouring in ever more effort to compete for the same opportunities when resources are limited, so that everyone ends up more exhausted while the overall gains don't rise at all.
+近几年，“内卷”和“躺平”成了中国网络上的热门词汇。 | In recent years, "involution" and "lying flat" have become buzzwords on the Chinese internet.
+所谓“内卷”，是指在资源有限的情况下，人们为了争夺同样的机会而不断加大投入，结果每个人都更加疲惫，整体的收益却并没有提高。 | "Involution" refers to people pouring in ever more effort to compete for the same opportunities when resources are limited, so that everyone ends up more exhausted while the overall gains don't rise at all.
 比如，一家公司原本要求员工六点下班，后来有人主动加班到八点，其他人唯恐落后，也只好跟着加班，久而久之，加班就成了不成文的规定。 | For example, a company originally let staff leave at six; then someone started voluntarily working until eight, others feared falling behind and followed suit, and over time overtime became an unwritten rule.
 
-与"内卷"相对的，是"躺平"。 | The opposite of "involution" is "lying flat."
+与“内卷”相对的，是“躺平”。 | The opposite of "involution" is "lying flat."
 一些年轻人厌倦了无休止的竞争，干脆放弃买房、升职等目标，只做最低限度的工作，过一种低欲望的生活。 | Some young people, tired of endless competition, simply give up goals like buying a home or getting promoted, do only the bare minimum of work, and live a life of low desires.
 
 对于这种现象，社会上的看法截然不同。 | Views on this phenomenon are sharply divided.
@@ -21,7 +21,7 @@
 
 城市化带来了更便利的生活和更多的发展机会，然而，它也悄然改变着人们与故乡之间的联系。 | Urbanization has brought a more convenient life and more opportunities, yet it has also quietly changed people's ties to their hometowns.
 不少人在城市里打拼多年，回到老家时却发现，儿时嬉戏的小河被填平了，熟悉的老街被拆除了，就连乡音也渐渐陌生了。 | Many people who have worked hard in the city for years return home to find that the stream they played in as children has been filled in, the familiar old streets demolished, and even the local accent has grown strange.
-那种"故乡还在，却已回不去"的失落感，便是人们常说的"乡愁"。 | That sense of loss, of a hometown that is still there yet can no longer be returned to, is what people call "xiangchou," homesickness.
+那种“故乡还在，却已回不去”的失落感，便是人们常说的“乡愁”。 | That sense of loss, of a hometown that is still there yet can no longer be returned to, is what people call "xiangchou," homesickness.
 
 值得欣慰的是，近年来，越来越多的地方开始意识到保护传统村落的重要性。 | Encouragingly, in recent years more and more places have begun to realize the importance of protecting traditional villages.
 它们在发展经济的同时，尽量保留古建筑和原有的风貌，避免千篇一律的改造。 | While developing the economy, they try to preserve old buildings and the original character of the place, avoiding cookie-cutter redevelopment.
@@ -46,7 +46,7 @@
 # 丝绸之路 | The Silk Road
 两千多年前的汉朝，张骞奉皇帝之命出使西域，历经十几年的艰险，开辟了一条连接东西方的通道。 | More than two thousand years ago, during the Han dynasty, Zhang Qian was sent by the emperor on a mission to the Western Regions; after over a decade of hardship and danger, he opened up a route linking East and West.
 这条通道从长安出发，穿越沙漠和高山，一直延伸到中亚、西亚，乃至地中海沿岸。 | The route set out from Chang'an, crossed deserts and high mountains, and stretched all the way to Central and West Asia and even the shores of the Mediterranean.
-由于中国的丝绸是沿途最受欢迎的商品，后人便称之为"丝绸之路"。 | Since Chinese silk was the most popular commodity along the way, later generations called it the "Silk Road."
+由于中国的丝绸是沿途最受欢迎的商品，后人便称之为“丝绸之路”。 | Since Chinese silk was the most popular commodity along the way, later generations called it the "Silk Road."
 
 在此后的一千多年里，一批又一批的商人赶着骆驼，在这条路上往来不绝。 | Over the following thousand-plus years, wave after wave of merchants drove their camels back and forth along this road.
 中国的丝绸、瓷器和茶叶源源不断地运往西方，而葡萄、核桃、胡萝卜等物产也由此传入中国。 | China's silk, porcelain and tea flowed steadily westward, while grapes, walnuts, carrots and other produce came into China by the same route.
@@ -58,32 +58,32 @@
 时至今日，古老的驼铃声早已远去，但丝绸之路所代表的开放与交流的精神，依然具有深远的现实意义。 | Today, the old camel bells have long since faded away, but the spirit of openness and exchange that the Silk Road stands for still has profound relevance.
 
 # 孔子的教育思想 | Confucius on education
-孔子是中国古代伟大的思想家和教育家，被后人尊称为"万世师表"。 | Confucius was a great thinker and educator of ancient China, revered by later generations as "the model teacher for all ages."
+孔子是中国古代伟大的思想家和教育家，被后人尊称为“万世师表”。 | Confucius was a great thinker and educator of ancient China, revered by later generations as "the model teacher for all ages."
 他生活在两千五百多年前的春秋时期，一生致力于教育事业，据说弟子多达三千人。 | He lived more than 2,500 years ago in the Spring and Autumn period and devoted his life to education; he is said to have had as many as three thousand disciples.
 
 在孔子之前，只有贵族子弟才有资格接受教育。 | Before Confucius, only the children of nobles were entitled to an education.
-孔子却主张"有教无类"，认为无论出身贵贱、贫富，人人都有受教育的权利。 | Confucius, however, advocated "education without distinction," holding that everyone, whether born high or low, rich or poor, had the right to be educated.
+孔子却主张“有教无类”，认为无论出身贵贱、贫富，人人都有受教育的权利。 | Confucius, however, advocated "education without distinction," holding that everyone, whether born high or low, rich or poor, had the right to be educated.
 这一主张在当时可谓石破天惊，打破了贵族对知识的垄断。 | This idea was groundbreaking at the time and broke the nobility's monopoly on knowledge.
 
-孔子还提倡"因材施教"。 | Confucius also advocated "teaching according to aptitude."
+孔子还提倡“因材施教”。 | Confucius also advocated "teaching according to aptitude."
 他会根据每个学生的性格和能力，采用不同的教学方法：对于性子急的学生，他劝其三思而后行；对于做事犹豫的学生，他则鼓励其果断行动。 | He used different teaching methods according to each student's character and ability: he advised hasty students to think twice before acting, and encouraged hesitant students to act decisively.
 
 此外，孔子十分重视学习与思考的关系。 | Confucius also placed great importance on the relationship between learning and thinking.
-他说："学而不思则罔，思而不学则殆。" | He said, "Learning without thinking leads to confusion; thinking without learning is perilous."
+他说：“学而不思则罔，思而不学则殆。” | He said, "Learning without thinking leads to confusion; thinking without learning is perilous."
 意思是只学习而不思考，就会迷惑；只思考而不学习，就会陷入困境。 | It means that if you only learn without thinking, you will be confused; if you only think without learning, you will get into difficulty.
 孔子的言论后来被弟子们整理成《论语》，对中国乃至整个东亚的教育都产生了深远的影响。 | Confucius's sayings were later compiled by his disciples into the Analects, which has had a profound influence on education in China and indeed all of East Asia.
 
 # 苏州园林 | The gardens of Suzhou
-"上有天堂，下有苏杭。" | "Above there is heaven; below there are Suzhou and Hangzhou."
+“上有天堂，下有苏杭。” | "Above there is heaven; below there are Suzhou and Hangzhou."
 苏州之所以享有如此美誉，在很大程度上要归功于它精美的古典园林。 | Suzhou owes much of its fine reputation to its exquisite classical gardens.
 这些园林大多建于明清时期，原本是官员和文人的私家花园，如今已被列入世界文化遗产名录。 | Most of these gardens were built in the Ming and Qing dynasties as private gardens of officials and scholars; today they are inscribed on the World Cultural Heritage list.
 
 苏州园林的面积一般不大，却能在有限的空间里，营造出山水自然的无穷意境。 | Suzhou's gardens are generally small, yet within a limited space they create the endless atmosphere of natural mountains and water.
 园中的假山、池塘、亭子、长廊和花木，都经过了精心的布局。 | The rockeries, ponds, pavilions, long corridors, flowers and trees are all carefully arranged.
-游人每走几步，眼前的景色便会随之变化，这就是所谓的"移步换景"。 | Every few steps a visitor takes, the view changes, which is what is known as "the scene changes as you move."
+游人每走几步，眼前的景色便会随之变化，这就是所谓的“移步换景”。 | Every few steps a visitor takes, the view changes, which is what is known as "the scene changes as you move."
 
-园林的设计者还十分讲究"借景"。 | Garden designers also paid great attention to "borrowed scenery."
-他们巧妙地利用窗户和门洞，把园外的远山或园内另一处的景致"借"进来，使有限的画面显得层次丰富、意味深长。 | They cleverly used windows and doorways to "borrow" distant hills outside the garden or a view from another part of it, making a limited picture seem richly layered and full of meaning.
+园林的设计者还十分讲究“借景”。 | Garden designers also paid great attention to "borrowed scenery."
+他们巧妙地利用窗户和门洞，把园外的远山或园内另一处的景致“借”进来，使有限的画面显得层次丰富、意味深长。 | They cleverly used windows and doorways to "borrow" distant hills outside the garden or a view from another part of it, making a limited picture seem richly layered and full of meaning.
 
 漫步在苏州园林中，人们看到的不仅是一处处优美的风景，更是中国古代文人追求与自然和谐相处的人生理想。 | Strolling through Suzhou's gardens, people see not only beautiful scenery but, even more, the ideal of ancient Chinese scholars who sought to live in harmony with nature.
 
@@ -92,7 +92,7 @@
 目前发现的最早的成熟汉字，是三千多年前商朝的甲骨文。 | The earliest mature characters found so far are the oracle bone inscriptions of the Shang dynasty, more than three thousand years ago.
 当时的人们在龟甲和兽骨上刻下文字，用来记录占卜的结果。 | People at that time carved characters on tortoise shells and animal bones to record the results of divination.
 
-甲骨文中有很多象形字，比如"日"就画成一个圆圈，"山"就画成三座连在一起的山峰，一目了然。 | Oracle bone script has many pictographs: "sun" is drawn as a circle, "mountain" as three connected peaks, clear at a glance.
+甲骨文中有很多象形字，比如“日”就画成一个圆圈，“山”就画成三座连在一起的山峰，一目了然。 | Oracle bone script has many pictographs: "sun" is drawn as a circle, "mountain" as three connected peaks, clear at a glance.
 此后，汉字又先后经历了金文、小篆、隶书、楷书等阶段，字形逐渐由图画变成了笔画，书写也变得越来越方便。 | Characters then went through stages such as bronze script, small seal script, clerical script and regular script, with their forms gradually changing from pictures to strokes and writing becoming ever more convenient.
 
 在这个过程中，秦始皇统一文字是一个重要的转折点。 | In this process, the First Emperor of Qin's unification of the script was an important turning point.
@@ -119,7 +119,7 @@
 
 # 留守儿童 | Left-behind children
 在中国的农村，生活着这样一个特殊的群体：他们的父母常年在城市务工，自己则留在老家，由祖父母照看。 | In China's countryside lives a special group: their parents work in the cities year-round, while they stay at home in the care of their grandparents.
-人们称他们为"留守儿童"。 | People call them "left-behind children."
+人们称他们为“留守儿童”。 | People call them "left-behind children."
 据估计，这样的孩子曾经多达数千万。 | It is estimated that there were once tens of millions of such children.
 
 对于留守儿童来说，最缺乏的往往不是物质条件，而是父母的陪伴与呵护。 | For left-behind children, what they lack most is often not material things but their parents' company and care.
@@ -132,7 +132,7 @@
 童年的缺失往往难以弥补。孩子的成长只有一次，无论多么忙碌，父母的陪伴都是无可替代的。 | What is missing from a childhood is often hard to make up for. A child grows up only once, and however busy parents are, their company is irreplaceable.
 
 # 网红经济 | The influencer economy
-随着短视频平台的兴起，"网红"已经从一个新鲜的词语，变成了一种职业，乃至一个庞大的产业。 | With the rise of short-video platforms, "wanghong," internet celebrity, has gone from a novel word to a profession and even a huge industry.
+随着短视频平台的兴起，“网红”已经从一个新鲜的词语，变成了一种职业，乃至一个庞大的产业。 | With the rise of short-video platforms, "wanghong," internet celebrity, has gone from a novel word to a profession and even a huge industry.
 一些普通人凭借一段有趣的视频或一种独特的才艺，在一夜之间就拥有了数百万粉丝。 | Some ordinary people gain millions of followers overnight thanks to one funny video or a unique talent.
 他们通过广告、直播和带货获得的收入，往往是普通上班族的几十倍乃至上百倍。 | The income they earn through ads, livestreams and selling products is often dozens or even hundreds of times that of an ordinary office worker.
 
@@ -147,10 +147,10 @@
 不知不觉中，我的房间里堆积了形形色色的物品：穿了一两次的衣服、打折时买的厨具、朋友送的纪念品，还有一堆堆从未打开过的书。 | At some point my room filled up with all sorts of things: clothes worn once or twice, kitchenware bought on sale, souvenirs from friends, and stacks of books never opened.
 房间显得杂乱无章，每次打扫卫生都要耗费大半天，想找一样东西更是难上加难。 | The room was a mess; cleaning took the better part of a day every time, and finding anything was harder still.
 
-去年，我偶然读到一本介绍"极简生活"的书。 | Last year I happened to read a book about "minimalist living."
+去年，我偶然读到一本介绍“极简生活”的书。 | Last year I happened to read a book about "minimalist living."
 作者认为，人们往往误以为拥有的东西越多就越幸福，殊不知，过多的物品反而会成为一种束缚，耗费我们的时间和精力。 | The author argues that people often mistakenly believe the more they own the happier they'll be, not realizing that too many possessions actually tie us down, draining our time and energy.
 
-受到这本书的启发，我决定给自己的生活做一次"减法"。 | Inspired by the book, I decided to "subtract" from my life.
+受到这本书的启发，我决定给自己的生活做一次“减法”。 | Inspired by the book, I decided to "subtract" from my life.
 我把所有的物品分成三类：经常使用的留下，偶尔使用的放进箱子里观察一段时间，至于那些一年都没碰过的，就捐给有需要的人，以免继续闲置。 | I sorted everything into three groups: things I used often stayed; things I used occasionally went into a box to see if I'd miss them; and as for things I hadn't touched in a year, I gave them to people who needed them rather than let them sit unused.
 整理完以后，房间顿时变得宽敞整洁，我的心情也随之舒畅了许多。 | When I'd finished, the room immediately felt spacious and tidy, and my mood became much lighter too.
 
@@ -166,7 +166,7 @@
 高考之所以受到如此高度的重视，是因为对很多人来说，它是改变命运最公平的途径。 | The gaokao is taken so seriously because for many people it is the fairest way to change their fate.
 1977年恢复高考以后，无数出身贫寒的年轻人通过刻苦拼搏走出大山，走进大学，进而改变了整个家庭的处境。 | After the gaokao was restored in 1977, countless young people from poor backgrounds left the mountains and entered university through hard work and struggle, transforming their whole families' circumstances in turn.
 
-然而，"一考定终身"的模式也饱受争议，其弊端日益显现。 | Yet the "one exam decides your life" model has also drawn plenty of criticism, and its drawbacks are becoming ever more apparent.
+然而，“一考定终身”的模式也饱受争议，其弊端日益显现。 | Yet the "one exam decides your life" model has also drawn plenty of criticism, and its drawbacks are becoming ever more apparent.
 为了在考试中取得高分，许多学生从小就在题海中煎熬，承受着巨大的压力，把大量的时间花在应试训练上，以至于缺乏发展个人兴趣和培养综合素质的机会。 | To score highly, many students struggle through endless practice papers from a young age, under enormous pressure, and spend a great deal of time on exam drills, so much so that they lack opportunities to develop their own interests and well-rounded abilities.
 
 近年来，为了克服应试教育的弊端，高考制度也在不断改革。 | In recent years, to overcome the drawbacks of exam-oriented education, the gaokao system has been undergoing continual reform.
@@ -178,7 +178,7 @@
 它是中国古代劳动人民在长期的农业生产中，通过观察太阳的运行规律而总结出来的一套时间体系。 | They are a system of time that the working people of ancient China worked out over long years of farming by observing the regular movement of the sun.
 古人把一年分为二十四段，每一段大约十五天，每个节气都反映了当时的气候特征和农事活动。 | The ancients divided the year into twenty-four parts of about fifteen days each, and each term reflects the climate and farming activities of that time.
 
-比如，"清明"前后，天气转暖，草木萌发，正是植树和播种的好时节；"芒种"时，小麦等作物已经成熟，农民们要忙着收割，同时种下新的庄稼；到了"冬至"，白天最短，黑夜最长，北方人有吃饺子的习俗。 | For example, around "Clear and Bright" the weather warms and plants sprout, making it a good time to plant trees and sow seeds; at "Grain in Ear," wheat and other crops are ripe and farmers are busy harvesting while planting new crops; and at the "Winter Solstice," the day is shortest and the night longest, and northerners have the custom of eating dumplings.
+比如，“清明”前后，天气转暖，草木萌发，正是植树和播种的好时节；“芒种”时，小麦等作物已经成熟，农民们要忙着收割，同时种下新的庄稼；到了“冬至”，白天最短，黑夜最长，北方人有吃饺子的习俗。 | For example, around "Clear and Bright" the weather warms and plants sprout, making it a good time to plant trees and sow seeds; at "Grain in Ear," wheat and other crops are ripe and farmers are busy harvesting while planting new crops; and at the "Winter Solstice," the day is shortest and the night longest, and northerners have the custom of eating dumplings.
 
 几千年来，二十四节气一直指导着中国的农业生产，也深深地融入了人们的日常生活，衍生出许多与之相关的俗语、诗歌和民俗。 | For thousands of years, the twenty-four solar terms have guided Chinese agriculture and become deeply woven into everyday life, giving rise to many related proverbs, poems and folk customs.
 2016年，二十四节气被列入联合国教科文组织人类非物质文化遗产代表作名录。 | In 2016, the twenty-four solar terms were inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity.
@@ -187,21 +187,21 @@
 # 书法 | Calligraphy
 在世界上众多的文字中，汉字是少数能够发展成为一门独立艺术的文字。 | Among the many writing systems in the world, Chinese characters are one of the few to have developed into an independent art.
 这门艺术就是书法。 | That art is calligraphy.
-古人写字使用的是毛笔，墨、纸、砚与之一起，被称为"文房四宝"。 | People in ancient times wrote with brushes, which, together with ink, paper and inkstones, were known as "the four treasures of the study."
+古人写字使用的是毛笔，墨、纸、砚与之一起，被称为“文房四宝”。 | People in ancient times wrote with brushes, which, together with ink, paper and inkstones, were known as "the four treasures of the study."
 
 书法的魅力在于，同样一个字，不同的人写出来，风格往往截然不同。 | The charm of calligraphy lies in the fact that the same character written by different people often has a completely different style.
 有的端庄稳重，有的潇洒奔放，有的刚劲有力，有的柔美秀丽。 | Some are dignified and steady, some free and unrestrained, some vigorous and powerful, some soft and graceful.
-因此，人们常说"字如其人"，从一个人的字里，可以看出他的性格和修养。 | That's why people often say "the writing is like the person": from someone's handwriting you can see their character and cultivation.
+因此，人们常说“字如其人”，从一个人的字里，可以看出他的性格和修养。 | That's why people often say "the writing is like the person": from someone's handwriting you can see their character and cultivation.
 
 在中国书法史上，最负盛名的书法家当属东晋的王羲之。 | In the history of Chinese calligraphy, the most renowned calligrapher is Wang Xizhi of the Eastern Jin.
-他的《兰亭序》被誉为"天下第一行书"，一千多年来，无数书法爱好者对其反复模仿，却很少有人能达到他的境界。 | His Preface to the Orchid Pavilion is hailed as "the finest running script under heaven," and for over a thousand years countless calligraphy lovers have copied it again and again, yet few have reached his level.
+他的《兰亭序》被誉为“天下第一行书”，一千多年来，无数书法爱好者对其反复模仿，却很少有人能达到他的境界。 | His Preface to the Orchid Pavilion is hailed as "the finest running script under heaven," and for over a thousand years countless calligraphy lovers have copied it again and again, yet few have reached his level.
 
-在电脑和手机普及的今天，提笔写字的人越来越少，很多人甚至出现了"提笔忘字"的现象。 | Today, with computers and phones everywhere, fewer and fewer people write by hand, and many even find they forget how to write characters when they pick up a pen.
+在电脑和手机普及的今天，提笔写字的人越来越少，很多人甚至出现了“提笔忘字”的现象。 | Today, with computers and phones everywhere, fewer and fewer people write by hand, and many even find they forget how to write characters when they pick up a pen.
 但令人欣慰的是，书法课已经走进了中小学的课堂。 | But reassuringly, calligraphy classes have entered primary and secondary school classrooms.
 练习书法不仅能让孩子写一手好字，还能培养他们的耐心和专注力，使其在一笔一画中感受传统文化的深厚底蕴。 | Practicing calligraphy not only gives children good handwriting but also builds their patience and focus, letting them feel the deep roots of traditional culture in every stroke.
 
 # 老字号 | Time-honored brands
-在北京的前门大街上，有许多历史悠久的老店，比如创办于清朝的烤鸭店和药店，它们被称为"老字号"。 | On Qianmen Street in Beijing there are many long-established shops, such as a roast duck restaurant and a pharmacy founded in the Qing dynasty, which are known as "laozihao," time-honored brands.
+在北京的前门大街上，有许多历史悠久的老店，比如创办于清朝的烤鸭店和药店，它们被称为“老字号”。 | On Qianmen Street in Beijing there are many long-established shops, such as a roast duck restaurant and a pharmacy founded in the Qing dynasty, which are known as "laozihao," time-honored brands.
 这些店铺历经百年风雨，凭借独特的技艺和良好的信誉，赢得了一代又一代顾客的信赖。 | These shops have weathered a hundred years of storms and, thanks to their unique skills and good name, have won the trust of generation after generation of customers.
 
 然而，在市场经济的冲击下，不少老字号陷入了困境。 | However, under the impact of the market economy, many time-honored brands have fallen on hard times.

@@ -29,6 +29,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "00b710adcc934d68": {
+  "lang": "zh",
+  "text": "手机阅读的优势很明显：方便、迅速，而且内容丰富多彩。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "00cb5203e5213014": {
   "lang": "en",
   "text": "forget",
@@ -245,6 +251,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0433cdff09e71630": {
+  "lang": "en",
+  "text": "Cities offer more jobs and better pay, and their healthcare, education and other facilities are far more developed than in the countryside.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "045746f5fc4d0778": {
   "lang": "en",
   "text": "A: Can you move your hand now? B: Yes, but I can't move it for too long.",
@@ -316,6 +328,12 @@
   "text": "The puppy sat down.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "05108a95523c79e4": {
+  "lang": "zh",
+  "text": "住房越来越贵，物价不断上涨，很多人工作了十几年也买不起房子。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "05320e8ec3990dbc": {
   "lang": "en",
@@ -502,6 +520,12 @@
   "text": "puppy",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "08221af485332cf8": {
+  "lang": "zh",
+  "text": "年轻人用手机打车、支付、预约挂号，非常方便。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "08564ae862d7eba6": {
   "lang": "zh",
@@ -695,6 +719,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0b1e171bdde08334": {
+  "lang": "en",
+  "text": "Making tea takes care too: the water temperature, the amount of leaves and the length of time all affect the flavor.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "0b6301ef61d8fd98": {
   "lang": "en",
   "text": "clean",
@@ -821,6 +851,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0d0f8a5223f07a68": {
+  "lang": "zh",
+  "text": "孩子们的父母大多在外地打工，他们平时跟姥姥、姥爷一起生活。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0d18a16d81014d2e": {
   "lang": "en",
   "text": "snow",
@@ -854,6 +890,12 @@
  "0d9653da645ff9a4": {
   "lang": "zh",
   "text": "我住在东边，不过我在西边工作。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "0d96630b775346fc": {
+  "lang": "zh",
+  "text": "另外，遇到困难的时候，不要独自承受，要主动和家人、朋友沟通。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -928,6 +970,12 @@
   "text": "那个问题办好了吗？",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "0ed9f50a5ddec588": {
+  "lang": "en",
+  "text": "At school they face the challenge of exams; after graduating, they face problems like jobs, housing and marriage.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "0f11c5c69a2bc5cc": {
   "lang": "zh",
@@ -1210,6 +1258,12 @@
   "text": "我吐了一个早上。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "1333ca75bbefaa94": {
+  "lang": "en",
+  "text": "But it's exactly these surprises that teach us to deal with problems on our own.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "1349c439feafbe3c": {
   "lang": "zh",
@@ -1510,6 +1564,12 @@
   "text": "我太太不来了。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "17c704fdf05f69a8": {
+  "lang": "en",
+  "text": "In traditional thinking, children should live with their parents and look after them.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "17dfbea1f94d2eda": {
   "lang": "zh",
@@ -1853,6 +1913,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "1d08c28b69d439e0": {
+  "lang": "en",
+  "text": "I think that as society develops, it shouldn't ignore the needs of older people.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "1d1111d1d4377b52": {
   "lang": "en",
   "text": "choice",
@@ -1985,6 +2051,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "1f94d897c7e372ac": {
+  "lang": "zh",
+  "text": "毕竟，良好的关系是建立在彼此信任的基础上的。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1fd776b5adc3d966": {
   "lang": "en",
   "text": "Did you lose your phone?",
@@ -2074,6 +2146,12 @@
   "text": "我喝了一小口啤酒。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "2119a036f64a9168": {
+  "lang": "en",
+  "text": "On the day I left, the children gave me lots of pictures they'd drawn, and a few of them shed tears.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "212a121a5fbaa220": {
   "lang": "en",
@@ -2441,6 +2519,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "260f53729fe1d8e8": {
+  "lang": "zh",
+  "text": "在不同的地方，我们能欣赏不一样的风景，吃到不一样的美食，体验不一样的风俗和生活方式。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "261f158155b456ca": {
   "lang": "zh",
   "text": "主要的意思是什么？",
@@ -2657,6 +2741,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "29059b58ce421554": {
+  "lang": "zh",
+  "text": "我觉得，社会在发展的同时，不应该忽视老年人的需求。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "290aeedbaedb5e60": {
   "lang": "zh",
   "text": "所",
@@ -2786,6 +2876,12 @@
  "2af7f04116c39268": {
   "lang": "en",
   "text": "He lives in the building across from me.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "2b4a75f04be49da0": {
+  "lang": "en",
+  "text": "In different places we can admire different scenery, taste different food and experience different customs and ways of life.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -3365,6 +3461,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "34290ed85e74db10": {
+  "lang": "zh",
+  "text": "有些人骑完车以后随意乱停，挡住了行人的路，甚至造成了交通事故。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "342a7c2ccf82ef0e": {
   "lang": "zh",
   "text": "白",
@@ -3404,6 +3506,12 @@
  "349de1b677e9aade": {
   "lang": "zh",
   "text": "什么时候开始？",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "34adb33ae0cab434": {
+  "lang": "zh",
+  "text": "家里来了客人，主人通常会先倒一杯茶表示欢迎。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -3466,6 +3574,12 @@
   "text": "我和他好几年没说过话了.",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "35ce5405513a3624": {
+  "lang": "en",
+  "text": "Clearly, whether a good invention really works depends not only on technology but also on everyone following the rules of their own accord.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "35d2ea34311e2b7c": {
   "lang": "en",
@@ -3611,6 +3725,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "37af9de4ef40c188": {
+  "lang": "en",
+  "text": "Most of the children's parents work far away, and they usually live with their grandparents.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "37f957ed8a79180a": {
   "lang": "en",
   "text": "idea",
@@ -3680,6 +3800,18 @@
  "38677fe0dc1ef458": {
   "lang": "zh",
   "text": "麻烦",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "3880bb58fbaa9520": {
+  "lang": "en",
+  "text": "In the internet age, the way people get information has changed enormously.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "38a2a1fd7afaf4c8": {
+  "lang": "zh",
+  "text": "在中国，喝茶还是人际交往的一种重要方式。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -4331,9 +4463,21 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "404d336aeb740298": {
+  "lang": "zh",
+  "text": "他们认为，在乡村生活更自由，也能陪伴年纪大的父母。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "4056a3101bf92756": {
   "lang": "zh",
   "text": "剩",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "4058de374c3284ac": {
+  "lang": "zh",
+  "text": "在学校的时候，他们要面临考试的挑战；毕业以后，又要面对就业、住房、结婚等问题。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -4619,6 +4763,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "440c05dd023982d0": {
+  "lang": "en",
+  "text": "Experts suggest first managing your time sensibly and not leaving everything to the last minute.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "44118b4ac84e2e90": {
   "lang": "en",
   "text": "We're having a meeting in a little while.",
@@ -4679,6 +4829,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "453334a3f803f228": {
+  "lang": "zh",
+  "text": "渐渐地，我不仅语文成绩提高了，其他学科也越来越好。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "45352be081513ffe": {
   "lang": "zh",
   "text": "告诉",
@@ -4724,6 +4880,12 @@
  "45dae08289363b3e": {
   "lang": "zh",
   "text": "嗯？你什么意思？",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "45e768b05263a5a8": {
+  "lang": "zh",
+  "text": "长期睡眠不足，会让人白天没有精神，注意力难以集中，甚至导致各种疾病。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -4943,6 +5105,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "486dfa4301be1644": {
+  "lang": "en",
+  "text": "To keep costs down, she designed the décor herself and bought the tables and chairs second-hand.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "487f48977264960c": {
   "lang": "zh",
   "text": "我是中国人。",
@@ -5147,6 +5315,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "4b08b2cd6a789fa0": {
+  "lang": "en",
+  "text": "Gradually, not only did my Chinese grades improve, but my other subjects got better and better too.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "4b09916190a4352c": {
   "lang": "zh",
   "text": "慢",
@@ -5309,6 +5483,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "4d5fed43bcfb2238": {
+  "lang": "zh",
+  "text": "可见，一个好的发明能不能真正发挥作用，不仅要靠技术，还要靠每个人自觉遵守规则。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "4d834f439073450c": {
   "lang": "zh",
   "text": "这栋楼里都是中国人。",
@@ -5374,6 +5554,12 @@
   "text": "照",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "4e2492bfc13539a4": {
+  "lang": "en",
+  "text": "In just forty days, hundreds of millions of people travel from the cities back to their hometowns, and then back to the cities again.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "4e47b3c3a54fbeec": {
   "lang": "zh",
@@ -5657,6 +5843,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "51ddece960492ed8": {
+  "lang": "zh",
+  "text": "节约粮食，不仅是一种好的传统，也是对劳动的尊重。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "51e573c0772c194e": {
   "lang": "en",
   "text": "Do you remember them?",
@@ -5939,6 +6131,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "563de80c26684a74": {
+  "lang": "zh",
+  "text": "有一次，我写了一篇关于我姥姥的作文，她在全班同学面前读了出来，还称赞我写得很生动。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "564cb3fc2c14e9ce": {
   "lang": "en",
   "text": "how",
@@ -5960,6 +6158,12 @@
  "5698b504d8fa7d54": {
   "lang": "en",
   "text": "friendship",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "569f54e88b16d1a8": {
+  "lang": "en",
+  "text": "Some cities encourage young volunteers to visit older people at home regularly and chat with them.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -6014,6 +6218,12 @@
  "578915490c695e7c": {
   "lang": "zh",
   "text": "然后",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "578b074a01b96238": {
+  "lang": "zh",
+  "text": "有些父母总是用严肃的语气跟孩子说话，比如“你必须这样做”、“别玩手机了”。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -6262,6 +6472,12 @@
   "text": "A: Do you have time today? B: I don't have time in the morning, but I do in the afternoon.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "5b560f6d3079c040": {
+  "lang": "zh",
+  "text": "首先，有些外卖的油和盐太多，缺少营养，长期吃对健康不利。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "5b5a7aaab97412dc": {
   "lang": "zh",
@@ -6569,6 +6785,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "5feab5598865aa08": {
+  "lang": "en",
+  "text": "Some people leave the bikes anywhere when they're done, blocking pedestrians and even causing traffic accidents.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "5fee57a289001264": {
   "lang": "zh",
   "text": "有话要说",
@@ -6872,6 +7094,12 @@
  "63b62f5b464300be": {
   "lang": "en",
   "text": "by",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "63cf06e2327461ec": {
+  "lang": "en",
+  "text": "After all, a good relationship is built on mutual trust.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -7186,6 +7414,12 @@
   "text": "mountain",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "67c169d8320b2efc": {
+  "lang": "zh",
+  "text": "最近几年，一些年轻人反而选择回到故乡创业。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "67e4251f9dfff900": {
   "lang": "en",
@@ -7523,9 +7757,27 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "6c723acc36c41394": {
+  "lang": "zh",
+  "text": "以前，人们主要通过报纸、杂志和图书了解世界；如今，大多数人每天在手机屏幕上浏览新闻和文章。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6c767ae753417140": {
   "lang": "zh",
   "text": "你记一下我的电话。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "6c80401bb78609e8": {
+  "lang": "zh",
+  "text": "家里人都很反对，认为开店风险太大，一旦失败，就会损失很多钱。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "6ca130dd93410c24": {
+  "lang": "zh",
+  "text": "不少人学外语只是为了考试，每天背词汇、做练习题，却很少有机会真正运用这门语言。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -7756,6 +8008,12 @@
   "text": "匹",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "7075eaf643a72db0": {
+  "lang": "en",
+  "text": "First, speak boldly and don't be afraid of making mistakes.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "707ed5915fa1d268": {
   "lang": "en",
@@ -8267,6 +8525,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "7853ee572df65d00": {
+  "lang": "en",
+  "text": "Using online platforms, they sell local fruit and specialties, and surprisingly they earn no less than in the city.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "78598fa58a1ea9dc": {
   "lang": "en",
   "text": "top",
@@ -8603,6 +8867,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "7c5ff28410392014": {
+  "lang": "en",
+  "text": "Too little time outdoors is another important factor.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "7c652ab1ed6a9a00": {
   "lang": "zh",
   "text": "我妈妈是个大美女。",
@@ -8927,6 +9197,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "80f3b7826e5c7008": {
+  "lang": "zh",
+  "text": "在享受便利的同时，我们的个人信息也面临着被别人收集和出售的风险。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "810cd7fb49519f3a": {
   "lang": "zh",
   "text": "等等",
@@ -8957,6 +9233,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "8146b54d6816001c": {
+  "lang": "zh",
+  "text": "可是正是这些意外，让我们逐渐能够独立地处理问题。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "8150b68b7375cd9a": {
   "lang": "zh",
   "text": "早点",
@@ -8984,6 +9266,12 @@
  "815ee8635c1922d0": {
   "lang": "zh",
   "text": "在",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "81a292afca9a9944": {
+  "lang": "zh",
+  "text": "在网络时代，人们获取信息的方式发生了巨大的变化。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -9022,6 +9310,18 @@
   "text": "我在他家里住了一年了。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "82213cfcc16bc5e0": {
+  "lang": "en",
+  "text": "After all, it's impossible to avoid life's problems completely; what matters is keeping an optimistic outlook.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "822787483b5af938": {
+  "lang": "en",
+  "text": "Others deliberately damage the bikes or lock them up at home.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "8238e31a3496c7c6": {
   "lang": "en",
@@ -9251,6 +9551,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "861851d63c149ed8": {
+  "lang": "en",
+  "text": "Some people often stay up late and can't sleep, while others have unstable moods and lose interest in everything.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "861cd24247e776fa": {
   "lang": "zh",
   "text": "累",
@@ -9380,6 +9686,12 @@
  "87673edcd852e4fc": {
   "lang": "en",
   "text": "spit",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "8777614517f636cc": {
+  "lang": "en",
+  "text": "Some parents always talk to their children in a stern tone, like \"You must do it this way\" or \"Stop playing on your phone.\"",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -9725,6 +10037,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "8ca38679df9708f0": {
+  "lang": "zh",
+  "text": "它们主要生活在中国西南部的山区，以竹子为主要食物。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "8cd5a41ff534da54": {
   "lang": "en",
   "text": "off",
@@ -9911,9 +10229,21 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "8f12affd981365e0": {
+  "lang": "zh",
+  "text": "旅行还能让我们暂时离开忙碌的生活，调整一下心情。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "8f50d36d079d88c4": {
   "lang": "zh",
   "text": "带",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "8f649277fc70c8f0": {
+  "lang": "zh",
+  "text": "有的人经常熬夜，晚上失眠，有的人情绪不稳定，对什么都没有兴趣。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -10102,6 +10432,12 @@
   "text": "他和我不一样。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "921df343b738cac8": {
+  "lang": "en",
+  "text": "Lots of people learn a language just for exams: they memorize vocabulary and do exercises every day but rarely get the chance to actually use the language.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "9227967f47321228": {
   "lang": "zh",
@@ -10415,6 +10751,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "96192c54d54c5504": {
+  "lang": "zh",
+  "text": "说错了也不要紧，对方一般都能理解，而且错误正是我们进步的机会。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "961ceb72231df15a": {
   "lang": "zh",
   "text": "统",
@@ -10649,6 +10991,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "9a57d49721f51758": {
+  "lang": "zh",
+  "text": "在传统观念里，子女应该和父母住在一起，照顾他们的生活。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "9a70129692e68150": {
   "lang": "en",
   "text": "reason",
@@ -10658,6 +11006,12 @@
  "9a75dd4ff211e6d4": {
   "lang": "en",
   "text": "I live with my son.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "9a79cdaaba4aa818": {
+  "lang": "en",
+  "text": "Her family were all against it, thinking running a shop was too risky and that if it failed, she'd lose a lot of money.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -10736,6 +11090,12 @@
  "9b5805eb64862428": {
   "lang": "en",
   "text": "yuan",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "9b74261976358f8c": {
+  "lang": "en",
+  "text": "Travel also lets us step away from our busy lives for a while and reset our mood.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -11159,6 +11519,18 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "a0cf2b430ab8a260": {
+  "lang": "en",
+  "text": "They live mainly in the mountains of southwest China and eat mostly bamboo.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "a0d9319213d2df6c": {
+  "lang": "zh",
+  "text": "此外，户外活动的时间太少，也是一个重要的因素。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a0f83506eff32f3c": {
   "lang": "zh",
   "text": "我天天做有氧运动。",
@@ -11492,6 +11864,12 @@
  "a50e3d2092a25d26": {
   "lang": "zh",
   "text": "回来",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "a5171340fdb5ced8": {
+  "lang": "zh",
+  "text": "做茶也很讲究，水的温度、茶叶的数量和等待的时间，都会影响茶的口味。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -11939,6 +12317,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "acd183bc0d062ae4": {
+  "lang": "zh",
+  "text": "这段经历让我深刻地体会到，帮助别人的同时，自己也会收获很多。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "acec4503bda3e224": {
   "lang": "en",
   "text": "My phone costs several hundred yuan, but my son's phone costs several thousand yuan.",
@@ -11999,6 +12383,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "ad9d94a4c7326660": {
+  "lang": "en",
+  "text": "However, livestream selling has its problems too.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "ad9e2b2cc5c9265e": {
   "lang": "zh",
   "text": "飞机马上起飞吗？",
@@ -12032,6 +12422,12 @@
  "ae0023cdcae6c784": {
   "lang": "zh",
   "text": "视",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "ae02f129d324024c": {
+  "lang": "zh",
+  "text": "后来，我考上了一所很好的大学，学的正是文学。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -12185,9 +12581,21 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "b08459af4e60c218": {
+  "lang": "en",
+  "text": "This shows that as long as people are willing to put in the effort, we can create better living conditions for animals.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b0b107e582820186": {
   "lang": "en",
   "text": "Have you been on a plane before?",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "b0c7c61bbf5e45b0": {
+  "lang": "en",
+  "text": "Housing keeps getting more expensive and prices keep rising, so many people can't afford a home even after working for over a decade.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -12251,6 +12659,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "b2111fb8ce19868c": {
+  "lang": "zh",
+  "text": "然而，直播带货也存在不少问题。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "b2169b3833f117fc": {
   "lang": "zh",
   "text": "我的肚子很疼。",
@@ -12284,6 +12698,12 @@
  "b26f491d5ef0342e": {
   "lang": "zh",
   "text": "路好走吗？",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b26fa0a5796dcc7c": {
+  "lang": "zh",
+  "text": "还有些人故意破坏车子，或者把车子锁在自己家里。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -12389,6 +12809,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "b3b0815a5a447d88": {
+  "lang": "en",
+  "text": "They feel life in the countryside is freer, and they can be with their aging parents.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b3b91e9f9a02b168": {
   "lang": "en",
   "text": "The window is broken; it won't close.",
@@ -12458,6 +12884,12 @@
  "b4b9f2176c75283a": {
   "lang": "en",
   "text": "else",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "b4f373702eb82cd8": {
+  "lang": "en",
+  "text": "In China, drinking tea is also an important way of socializing.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -12652,6 +13084,12 @@
   "text": "生产",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b84cbde127c1603c": {
+  "lang": "en",
+  "text": "Later I got into a very good university, and literature was exactly what I studied.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "b84dedf81ac787c6": {
   "lang": "zh",
@@ -12923,6 +13361,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "bd639897fa779148": {
+  "lang": "en",
+  "text": "While we enjoy the convenience, our personal information is also at risk of being collected and sold by others.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "bd65c8eb5034b45c": {
   "lang": "en",
   "text": "When you see a buddy, say \"Good morning.\"",
@@ -12956,6 +13400,12 @@
  "bdafe215ffe0f028": {
   "lang": "en",
   "text": "Today is my mom's birthday; I have to get off work a little early to buy her a cake.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "bdbf0094b687ebb4": {
+  "lang": "en",
+  "text": "First, some takeaway food has too much oil and salt and isn't nutritionally balanced, so eating it for a long time is bad for your health.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -13019,6 +13469,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "be2fb688a01efec8": {
+  "lang": "en",
+  "text": "Also, when you run into difficulties, don't bear them alone; reach out and talk to your family and friends.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "be365a6a4b4a91ea": {
   "lang": "zh",
   "text": "价",
@@ -13040,6 +13496,12 @@
  "be4df270ef606b18": {
   "lang": "en",
   "text": "rain",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "be7b7a70304f2584": {
+  "lang": "en",
+  "text": "The advantages of reading on a phone are obvious: it's convenient, fast and full of varied content.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -13132,6 +13594,12 @@
   "text": "What's your main problem?",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "bfc38c56fad5466c": {
+  "lang": "zh",
+  "text": "这说明，只要人类愿意付出努力，就能为动物创造更好的生存条件。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "bfc7addd03bacdc8": {
   "lang": "en",
@@ -13319,6 +13787,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "c1f44035622f1074": {
+  "lang": "zh",
+  "text": "哪怕孩子的观点不成熟，父母也可以先表示理解，然后再提出自己的建议。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "c209a0b5669ef1b4": {
   "lang": "en",
   "text": "aren't",
@@ -13342,6 +13816,12 @@
   "text": "只有",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "c21b5f4d841e23f4": {
+  "lang": "en",
+  "text": "Saving food is not only a good tradition but also a sign of respect for labor.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "c22dea4906237a5c": {
   "lang": "zh",
@@ -13400,6 +13880,12 @@
  "c3138eb25250fa20": {
   "lang": "en",
   "text": "Yeah, I'm going back tomorrow.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "c3200d48fce55c88": {
+  "lang": "en",
+  "text": "Besides, there's a huge range of takeaway, from Chinese and Western food to desserts and snacks, and businesses often run special offers.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -13640,6 +14126,12 @@
  "c7063ce49f760efa": {
   "lang": "en",
   "text": "pay",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "c71b4747fe8813f8": {
+  "lang": "en",
+  "text": "People used to learn about the world mainly through newspapers, magazines and books; nowadays most people browse news and articles on their phone screens every day.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -14021,6 +14513,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "cdcaff0cb6154430": {
+  "lang": "en",
+  "text": "In recent years, some young people have done the opposite and gone back to their hometowns to start businesses.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "cde1d1982b88aed4": {
   "lang": "zh",
   "text": "我最爱的人是你。",
@@ -14194,6 +14692,12 @@
   "text": "我想知道你不来的主要原因是什么。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "cfa441c2ae0b5468": {
+  "lang": "en",
+  "text": "Even if a child's view is immature, parents can show understanding first and then offer their own suggestions.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "cfaba7e047701984": {
   "lang": "zh",
@@ -14519,6 +15023,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "d4df515453a218d4": {
+  "lang": "zh",
+  "text": "离开的那天，孩子们送了我很多自己画的图画，有几个孩子还流下了眼泪。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "d4e7ca151e00507a": {
   "lang": "en",
   "text": "Did you write it down?",
@@ -14680,6 +15190,12 @@
   "text": "骑",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "d7287b619a983d0c": {
+  "lang": "en",
+  "text": "Once I wrote an essay about my grandma, and she read it out in front of the whole class and praised it as vivid.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "d7528b4170dd587e": {
   "lang": "en",
@@ -14897,6 +15413,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "db6c44e0764c1d00": {
+  "lang": "en",
+  "text": "It doesn't matter if you say something wrong: people usually understand, and mistakes are exactly our chances to improve.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "db6e4c58cfba71be": {
   "lang": "en",
   "text": "airplane",
@@ -14912,6 +15434,12 @@
  "dbe2340e7ac48188": {
   "lang": "en",
   "text": "The people here don't eat bread; they eat rice.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "dc2cc0bc503c1824": {
+  "lang": "en",
+  "text": "Young people use their phones to get taxis, pay and book doctor's appointments, which is very convenient.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -15185,6 +15713,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "e04b1c403ac4fe04": {
+  "lang": "zh",
+  "text": "在短短四十天里，几亿人从城市回到家乡，再从家乡返回城市。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "e052476ce6d7019e": {
   "lang": "zh",
   "text": "写下来了吗？",
@@ -15286,6 +15820,12 @@
   "text": "你想喝什么？",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "e1fb2363f60878cc": {
+  "lang": "en",
+  "text": "This experience made me deeply aware that when you help others, you gain a lot yourself.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "e206c1a9a308511c": {
   "lang": "zh",
@@ -15488,6 +16028,12 @@
  "e4babc2e000f8190": {
   "lang": "zh",
   "text": "她是一个美女。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "e4d30727fdc5d774": {
+  "lang": "zh",
+  "text": "首先，要大胆地说，不要因为害怕说错而保持沉默。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -16007,11 +16553,23 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "eca9bbc80e7dd528": {
+  "lang": "en",
+  "text": "When guests come to a home, the host usually pours them a cup of tea first to welcome them.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "ecafe9a722e52c52": {
   "lang": "en",
   "text": "work",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "ecbc94d06eebc534": {
+  "lang": "zh",
+  "text": "另外，外卖的种类非常丰富，中餐、西餐、甜品、点心，几乎什么都有，商家还经常有优惠活动。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "ecdac77823c3d4d2": {
   "lang": "en",
@@ -16091,6 +16649,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "eeb6ffe3769571a0": {
+  "lang": "zh",
+  "text": "毕竟，生活中的问题是不可能完全避免的，重要的是保持乐观的心态。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "eec6067c0a4c7b34": {
   "lang": "en",
   "text": "weren't",
@@ -16120,6 +16684,12 @@
   "text": "Where did you go? I couldn't reach you all day today.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "efc11624cd7124cc": {
+  "lang": "zh",
+  "text": "城市里就业机会多，工资也比较高，医疗、教育等设施都比农村完善得多。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "efcd56b5f5fee280": {
   "lang": "zh",
@@ -16226,6 +16796,12 @@
  "f19008a2d33a74be": {
   "lang": "zh",
   "text": "优雅",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "f1b9fde0cac5e3bc": {
+  "lang": "zh",
+  "text": "为了降低成本，她亲自设计了店里的装修，桌子和椅子都是在二手市场买的。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -16396,6 +16972,12 @@
   "text": "You look unwell.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "f3b764d95ff1e1e4": {
+  "lang": "zh",
+  "text": "专家建议，首先要合理安排时间，不要把所有的事情都留到最后。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "f3dbf72b104bb8ee": {
   "lang": "en",
@@ -16841,6 +17423,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "fa2a93fbf513d748": {
+  "lang": "zh",
+  "text": "还有的城市鼓励年轻志愿者定期上门看望老人，陪他们聊聊天。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "fa4b2fde28b56552": {
   "lang": "zh",
   "text": "害",
@@ -16858,6 +17446,12 @@
   "text": "who",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "facbf0394d942a28": {
+  "lang": "zh",
+  "text": "他们利用网络平台，在线销售当地的水果和特产，收入居然一点儿也不比城市少。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "fad683e6f17cc7ca": {
   "lang": "en",
@@ -16960,6 +17554,12 @@
   "text": "儿子每天等我回来吃饭。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "fc2b9bea42a51840": {
+  "lang": "en",
+  "text": "Not sleeping enough for a long time leaves people with no energy during the day, unable to concentrate, and can even lead to all kinds of illness.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "fc3e5b520d842b58": {
   "lang": "en",

@@ -25,27 +25,51 @@ export function audioFileFor(text: string, lang: LearnLang): string | null {
 /** Whether this language has pre-made sentence audio at all. */
 export const hasSentenceAudio = (lang: LearnLang) => recorded[lang].size > 0;
 
-let playing: HTMLAudioElement | null = null;
+// One audio element for everything the app plays. Safari on iPhone only lets an element play
+// sound once a tap has started it, so a new element per clip would be blocked as soon as the tap
+// is a second old: Listen on a passage stopped after the first line or two. Reusing the element
+// that the tap started lets the following clips play.
+let player: HTMLAudioElement | null = null;
+/** Ends the clip that is playing now (its playFile promise resolves). */
+let finishCurrent: (() => void) | null = null;
 
 function stopAudio() {
-  if (playing) {
-    playing.pause();
-    playing = null;
-  }
+  const finish = finishCurrent;
+  if (!finish) return;
+  finishCurrent = null;
+  player?.pause();
+  finish();
 }
 
 /** Plays an audio file at the given speed (pitch kept). Resolves when it ends or is replaced. */
 function playFile(url: string, rate: number): Promise<void> {
   stopAudio();
-  const audio = new Audio(url);
-  audio.playbackRate = rate;
-  audio.preservesPitch = true;
-  playing = audio;
+  const audio = (player ??= new Audio());
   return new Promise<void>((resolve, reject) => {
-    audio.onended = () => resolve();
-    audio.onpause = () => resolve();
-    audio.onerror = () => reject(new Error(`Could not play ${url}`));
-    audio.play().catch(reject);
+    let settled = false;
+    const done = (err?: unknown) => {
+      if (settled) return;
+      settled = true;
+      if (finishCurrent === finish) finishCurrent = null;
+      audio.onended = audio.onpause = audio.onplaying = audio.onerror = null;
+      if (err) reject(err);
+      else resolve();
+    };
+    const finish = () => done();
+    finishCurrent = finish;
+    audio.onended = finish;
+    // Paused by the system (a call, another app): stop here like before. Only once this clip is
+    // playing, since stopping the previous clip queues a pause event that arrives after this point.
+    let started = false;
+    audio.onplaying = () => (started = true);
+    audio.onpause = () => started && finish();
+    audio.onerror = () => done(new Error(`Could not play ${url}`));
+    audio.src = url;
+    // Loading a new source resets the speed, so set it after.
+    audio.preservesPitch = true;
+    audio.defaultPlaybackRate = rate;
+    audio.playbackRate = rate;
+    audio.play().catch(done);
   });
 }
 

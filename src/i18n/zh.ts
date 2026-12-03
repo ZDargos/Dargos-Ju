@@ -795,6 +795,7 @@ const zh: Record<string, string> = {
   'Levels: switch between Mandarin Blueprint and HSK (2025 syllabus, HSK 1 to 7–9)': '等级：可以在 Mandarin Blueprint 和 HSK（2025 年新大纲，HSK 1 到 7–9 级）之间切换',
   'All 11,000 HSK words and 3,088 characters to study and play': '全部 11,000 个 HSK 词语和 3,088 个汉字都可以学习和玩游戏',
   'Reading: 90 short passages from HSK 1–2 to HSK 6–9': '阅读：90 篇短文，从 HSK 1–2 到 HSK 6–9',
+  'Reading: Listen on iPhone now reads the whole passage, not just the first line': '阅读：在 iPhone 上点“听”现在会读完整篇短文，不再只读第一句',
   'Reading: pinyin, translate and listen from the bar at the bottom; tap any word': '阅读：用底部的按钮显示拼音、翻译和朗读；点任何词语都能查释义',
   'New HSK 5, 6 and 7–9 sentences taken from the passages': '新增 HSK 5、6 和 7–9 级句子，选自阅读文章',
   '15 XP the first time you finish a passage': '第一次读完一篇文章得 15 XP',

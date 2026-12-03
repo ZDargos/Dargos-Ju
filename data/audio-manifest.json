@@ -29,6 +29,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0036c2506286e3d6": {
+  "lang": "zh",
+  "text": "亩",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "004b172ab734296a": {
   "lang": "zh",
   "text": "了解",
@@ -410,6 +416,12 @@
  "028c3a33499e5af8": {
   "lang": "zh",
   "text": "毕竟，一座城市、一个村庄，不仅需要现代化的设施，更需要能够承载记忆的地方。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "0290f1b3135a9056": {
+  "lang": "zh",
+  "text": "意境",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -941,6 +953,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "06edde9c4f25f744": {
+  "lang": "zh",
+  "text": "丝绸",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "06ee03b15c51b400": {
   "lang": "zh",
   "text": "干什么",
@@ -1076,6 +1094,12 @@
  "07c01f4b346950ce": {
   "lang": "zh",
   "text": "创意",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "07c819b8d1360362": {
+  "lang": "zh",
+  "text": "终身",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -1553,6 +1577,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "0b48a14b0c393ad2": {
+  "lang": "zh",
+  "text": "源源不断",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0b4b016123a47cb8": {
   "lang": "en",
   "text": "My friend wanted bubble tea, and I wanted green tea.",
@@ -1892,6 +1922,12 @@
  "0dd3861e8020fee8": {
   "lang": "zh",
   "text": "A: 她还好吗？B: 嗯，还好。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "0dd6dde94daa5356": {
+  "lang": "zh",
+  "text": "超过",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -2609,6 +2645,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "12675627f7038506": {
+  "lang": "zh",
+  "text": "乃至",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "12689c9c01f07b96": {
   "lang": "zh",
   "text": "观念",
@@ -2945,6 +2987,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "145e3ccc665d284e": {
+  "lang": "zh",
+  "text": "坝",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1467ac6f20f6a160": {
   "lang": "zh",
   "text": "人们",
@@ -3044,6 +3092,12 @@
  "1553395fc8e36a48": {
   "lang": "zh",
   "text": "停",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "1557f25f532b5848": {
+  "lang": "zh",
+  "text": "卜",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -3347,6 +3401,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "1746a4850dc76a54": {
+  "lang": "zh",
+  "text": "塞",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1763039662d5cb4a": {
   "lang": "zh",
   "text": "建立",
@@ -3449,9 +3509,21 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "1818ff1838675006": {
+  "lang": "zh",
+  "text": "筑",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "181f4b18f0c73806": {
   "lang": "zh",
   "text": "网",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "182e71ab09a0e600": {
+  "lang": "zh",
+  "text": "限",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -3947,6 +4019,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "1b51afd10e98600c": {
+  "lang": "zh",
+  "text": "归",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1b60164df754c780": {
   "lang": "zh",
   "text": "从那天以后，我再也没有说过放弃。",
@@ -4010,6 +4088,12 @@
  "1c0bd5f741d84a18": {
   "lang": "zh",
   "text": "联",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "1c1f51645c0ed81e": {
+  "lang": "zh",
+  "text": "罕",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -4604,6 +4688,12 @@
  "20a0673a55667c30": {
   "lang": "zh",
   "text": "我才来中国。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "20a678b205814db2": {
+  "lang": "zh",
+  "text": "弊端",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -5357,6 +5447,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "25b225cc3ca2a9fa": {
+  "lang": "zh",
+  "text": "一生",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "25b52c43ce0b1322": {
   "lang": "zh",
   "text": "姥姥",
@@ -5693,6 +5789,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "27a85059f4939806": {
+  "lang": "zh",
+  "text": "人工林",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "27cb393f777446c0": {
   "lang": "en",
   "text": "seven",
@@ -5720,6 +5822,12 @@
  "28030e4823356466": {
   "lang": "zh",
   "text": "流",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "280aae063749578c": {
+  "lang": "zh",
+  "text": "北部",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -5762,6 +5870,12 @@
  "285810481944e066": {
   "lang": "zh",
   "text": "十",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "285df9e48bc6af50": {
+  "lang": "zh",
+  "text": "事业",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -5848,6 +5962,12 @@
   "text": "embarrassing",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "28deded018068f38": {
+  "lang": "zh",
+  "text": "杂乱无章",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "28e43edc35548bd0": {
   "lang": "zh",
@@ -5987,6 +6107,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "29fb326ef2615272": {
+  "lang": "zh",
+  "text": "桃",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "29fba7c7fe836306": {
   "lang": "zh",
   "text": "记不住",
@@ -6014,6 +6140,12 @@
  "2a2c3fda55b3b69c": {
   "lang": "zh",
   "text": "这不仅是他的问题，也是我的问题。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "2a37046ec9f06e72": {
+  "lang": "zh",
+  "text": "乃",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -6785,6 +6917,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "2f8e4b3bf60c0750": {
+  "lang": "zh",
+  "text": "风貌",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "2f969e0d5d222b34": {
   "lang": "en",
   "text": "The subway is fast, and we got there in an hour.",
@@ -6971,6 +7109,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "30b9cf3e01ff0c4a": {
+  "lang": "zh",
+  "text": "冲击",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "30c5e3c8cc13760c": {
   "lang": "en",
   "text": "shut",
@@ -7043,6 +7187,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "3154f873e5f0c4f0": {
+  "lang": "zh",
+  "text": "典",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "315bad67cbb4ba66": {
   "lang": "zh",
   "text": "关心",
@@ -7060,6 +7210,12 @@
   "text": "Walk a little slower.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "31a3752ec7d2b1fa": {
+  "lang": "zh",
+  "text": "千篇一律",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "31a3a3fafd34488a": {
   "lang": "en",
@@ -8020,6 +8176,12 @@
   "text": "We didn't get a guide; we planned our own route and booked our own hotels.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "381fbcd8ee58d500": {
+  "lang": "zh",
+  "text": "西亚",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "3820496ab330a1c4": {
   "lang": "zh",
@@ -9023,6 +9185,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "3e17a7ea8577c6ea": {
+  "lang": "zh",
+  "text": "穷",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "3e2776ec9f7fb2c0": {
   "lang": "zh",
   "text": "只要在手机上操作几下，半个小时以内，热乎乎的饭菜就能送到家门口。",
@@ -9056,6 +9224,12 @@
  "3e550cea8b1edcea": {
   "lang": "zh",
   "text": "具",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "3e559b476a68608c": {
+  "lang": "zh",
+  "text": "古建",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -9857,6 +10031,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "42583936ffb4f162": {
+  "lang": "zh",
+  "text": "卫",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "4267f4d9493d92a4": {
   "lang": "zh",
   "text": "人人",
@@ -10460,6 +10640,12 @@
  "47116a15b8f2f774": {
   "lang": "zh",
   "text": "普",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "471265a8f11dfb26": {
+  "lang": "zh",
+  "text": "葡",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -11321,6 +11507,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "4c5fae508f647132": {
+  "lang": "zh",
+  "text": "核桃",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "4c65461a055ff5c8": {
   "lang": "zh",
   "text": "我的儿子早上想吃面，不想吃面包。",
@@ -11705,6 +11897,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "4f451f24575ed60a": {
+  "lang": "zh",
+  "text": "无穷",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "4f4bb5adc8db9944": {
   "lang": "zh",
   "text": "学",
@@ -11861,6 +12059,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "5011c1ca3d696772": {
+  "lang": "zh",
+  "text": "归功",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "5017064909289230": {
   "lang": "zh",
   "text": "妈妈和我一起去医院看病。",
@@ -11951,6 +12155,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "50f61834c978a66e": {
+  "lang": "zh",
+  "text": "美誉",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "50f68406c9a6f6c4": {
   "lang": "en",
   "text": "When we came out, it had started to rain.",
@@ -12034,6 +12244,12 @@
   "text": "Some people think the disappearance of dialects is an inevitable result of social development and nothing to regret.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "51386a34275dfa58": {
+  "lang": "zh",
+  "text": "苏州",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "5138d4d3c57d71b0": {
   "lang": "zh",
@@ -12293,6 +12509,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "5312788ce0135bce": {
+  "lang": "zh",
+  "text": "萝",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "532919f9eb323dbc": {
   "lang": "zh",
   "text": "甚",
@@ -12436,6 +12658,12 @@
   "text": "Is the road easy to walk on?",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "5437468c5d7effce": {
+  "lang": "zh",
+  "text": "丝",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "543862a079f184ec": {
   "lang": "zh",
@@ -13001,6 +13229,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "57d2fd8ab3756c92": {
+  "lang": "zh",
+  "text": "面积",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "57e8da42803e279a": {
   "lang": "zh",
   "text": "零下",
@@ -13534,6 +13768,12 @@
   "text": "toss",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "5af898f13592ebd2": {
+  "lang": "zh",
+  "text": "西方",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "5b035e918562cd8c": {
   "lang": "zh",
@@ -14099,6 +14339,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "5f01686008df59a4": {
+  "lang": "zh",
+  "text": "有限",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "5f0b43ddd7224fa4": {
   "lang": "zh",
   "text": "或",
@@ -14198,6 +14444,12 @@
  "5f7afc38d13c1cbc": {
   "lang": "zh",
   "text": "如今，网上购票已经十分便捷，高铁也让路程大大缩短了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "5f835444c3ee10f4": {
+  "lang": "zh",
+  "text": "前提",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -14489,6 +14741,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "61815dc5e91b8c0c": {
+  "lang": "zh",
+  "text": "多达",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6184250ea26e4af8": {
   "lang": "en",
   "text": "Just scan a QR code with your phone and you can ride a bike away, then leave it by the roadside when you get where you're going.",
@@ -14753,6 +15011,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "6352212946c0221c": {
+  "lang": "zh",
+  "text": "弊",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6366807ef13ccf6a": {
   "lang": "zh",
   "text": "这本书讲的是什么？",
@@ -14972,6 +15236,12 @@
  "6494938dc6de56b8": {
   "lang": "zh",
   "text": "妈妈看到蛋糕的时候非常满意，她说这是她收到的最好的礼物。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "64b6ebec19415548": {
+  "lang": "zh",
+  "text": "市场经济",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -15617,6 +15887,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "69019b2c0f8932e2": {
+  "lang": "zh",
+  "text": "规范",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6905824a7dc571b4": {
   "lang": "en",
   "text": "I sat for one hour.",
@@ -15638,6 +15914,12 @@
  "690c4f2e489ee3f2": {
   "lang": "zh",
   "text": "考",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "6911082ed2e6d1f2": {
+  "lang": "zh",
+  "text": "范",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -16133,6 +16415,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "6c129fe75bd0b3f8": {
+  "lang": "zh",
+  "text": "萄",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6c21719a5ce9c060": {
   "lang": "zh",
   "text": "平时我工作很忙，所以我特别喜欢周末。",
@@ -16355,6 +16643,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "6dabfb7dfb5a4266": {
+  "lang": "zh",
+  "text": "饱受",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "6dbe8dde831790be": {
   "lang": "en",
   "text": "as",
@@ -16474,6 +16768,12 @@
   "text": "We're so happy together.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "6e43921ede7562cc": {
+  "lang": "zh",
+  "text": "沿岸",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "6e48c07a21ba8e0a": {
   "lang": "zh",
@@ -16835,6 +17135,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "70fba2331a135c70": {
+  "lang": "zh",
+  "text": "核",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "710514332ea33870": {
   "lang": "zh",
   "text": "游",
@@ -16874,6 +17180,12 @@
  "71378b9abb568454": {
   "lang": "zh",
   "text": "手机给我们带来了很多好处。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "713907331fba7270": {
+  "lang": "zh",
+  "text": "伸",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -18791,6 +19103,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "7cf46b257cc315f6": {
+  "lang": "zh",
+  "text": "模式",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "7d01895583ed78dc": {
   "lang": "en",
   "text": "Last year I happened to read a book about \"minimalist living.\"",
@@ -18878,6 +19196,12 @@
  "7d67de54a87e2210": {
   "lang": "zh",
   "text": "这个主意好好。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "7d689aff7cd327d6": {
+  "lang": "zh",
+  "text": "地中海",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -19022,6 +19346,12 @@
  "7e809857b05dbd32": {
   "lang": "zh",
   "text": "发电",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "7e8389e77a6b421e": {
+  "lang": "zh",
+  "text": "意愿",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -19535,6 +19865,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "81bba8fc61a77bb4": {
+  "lang": "zh",
+  "text": "营造",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "81c779e54ea50b94": {
   "lang": "en",
   "text": "A horse is bigger than a person.",
@@ -19871,6 +20207,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "8389a649796594a6": {
+  "lang": "zh",
+  "text": "打扫卫生",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "83966ba599c9c1f2": {
   "lang": "zh",
   "text": "下山",
@@ -20099,6 +20441,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "84eebdd4b67fbecc": {
+  "lang": "zh",
+  "text": "由此",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "84fed8473e083b48": {
   "lang": "zh",
   "text": "课题",
@@ -20228,6 +20576,12 @@
  "85eaa2202d0f2ff8": {
   "lang": "zh",
   "text": "与其盲目地追随他人、随波逐流，不如静下心来想一想，什么才是自己真正想要的生活。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "85fad30ffc50e2d8": {
+  "lang": "zh",
+  "text": "显现",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -21251,6 +21605,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "8c5655b05e0b3100": {
+  "lang": "zh",
+  "text": "大半",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "8c588349dfad1152": {
   "lang": "zh",
   "text": "中国很大！",
@@ -21550,6 +21910,12 @@
   "text": "I had no choice but to agree.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "8eb941c420a9cacc": {
+  "lang": "zh",
+  "text": "葡萄",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "8ebce7467486bc98": {
   "lang": "en",
@@ -22054,6 +22420,12 @@
   "text": "In the afternoon I want to eat bread, and I also want to eat fish.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "91de2449cb047574": {
+  "lang": "zh",
+  "text": "胡萝卜",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "9214066a4a551240": {
   "lang": "zh",
@@ -22829,6 +23201,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "974dba055d334f54": {
+  "lang": "zh",
+  "text": "州",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "974f074fefa66a18": {
   "lang": "en",
   "text": "A: Is this book good? B: Not at all; it wasted a whole evening of my time.",
@@ -23141,6 +23519,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "99b4c868689d37ca": {
+  "lang": "zh",
+  "text": "更是",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "99bfa78f508e7578": {
   "lang": "zh",
   "text": "那里的风景非常美丽，到处都是高高的山和绿绿的树林。",
@@ -23372,6 +23756,12 @@
  "9b5c07b3cf2efa88": {
   "lang": "zh",
   "text": "另外，安装软件的时候，要看清楚它要求使用手机的哪些功能，对那些毫无必要的要求，应该坚决拒绝。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "9b6065906fcbe718": {
+  "lang": "zh",
+  "text": "程度",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -24377,6 +24767,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "a2151f567e7cefa2": {
+  "lang": "zh",
+  "text": "秋",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a216b256ac94e9a2": {
   "lang": "zh",
   "text": "立",
@@ -24592,6 +24988,12 @@
   "text": "Did you go back to China?",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "a380bfbaf1fade9e": {
+  "lang": "zh",
+  "text": "传入",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "a397b91040c69c1a": {
   "lang": "en",
@@ -24824,6 +25226,12 @@
  "a50e3d2092a25d26": {
   "lang": "zh",
   "text": "回来",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "a50e40a29b1fb9ba": {
+  "lang": "zh",
+  "text": "苏",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -25103,6 +25511,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "a74088c6bc568de2": {
+  "lang": "zh",
+  "text": "时期",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a7483306e56575c0": {
   "lang": "en",
   "text": "Give me ten RMB, quick.",
@@ -25118,6 +25532,12 @@
  "a75d9135d74193b4": {
   "lang": "zh",
   "text": "城",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "a76294e1c496eef2": {
+  "lang": "zh",
+  "text": "原有",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -25349,6 +25769,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "a92300319886009c": {
+  "lang": "zh",
+  "text": "精美",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "a924dbdb71e6e790": {
   "lang": "zh",
   "text": "目前发现的最早的成熟汉字，是三千多年前商朝的甲骨文。",
@@ -25442,6 +25868,12 @@
  "a9df7553996e89b8": {
   "lang": "zh",
   "text": "把门",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "a9f026f2fcedf6b8": {
+  "lang": "zh",
+  "text": "中亚",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -26255,6 +26687,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "afc19715cf9d63a6": {
+  "lang": "zh",
+  "text": "物产",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "afc81572fd1a15dc": {
   "lang": "zh",
   "text": "我们坐了两个小时火车。",
@@ -26441,6 +26879,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b11d15f3019d99f0": {
+  "lang": "zh",
+  "text": "绸",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "b129adf3725d69f0": {
   "lang": "zh",
   "text": "相",
@@ -26450,6 +26894,12 @@
  "b12c3c8685bee802": {
   "lang": "zh",
   "text": "闻",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b13082fdfbdfc0da": {
+  "lang": "zh",
+  "text": "列入",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -26828,6 +27278,12 @@
  "b37489bd7a919a1e": {
   "lang": "zh",
   "text": "必须",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b378829bf876cca4": {
+  "lang": "zh",
+  "text": "难上加难",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -27617,6 +28073,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "b940b03310c90f00": {
+  "lang": "zh",
+  "text": "据说",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "b94aa4b50736e630": {
   "lang": "en",
   "text": "But however thoughtful the services society provides, what older people need most is still the company and care of their families.",
@@ -27994,6 +28456,12 @@
   "text": "I only told you what I said above.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "bc6154c6552cf786": {
+  "lang": "zh",
+  "text": "高山",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "bc665f40d4338ee0": {
   "lang": "zh",
@@ -28523,6 +28991,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "bf4f8bfd0ef909e4": {
+  "lang": "zh",
+  "text": "延",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "bf54f0e2b0d34660": {
   "lang": "en",
   "text": "This is a mare.",
@@ -28682,6 +29156,12 @@
  "c037f090dc24dc56": {
   "lang": "zh",
   "text": "俩",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "c03d37ed50c8cf80": {
+  "lang": "zh",
+  "text": "古典",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -29483,6 +29963,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "c5a058c624dbbf3c": {
+  "lang": "zh",
+  "text": "弟子",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "c5aa1e8de98d259a": {
   "lang": "zh",
   "text": "过来",
@@ -29687,6 +30173,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "c70b5028a1b21626": {
+  "lang": "zh",
+  "text": "胡",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "c71b4747fe8813f8": {
   "lang": "en",
   "text": "People used to learn about the world mainly through newspapers, magazines and books; nowadays most people browse news and articles on their phone screens every day.",
@@ -29788,6 +30280,12 @@
   "text": "I often help her out too.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "c790989c24fb571a": {
+  "lang": "zh",
+  "text": "造福",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "c7a1c54a18beabe0": {
   "lang": "en",
@@ -30290,6 +30788,12 @@
  "cb26cc2a6baac62c": {
   "lang": "zh",
   "text": "布局",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "cb33eede7c7b7fba": {
+  "lang": "zh",
+  "text": "河北省",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -31613,6 +32117,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "d3367b79b5fd4abc": {
+  "lang": "zh",
+  "text": "亚",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "d33d5a72d21a0318": {
   "lang": "en",
   "text": "Some neighborhoods have set up \"seniors' canteens\" that provide good-value, nutritious meals.",
@@ -31748,6 +32258,12 @@
  "d438100cf48afcce": {
   "lang": "zh",
   "text": "依",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "d43bf298f326df92": {
+  "lang": "zh",
+  "text": "困境",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -32096,6 +32612,12 @@
  "d63f665acdb18ff8": {
   "lang": "zh",
   "text": "我丢了一个坏了的面包。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "d655fc3252f71ada": {
+  "lang": "zh",
+  "text": "功",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -32576,6 +33098,12 @@
  "da263111f63ad88c": {
   "lang": "zh",
   "text": "醒",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "da3a6497d21ac230": {
+  "lang": "zh",
+  "text": "空间",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -33232,6 +33760,12 @@
   "text": "daughter",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "df0203f0bdee7b16": {
+  "lang": "zh",
+  "text": "誉",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "df0b75f0d27e5716": {
   "lang": "zh",
@@ -34103,6 +34637,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "e40531cf2a942728": {
+  "lang": "zh",
+  "text": "貌",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "e4056d43ce48e668": {
   "lang": "zh",
   "text": "他在中国生活。",
@@ -34895,6 +35435,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "ea054e804d9e5604": {
+  "lang": "zh",
+  "text": "改造",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ea0ead41b2f0f2ec": {
   "lang": "zh",
   "text": "节",
@@ -35279,6 +35825,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "ecc61c1ee41436a8": {
+  "lang": "zh",
+  "text": "致力于",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ecce31d2be4a3220": {
   "lang": "zh",
   "text": "很多老师对我都失去了信心，只有李老师始终没有放弃我。",
@@ -35429,6 +35981,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "eda8cfa4ff44b9ac": {
+  "lang": "zh",
+  "text": "山水",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "edb8517d68e98074": {
   "lang": "en",
   "text": "It is estimated that there were once tens of millions of such children.",
@@ -35452,6 +36010,12 @@
   "text": "So how should we protect our privacy?",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "edfb5809fdeb8f72": {
+  "lang": "zh",
+  "text": "耗费",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "edff487ae00f3e36": {
   "lang": "zh",
@@ -35696,6 +36260,12 @@
  "ef81d52931334f6a": {
   "lang": "zh",
   "text": "事情",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "ef92c21f73ab0928": {
+  "lang": "zh",
+  "text": "延伸",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -35950,6 +36520,12 @@
   "text": "I'm planning to go swimming tomorrow.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "f14cb4b31ce6e770": {
+  "lang": "zh",
+  "text": "岸",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "f152b3060b6cefea": {
   "lang": "en",
@@ -36635,6 +37211,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "f6012c92b7249f9a": {
+  "lang": "zh",
+  "text": "沿",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "f603bb255f3e7d94": {
   "lang": "zh",
   "text": "设",
@@ -37163,6 +37745,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "f8f065ed7515c87c": {
+  "lang": "zh",
+  "text": "自然",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "f900eb7e4c35a64e": {
   "lang": "zh",
   "text": "爷爷学上网",
@@ -37492,6 +38080,12 @@
   "text": "The rush is so huge because reunion is the tradition Chinese people value most.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "fb01cdedd3d0f582": {
+  "lang": "zh",
+  "text": "享有",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "fb078071d2dbbf4c": {
   "lang": "zh",
@@ -38072,6 +38666,12 @@
  "fea98aa32a8b5fac": {
   "lang": "zh",
   "text": "在此之前，各国的文字写法各不相同，给交流带来了极大的不便；统一文字之后，无论各地的方言差异多大，人们都能通过同样的文字进行沟通。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "fed744ed745d00be": {
+  "lang": "zh",
+  "text": "春秋",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },

@@ -12,6 +12,10 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: '2026-12-03',
+    items: [msg('Reading: Listen on iPhone now reads the whole passage, not just the first line')],
+  },
+  {
     date: '2026-12-02',
     items: [
       msg('Levels: switch between Mandarin Blueprint and HSK (2025 syllabus, HSK 1 to 7–9)'),

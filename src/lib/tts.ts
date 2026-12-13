@@ -73,6 +73,13 @@ function playFile(url: string, rate: number): Promise<void> {
   });
 }
 
+/** Changes the speed of the audio file playing now (device speech picks it up from the next line). */
+export function setPlayingRate(rate: number) {
+  if (!finishCurrent || !player) return;
+  player.defaultPlaybackRate = rate;
+  player.playbackRate = rate;
+}
+
 /** Stops whatever is being spoken; a pending speak() then resolves. */
 export function stopSpeaking() {
   stopAudio();

@@ -19,6 +19,10 @@ export const CHANGELOG: ChangelogEntry[] = [
     ],
   },
   {
+    date: '2026-12-12',
+    items: [msg('Reading: a round speed button next to Listen (1.0x, 1.5x, 0.5x, 0.75x); it remembers your last speed')],
+  },
+  {
     date: '2026-12-03',
     items: [msg('Reading: Listen on iPhone now reads the whole passage, not just the first line')],
   },

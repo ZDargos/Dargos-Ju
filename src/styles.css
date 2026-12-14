@@ -566,6 +566,10 @@ html.kbd-tight .pinned-game .review-top { margin-bottom: 2px; }
 .reader-footer .btn { flex: 1; min-width: 0; padding-left: 6px; padding-right: 6px; white-space: nowrap; }
 .reader-footer .btn.on { background: var(--ink); color: var(--ink-text); border-color: var(--ink); }
 .reader-footer .btn .zh { font-weight: 700; }
+.reader-footer .btn.reader-rate {
+  flex: 0 0 auto; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%;
+  font-size: 13px; font-variant-numeric: tabular-nums; letter-spacing: -0.02em;
+}
 
 /* ---- Watch: Chinese Shorts with tappable subtitles ---- */
 .watch-note { min-height: 60dvh; display: grid; place-content: center; justify-items: center; gap: 12px; text-align: center; padding: 24px; }

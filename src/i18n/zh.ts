@@ -799,6 +799,9 @@ const zh: Record<string, string> = {
   'Reading: pinyin, translate and listen from the bar at the bottom; tap any word': '阅读：用底部的按钮显示拼音、翻译和朗读；点任何词语都能查释义',
   'New HSK 5, 6 and 7–9 sentences taken from the passages': '新增 HSK 5、6 和 7–9 级句子，选自阅读文章',
   '15 XP the first time you finish a passage': '第一次读完一篇文章得 15 XP',
+  'Reading speed': '朗读速度',
+  'Reading speed {rate}. Tap to change.': '朗读速度 {rate}，点按切换。',
+  'Reading: a round speed button next to Listen (1.0x, 1.5x, 0.5x, 0.75x); it remembers your last speed': '阅读：“听”旁边新增圆形速度按钮（1.0x、1.5x、0.5x、0.75x），会记住你上次用的速度',
   // Watch (Chinese Shorts with subtitles)
   'Watch': '看视频',
   'Videos': '视频',

@@ -4,13 +4,18 @@ import { useContent } from '../lib/content';
 import { getState, updateSettings, useSettings } from '../lib/store';
 import { lexiconFor, projectLine, type LearnLang } from '../lib/learn';
 import { rangeLabel } from '../lib/passages';
-import { reportSpeechError, speak, stopSpeaking, ttsAvailable } from '../lib/tts';
+import { reportSpeechError, setPlayingRate, speak, stopSpeaking, ttsAvailable } from '../lib/tts';
 import { XP_RULES } from '../lib/xp';
 import { langName, useT } from '../i18n';
 import { PinyinText, usePinyinSwitch } from '../components/Pinyin';
 import DictPanel from '../components/DictPanel';
 import { readKey } from '../components/ReadingList';
 import { IconBack } from '../components/Icons';
+
+/** Speeds the round button cycles through, in tap order. */
+export const READING_RATES = [1, 1.5, 0.5, 0.75];
+/** "1.0x", "1.5x", "0.5x", "0.75x". */
+export const rateLabel = (rate: number) => `${Number.isInteger(rate) ? rate.toFixed(1) : rate}x`;
 
 /**
  * A reading passage: read at your own pace, tap any word for the dictionary, and use the bar stuck
@@ -32,6 +37,17 @@ export default function Reader() {
   const [dict, setDict] = useState<string | null>(null);
   const run = useRef(0);
   const anchor = useRef<{ index: number; top: number } | null>(null);
+  // Stays at the speed last picked (saved in settings). Read through a ref so a change made while
+  // listening applies to the line playing now and every line after it.
+  const rate = READING_RATES.includes(settings.readingRate ?? 1) ? settings.readingRate ?? 1 : 1;
+  const rateRef = useRef(rate);
+  rateRef.current = rate;
+  const nextRate = () => {
+    const next = READING_RATES[(READING_RATES.indexOf(rate) + 1) % READING_RATES.length];
+    rateRef.current = next;
+    updateSettings({ readingRate: next });
+    setPlayingRate(next);
+  };
 
   const passage = content.passages?.find((p) => p.id === id);
   const lexicon = lexiconFor(content, lang);
@@ -84,7 +100,7 @@ export default function Reader() {
       const r = el?.getBoundingClientRect();
       if (el && r && (r.top < 64 || r.bottom > window.innerHeight - 96)) el.scrollIntoView({ block: 'center', behavior: 'smooth' });
       try {
-        await speak(translated ? lines[i].native : lines[i].target, settings.speechRate, speechLang);
+        await speak(translated ? lines[i].native : lines[i].target, rateRef.current, speechLang);
       } catch (e) {
         reportSpeechError(e);
         break;
@@ -156,6 +172,11 @@ export default function Reader() {
           {ttsAvailable() && (
             <button className={`btn${now !== null ? ' on' : ''}`} aria-pressed={now !== null} onClick={listen}>
               <span aria-hidden>{now !== null ? '■' : '▶'}</span> {now !== null ? t('Stop') : t('Listen')}
+            </button>
+          )}
+          {ttsAvailable() && (
+            <button className="btn reader-rate" onClick={nextRate} aria-label={t('Reading speed {rate}. Tap to change.', { rate: rateLabel(rate) })} title={t('Reading speed')}>
+              {rateLabel(rate)}
             </button>
           )}
         </div>

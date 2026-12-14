@@ -1,0 +1,105 @@
+name: Grow the Watch feed
+
+# Finds Chinese YouTube Shorts, makes timed subtitles with words and pinyin, and adds them to the
+# `watch-data` branch, which the app's Watch tab reads. Runs every 3 hours, forever; each run
+# carries on where the last one stopped, so the feed keeps growing. See scripts/watch/.
+#
+# Secrets (both optional):
+#   YOUTUBE_API_KEY  YouTube Data API key: finds far more videos than searching without one.
+#   YTDLP_COOKIES    a cookies.txt from a signed-in YouTube session, only needed if YouTube starts
+#                    refusing GitHub's machines ("Sign in to confirm you're not a bot").
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: Minutes to spend processing videos
+        default: '150'
+  push:
+    paths:
+      - 'scripts/watch/**'
+      - '.github/workflows/watch.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch-feed
+  cancel-in-progress: false
+
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      WATCH_DIR: ${{ github.workspace }}/watch-data
+      WHISPER_MODEL: medium
+      # A short run after the pipeline itself changes, a long one on the schedule.
+      MINUTES: ${{ github.event_name == 'push' && '20' || inputs.minutes || '150' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the feed data
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$url" watch-data >/dev/null; then
+            git clone -q --depth 1 --branch watch-data "$url" watch-data
+          else
+            mkdir watch-data && cd watch-data && git init -q -b watch-data && git remote add origin "$url"
+            printf '# Watch feed data\n\nWritten by .github/workflows/watch.yml on main. Do not edit by hand.\n' > README.md
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: scripts/watch/requirements.txt
+      - run: pip install -r scripts/watch/requirements.txt
+      # yt-dlp needs a JavaScript runtime for YouTube.
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Cache the Whisper model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-${{ env.WHISPER_MODEL }}
+      - name: Cookies for yt-dlp
+        env:
+          COOKIES: ${{ secrets.YTDLP_COOKIES }}
+        run: |
+          if [ -n "$COOKIES" ]; then printf '%s\n' "$COOKIES" > "$RUNNER_TEMP/cookies.txt"; echo "YTDLP_COOKIES=$RUNNER_TEMP/cookies.txt" >> "$GITHUB_ENV"; fi
+      - name: Find new videos
+        run: node scripts/watch/discover.ts
+      - name: Make subtitles in batches
+        run: |
+          save() {
+            cd watch-data
+            git add -A
+            if ! git diff --cached --quiet; then
+              git commit -q -m "$1"
+              for i in 1 2 3 4; do git push -q origin HEAD:watch-data && break; sleep $((i * 5)); git pull -q --rebase origin watch-data || true; done
+            fi
+            cd ..
+          }
+          save "Find new videos"
+          limit=$((MINUTES * 60))
+          while [ "$SECONDS" -lt "$limit" ]; do
+            node scripts/watch/build.ts --pick 12 > batch.txt
+            [ -s batch.txt ] || { echo "Queue is empty."; break; }
+            rm -rf media && python3 scripts/watch/media.py batch.txt media
+            status=0
+            node scripts/watch/build.ts media || status=$?
+            if [ "$status" = 3 ]; then echo "::warning::YouTube refused every video in a batch. Add the YTDLP_COOKIES secret if this keeps happening."; break; fi
+            [ "$status" = 0 ] || exit "$status"
+            save "Add videos"
+          done
+          save "Add videos"

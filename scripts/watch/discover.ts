@@ -12,6 +12,7 @@ import { execFileSync } from 'node:child_process';
 import {
   hasHan,
   loadChannels,
+  loadFound,
   loadIndex,
   loadQueue,
   loadSeen,
@@ -19,6 +20,7 @@ import {
   quotaDay,
   readJson,
   writeJson,
+  type Found,
 } from './state.ts';
 
 /** A varied mix: everyday life, food, places, humour, people, hobbies, some learning. */
@@ -52,7 +54,14 @@ const arg = (name: string) => {
   return i > 0 ? process.argv[i + 1] : undefined;
 };
 
-const quota = readJson<{ day: string; used: number }>('state/quota.json', { day: '', used: 0 });
+// This step's own file: nothing else writes it, so it never conflicts with the subtitle step,
+// which may be running on another computer at the same time.
+const own = readJson<{ quota: { day: string; used: number }; searches: Record<string, string>; pulled: Record<string, string> }>('state/discover.json', {
+  quota: { day: '', used: 0 },
+  searches: {},
+  pulled: {},
+});
+const quota = own.quota;
 if (quota.day !== quotaDay()) Object.assign(quota, { day: quotaDay(), used: 0 });
 
 /** This run's share of what's left today, assuming a run every 3 hours. */
@@ -107,11 +116,18 @@ function usable(v: VideoResource): boolean {
 }
 
 async function main() {
-  const queue = loadQueue();
+  // Read-only here: the subtitle step owns these. New videos go into a new file in state/found/,
+  // which the subtitle step adds to the queue (scripts/watch/build.ts).
+  const pending = loadFound();
+  const queue = [...loadQueue(), ...pending.flatMap((f) => f.queue)];
   const seen = loadSeen();
   const channels = loadChannels();
-  const known = new Set([...Object.keys(seen), ...queue.map((q) => q.id), ...loadIndex().videos.map((v) => v.id)]);
-  const searches = readJson<Record<string, string>>('state/searches.json', {});
+  for (const f of pending) for (const [id, name] of Object.entries(f.channels)) channels[id] ??= { name, good: 0, bad: 0 };
+  const known = new Set([...Object.keys(seen), ...pending.flatMap((f) => Object.keys(f.seen)), ...queue.map((q) => q.id), ...loadIndex().videos.map((v) => v.id)]);
+  const searches = own.searches;
+  const pulled = own.pulled;
+  const newSeen: Record<string, string> = {};
+  const newChannels: Record<string, string> = {};
   const found = new Map<string, string>(); // id → where it was found
   const before = queue.length;
 
@@ -123,8 +139,8 @@ async function main() {
 
     // Channels whose videos worked out, least recently listed first. "UUSH" + id lists only Shorts.
     const due = Object.entries(channels)
-      .filter(([, c]) => c.good > 0 && c.good >= c.bad && (!c.pulled || Date.now() - Date.parse(c.pulled) > CHANNEL_EVERY_DAYS * 864e5))
-      .sort((a, b) => (a[1].pulled ?? '').localeCompare(b[1].pulled ?? ''));
+      .filter(([id, c]) => c.good > 0 && c.good >= c.bad && (!pulled[id] || Date.now() - Date.parse(pulled[id]) > CHANNEL_EVERY_DAYS * 864e5))
+      .sort((a, b) => (pulled[a[0]] ?? '').localeCompare(pulled[b[0]] ?? ''));
     for (const [id, c] of due) {
       if (spent() + 2 > budget * 0.4) break;
       try {
@@ -137,7 +153,7 @@ async function main() {
       } catch (e) {
         console.warn(`Channel ${c.name}: ${(e as Error).message.split('\n')[0]}`);
       }
-      c.pulled = new Date().toISOString();
+      pulled[id] = new Date().toISOString();
     }
 
     // Searches, least recently run first, each with a random order and time window for variety.
@@ -187,11 +203,11 @@ async function main() {
         );
         for (const v of r.items ?? []) {
           if (!usable(v)) {
-            seen[v.id] = 'filtered';
+            newSeen[v.id] = 'filtered';
             continue;
           }
           queue.push({ id: v.id, t: v.snippet.title, c: v.snippet.channelTitle, ci: v.snippet.channelId, d: seconds(v.contentDetails.duration), k: found.get(v.id)! });
-          channels[v.snippet.channelId] ??= { name: v.snippet.channelTitle, good: 0, bad: 0 };
+          if (!channels[v.snippet.channelId]) newChannels[v.snippet.channelId] = v.snippet.channelTitle;
         }
       } catch (e) {
         console.warn(`Video details: ${(e as Error).message.split('\n')[0]}`);
@@ -213,7 +229,7 @@ async function main() {
           if (!hasHan(e.title ?? '') || looksJapaneseOrKorean(e.title ?? '')) continue;
           known.add(e.id);
           queue.push({ id: e.id, t: e.title ?? '', c: e.channel ?? '', ci: e.channel_id ?? '', d, k: q });
-          if (e.channel_id) channels[e.channel_id] ??= { name: e.channel ?? '', good: 0, bad: 0 };
+          if (e.channel_id && !channels[e.channel_id]) newChannels[e.channel_id] = e.channel ?? '';
           n++;
         }
         console.log(`Search "${q}": ${n} new`);
@@ -230,14 +246,13 @@ async function main() {
     const j = Math.floor(Math.random() * (i + 1));
     [fresh[i], fresh[j]] = [fresh[j], fresh[i]];
   }
-  queue.push(...fresh);
 
-  writeJson('state/queue.json', queue);
-  writeJson('state/seen.json', seen);
-  writeJson('state/channels.json', channels);
-  writeJson('state/searches.json', searches, true);
-  writeJson('state/quota.json', quota);
-  console.log(`Queue: ${before} → ${queue.length} videos waiting.`);
+  if (fresh.length || Object.keys(newSeen).length) {
+    const name = `${new Date().toISOString().replace(/[:.]/g, '-')}-${Math.random().toString(36).slice(2, 6)}`;
+    writeJson(`state/found/${name}.json`, { queue: fresh, seen: newSeen, channels: newChannels } satisfies Found);
+  }
+  writeJson('state/discover.json', own, true);
+  console.log(`Found ${fresh.length} new videos; ${before + fresh.length} waiting.`);
 }
 
 await main();

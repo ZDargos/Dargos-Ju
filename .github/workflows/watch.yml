@@ -1,39 +1,31 @@
-name: Grow the Watch feed
+name: Find videos for the Watch feed
 
-# Finds Chinese YouTube Shorts, makes timed subtitles with words and pinyin, and adds them to the
-# `watch-data` branch, which the app's Watch tab reads. Runs every 3 hours, forever; each run
-# carries on where the last one stopped, so the feed keeps growing. See scripts/watch/.
+# Finds new Chinese YouTube Shorts every 3 hours and adds them to the queue on the `watch-data`
+# branch (state/found/). Subtitles are made on a PC (scripts/watch/run-local.ts, set up with
+# scripts/watch/setup-windows.ps1), because YouTube won't give audio to GitHub's machines.
 #
-# Secrets (both optional):
-#   YOUTUBE_API_KEY  YouTube Data API key: finds far more videos than searching without one.
-#   YTDLP_COOKIES    a cookies.txt from a signed-in YouTube session, only needed if YouTube starts
-#                    refusing GitHub's machines ("Sign in to confirm you're not a bot").
+# Secret: YOUTUBE_API_KEY, a YouTube Data API key (10,000 free units a day, spread over the runs).
+# Without it, a few searches run through yt-dlp instead.
 
 on:
   schedule:
     - cron: '17 */3 * * *'
   workflow_dispatch:
-    inputs:
-      minutes:
-        description: Minutes to spend processing videos
-        default: '150'
 
 permissions:
   contents: write
 
 concurrency:
-  group: watch-feed
+  group: watch-find
   cancel-in-progress: false
 
 jobs:
-  grow:
+  find:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 20
     env:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       WATCH_DIR: ${{ github.workspace }}/watch-data
-      WHISPER_MODEL: medium
-      MINUTES: ${{ inputs.minutes || '150' }}
     steps:
       - uses: actions/checkout@v4
       - name: Check out the feed data
@@ -45,56 +37,22 @@ jobs:
             git clone -q --depth 1 --branch watch-data "$url" watch-data
           else
             mkdir watch-data && cd watch-data && git init -q -b watch-data && git remote add origin "$url"
-            printf '# Watch feed data\n\nWritten by .github/workflows/watch.yml on main. Do not edit by hand.\n' > README.md
+            printf '# Watch feed data\n\nWritten by scripts/watch on main. Do not edit by hand.\n' > README.md
           fi
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
-      - run: npm ci
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-          cache: pip
-          cache-dependency-path: scripts/watch/requirements.txt
-      - run: pip install -r scripts/watch/requirements.txt
-      # yt-dlp needs a JavaScript runtime for YouTube.
-      - uses: denoland/setup-deno@v2
-        with:
-          deno-version: v2.x
-      - name: Cache the Whisper model
-        uses: actions/cache@v4
-        with:
-          path: ~/.cache/huggingface
-          key: whisper-${{ env.WHISPER_MODEL }}
-      - name: Cookies for yt-dlp
-        env:
-          COOKIES: ${{ secrets.YTDLP_COOKIES }}
-        run: |
-          if [ -n "$COOKIES" ]; then printf '%s\n' "$COOKIES" > "$RUNNER_TEMP/cookies.txt"; echo "YTDLP_COOKIES=$RUNNER_TEMP/cookies.txt" >> "$GITHUB_ENV"; fi
+      - name: yt-dlp (only used without an API key)
+        if: env.YOUTUBE_API_KEY == ''
+        run: python3 -m pip install --user --break-system-packages yt-dlp
       - name: Find new videos
         run: node scripts/watch/discover.ts
-      - name: Make subtitles in batches
+      - name: Save
         run: |
-          save() {
-            cd watch-data
-            git add -A
-            if ! git diff --cached --quiet; then
-              git commit -q -m "$1"
-              for i in 1 2 3 4; do git push -q origin HEAD:watch-data && break; sleep $((i * 5)); git pull -q --rebase origin watch-data || true; done
-            fi
-            cd ..
-          }
-          save "Find new videos"
-          limit=$((MINUTES * 60))
-          while [ "$SECONDS" -lt "$limit" ]; do
-            node scripts/watch/build.ts --pick 12 > batch.txt
-            [ -s batch.txt ] || { echo "Queue is empty."; break; }
-            rm -rf media && python3 scripts/watch/media.py batch.txt media
-            status=0
-            node scripts/watch/build.ts media || status=$?
-            if [ "$status" = 3 ]; then echo "::warning::YouTube refused every video in a batch. Add the YTDLP_COOKIES secret if this keeps happening."; break; fi
-            [ "$status" = 0 ] || exit "$status"
-            save "Add videos"
-          done
-          save "Add videos"
+          cd watch-data
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Find new videos"
+          # The PC may have pushed subtitles meanwhile; the two never touch the same files.
+          for i in 1 2 3 4; do git push -q origin HEAD:watch-data && exit 0; sleep $((i * 5)); git pull -q --rebase origin watch-data; done
+          exit 1

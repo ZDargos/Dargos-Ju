@@ -1,15 +1,18 @@
-// Grows the Watch feed from your own computer: the same steps as .github/workflows/watch.yml
-// (find videos, make subtitles, add them to the `watch-data` branch), for when YouTube refuses
-// GitHub's machines. Windows: scripts/watch/setup-windows.ps1 runs this every 3 hours.
+// Makes the Watch feed's subtitles on your own computer, since YouTube refuses to give audio to
+// GitHub's machines. GitHub (.github/workflows/watch.yml) finds the videos; this takes them from
+// the queue on the `watch-data` branch, makes subtitles (media.py), adds them to the feed
+// (build.ts) and pushes, batch by batch, until the time is up or the queue is empty.
+// On Windows, scripts/watch/setup-windows.ps1 runs it every hour.
 //
-// Usage: node scripts/watch/run-local.ts [--minutes 150]
+// Usage: node scripts/watch/run-local.ts [--minutes 50] [--discover]
+//   --discover  also look for new videos from here (normally GitHub does that)
 //
-// Needs git (signed in, able to push to this repository), Node 22+ and Python 3.10+ with
-// scripts/watch/requirements.txt installed. A YouTube Data API key, if you have one, goes in
-// scripts/watch/.env as YOUTUBE_API_KEY=... (that file is never committed).
+// Needs git (able to push to this repository), Node 22+ and Python 3.10+ with
+// scripts/watch/requirements.txt installed. Settings can go in scripts/watch/.env as KEY=value
+// lines (never committed), e.g. YOUTUBE_API_KEY for --discover, or WHISPER_DEVICE=cpu.
 
 import { execFileSync, spawnSync } from 'node:child_process';
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,7 +22,7 @@ const root = join(here, '..', '..');
 const dataDir = process.env.WATCH_DIR ?? join(root, '.watch-data');
 const python = process.env.PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
 const minutesArg = process.argv.indexOf('--minutes');
-const minutes = Number(minutesArg > 0 ? process.argv[minutesArg + 1] : 150);
+const minutes = Number(minutesArg > 0 ? process.argv[minutesArg + 1] : 50);
 const deadline = Date.now() + minutes * 60_000;
 
 // scripts/watch/.env: KEY=value lines.
@@ -38,13 +41,24 @@ function log(msg: string) {
   console.log(`[${new Date().toLocaleTimeString()}] ${msg}`);
 }
 
+// Packages changed since the last run (the scheduled task pulls new code first): reinstall them.
+const lock = join(root, 'package-lock.json');
+const installed = join(root, 'node_modules', '.package-lock.json');
+if (!existsSync(installed) || statSync(installed).mtimeMs < statSync(lock).mtimeMs) {
+  log('Installing npm packages');
+  execFileSync(process.platform === 'win32' ? 'npm.cmd' : 'npm', ['ci', '--no-audit', '--no-fund'], { cwd: root, stdio: 'inherit', shell: process.platform === 'win32' });
+}
+
 // The data branch, in its own folder next to the code.
 if (!existsSync(join(dataDir, '.git'))) {
   const origin = execFileSync('git', ['-C', root, 'remote', 'get-url', 'origin'], { encoding: 'utf8' }).trim();
   log(`Cloning the watch-data branch into ${dataDir}`);
   execFileSync('git', ['clone', '-q', '--depth', '1', '--branch', 'watch-data', origin, dataDir], { stdio: 'inherit' });
 }
-git('pull', '-q', '--rebase', 'origin', 'watch-data');
+// Start from what's on GitHub; anything left over from a run that was cut short is dropped.
+git('fetch', '-q', 'origin', 'watch-data');
+git('reset', '-q', '--hard', 'origin/watch-data');
+git('clean', '-qfd');
 
 function save(message: string) {
   git('add', '-A');
@@ -61,9 +75,11 @@ function save(message: string) {
   throw new Error('Could not push to watch-data');
 }
 
-const found = node(join(here, 'discover.ts'));
-process.stdout.write(found.stdout ?? '');
-save('Find new videos');
+if (process.argv.includes('--discover')) {
+  const found = node(join(here, 'discover.ts'));
+  process.stdout.write(found.stdout ?? '');
+  save('Find new videos');
+}
 
 const work = mkdtempSync(join(tmpdir(), 'watch-'));
 try {
@@ -88,6 +104,7 @@ try {
     if (built.status !== 0) throw new Error(`build.ts failed (${built.status})`);
     save('Add videos');
   }
+  save('Add videos');
 } finally {
   rmSync(work, { recursive: true, force: true });
 }

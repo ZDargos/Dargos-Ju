@@ -10,7 +10,8 @@ characters are converted to simplified. Writes one JSON file per video into the 
 
 Usage: python3 scripts/watch/media.py <ids file> <output dir>
 
-Environment: WHISPER_MODEL (default "medium"), YTDLP_COOKIES (path to a cookies.txt, optional).
+Environment: WHISPER_DEVICE (auto, cuda or cpu), WHISPER_MODEL (default large-v3 on a GPU,
+medium on the CPU), YTDLP_COOKIES (path to a cookies.txt, optional).
 """
 
 import json
@@ -52,15 +53,57 @@ ZH_SUB_LANGS = ["zh-Hans", "zh-CN", "zh", "zh-SG", "zh-Hant", "zh-TW", "zh-HK"]
 _model = None
 
 
-def model():
-    global _model
-    if _model is None:
-        from faster_whisper import WhisperModel
+def _cuda_ready() -> bool:
+    """Whether an NVIDIA GPU can be used. On Windows, cuBLAS and cuDNN come from the nvidia-*
+    pip packages (requirements-gpu.txt), whose DLL folders have to be added by hand."""
+    try:
+        import ctranslate2
 
-        name = os.environ.get("WHISPER_MODEL", "medium")
-        threads = os.cpu_count() or 4
-        _model = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=threads)
-        print(f"Loaded Whisper {name} on {threads} threads", flush=True)
+        if ctranslate2.get_cuda_device_count() < 1:
+            return False
+    except Exception:
+        return False
+    if os.name == "nt":
+        import importlib.util
+
+        for pkg in ("nvidia.cublas", "nvidia.cudnn", "nvidia.cuda_runtime"):
+            try:
+                spec = importlib.util.find_spec(pkg)
+            except ModuleNotFoundError:
+                spec = None
+            for loc in (spec.submodule_search_locations or []) if spec else []:
+                b = os.path.join(loc, "bin")
+                if os.path.isdir(b):
+                    os.add_dll_directory(b)
+                    os.environ["PATH"] = b + os.pathsep + os.environ.get("PATH", "")
+    return True
+
+
+def model():
+    """Whisper large-v3 on an NVIDIA GPU when there is one (WHISPER_DEVICE=auto), else on the CPU."""
+    global _model
+    if _model is not None:
+        return _model
+    from faster_whisper import WhisperModel
+
+    want = os.environ.get("WHISPER_DEVICE", "auto")
+    if want in ("auto", "cuda") and _cuda_ready():
+        name = os.environ.get("WHISPER_MODEL", "large-v3")
+        try:
+            m = WhisperModel(name, device="cuda", compute_type="float16")
+            # A missing cuDNN only shows up when decoding, so try a second of silence first.
+            import numpy as np
+
+            list(m.transcribe(np.zeros(16000, dtype=np.float32), language="zh")[0])
+            print(f"Loaded Whisper {name} on the GPU", flush=True)
+            _model = m
+            return _model
+        except Exception as e:
+            print(f"GPU not usable ({str(e).splitlines()[0][:200]}); using the CPU", flush=True)
+    name = os.environ.get("WHISPER_MODEL_CPU", os.environ.get("WHISPER_MODEL", "medium"))
+    threads = os.cpu_count() or 4
+    _model = WhisperModel(name, device="cpu", compute_type="int8", cpu_threads=threads)
+    print(f"Loaded Whisper {name} on {threads} CPU threads", flush=True)
     return _model
 
 

@@ -16,7 +16,7 @@ import { createRequire } from 'node:module';
 import { pinyin } from 'pinyin-pro';
 import { fullEntries, isHanWord, parseCedict, segment } from '../../src/lib/segmenter.ts';
 import { hskLevelOf, parseHskChars, parseHskWords } from '../../src/lib/hsk.ts';
-import { loadChannels, loadIndex, loadQueue, loadSeen, readJson, writeJson, type IndexEntry, type QueuedVideo } from './state.ts';
+import { loadChannels, loadIndex, loadQueue, loadSeen, mergeFound, readJson, writeJson, type IndexEntry, type QueuedVideo } from './state.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
@@ -41,8 +41,16 @@ const MAX_ATTEMPTS = 3;
 if (process.argv[2] === '--pick') {
   const n = Number(process.argv[3] ?? 20);
   const seen = loadSeen();
+  const queue = loadQueue();
+  const channels = loadChannels();
+  // New videos from the finding step join the queue first.
+  if (mergeFound(queue, seen, channels)) {
+    writeJson('state/queue.json', queue);
+    writeJson('state/seen.json', seen);
+    writeJson('state/channels.json', channels);
+  }
   // Videos that failed before go after the rest, so one broken video doesn't hold up the queue.
-  const waiting = loadQueue().filter((q) => !(q.id in seen) || seen[q.id].startsWith('error'));
+  const waiting = queue.filter((q) => !(q.id in seen) || seen[q.id].startsWith('error'));
   const ids = [...waiting.filter((q) => !(q.id in seen)), ...waiting.filter((q) => q.id in seen)].slice(0, n).map((q) => q.id);
   console.log(ids.join('\n'));
   process.exit(0);

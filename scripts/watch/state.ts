@@ -3,14 +3,18 @@
 // Everything lives on the `watch-data` branch, checked out into WATCH_DIR (default ./watch-data):
 //   index.json         every video in the feed, newest last (the app loads this first)
 //   videos/<id>.json   one video's subtitles: words, pinyin and dictionary entries
+//   state/found/*.json new videos from the finding step, not yet added to the queue
 //   state/queue.json   videos found but not processed yet
 //   state/seen.json    every video id ever processed or turned down, with the reason
 //   state/channels.json  channels seen so far and how many of their videos were usable
-//   state/quota.json   YouTube Data API units used today (the quota resets at midnight Pacific)
-//   state/searches.json  when each search was last run
-//   state/runs.json    a short log of recent runs
+//   state/discover.json  the finding step's own state: API units used today (the quota resets at
+//                      midnight Pacific), when each search ran, when each channel was last listed
+//
+// The finding step (discover.ts, on GitHub) and the subtitle step (build.ts, on a PC) can run at
+// the same time, so they never write the same file: finding only adds new files to state/found/,
+// and the subtitle step folds them into the queue.
 
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
 export const WATCH_DIR = process.env.WATCH_DIR ?? join(process.cwd(), 'watch-data');
@@ -55,8 +59,6 @@ export interface ChannelInfo {
   name: string;
   good: number;
   bad: number;
-  /** Last time its Shorts were listed (ISO). */
-  pulled?: string;
 }
 
 export function readJson<T>(rel: string, fallback: T): T {
@@ -86,3 +88,39 @@ export const quotaDay = () => new Date().toLocaleDateString('en-CA', { timeZone:
 /** Whether a title is likely Japanese or Korean rather than Chinese (kana or hangul in it). */
 export const looksJapaneseOrKorean = (s: string) => /[぀-ヿㇰ-ㇿ가-힯]/.test(s);
 export const hasHan = (s: string) => /\p{Script=Han}/u.test(s);
+
+/** A batch of new videos from the finding step. */
+export interface Found {
+  queue: QueuedVideo[];
+  /** Videos looked at and turned down (not Chinese, not a Short …). */
+  seen: Record<string, string>;
+  /** New channels: id → name. */
+  channels: Record<string, string>;
+}
+
+export function loadFound(): (Found & { file: string })[] {
+  const dir = join(WATCH_DIR, 'state', 'found');
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((f) => f.endsWith('.json'))
+    .sort()
+    .map((f) => ({ ...readJson<Found>(`state/found/${f}`, { queue: [], seen: {}, channels: {} }), file: join(dir, f) }));
+}
+
+/** Folds the finding step's new files into the queue, seen list and channels, and removes them. */
+export function mergeFound(queue: QueuedVideo[], seen: Record<string, string>, channels: Record<string, ChannelInfo>): number {
+  const ids = new Set(queue.map((q) => q.id));
+  let added = 0;
+  for (const f of loadFound()) {
+    for (const q of f.queue) {
+      if (ids.has(q.id) || q.id in seen) continue;
+      ids.add(q.id);
+      queue.push(q);
+      added++;
+    }
+    for (const [id, why] of Object.entries(f.seen)) seen[id] ??= why;
+    for (const [id, name] of Object.entries(f.channels)) channels[id] ??= { name, good: 0, bad: 0 };
+    rmSync(f.file);
+  }
+  return added;
+}

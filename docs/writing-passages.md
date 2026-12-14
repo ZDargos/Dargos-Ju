@@ -38,12 +38,14 @@ One file per range: `data/passages/hsk-<lo>-<hi>.txt` (`hsk-6-9.txt` is HSK 6 to
 
 ## Targets per range
 
-Measured from the first 15 passages of each range; new ones should sit in the same band.
+Measured from the passages already written (65 per range for 1–2 and 2–3, 15 for the others);
+new ones should sit in the same band. "Higher-level share" is the checker's percentage: aim for the
+first figure, and rework any passage below the minimum by swapping in more of the higher level's words.
 
 | Range | Characters | Sentences per line | Higher-level share | Key patterns of the higher level |
 |---|---|---|---|---|
-| 1–2 | 100–150 | short, mostly under 20 characters, at most about 25 | 20–35% HSK 2 words | 比, 得 complements, 过, 着, 虽然…但是, 因为…所以, 一…就, 已经, 快要…了, 还是, 别, 从…, 往, 给, 是…的, 让/叫, simple direction complements |
-| 2–3 | 150–210 | most under 30 characters, at most about 40 | 18–30% HSK 3 words | 把, 被, 越来越, 越…越, 一边…一边, 除了…以外, 如果…就, 只要…就, 不但…而且, 为了, 先…然后, 才 / 就, 又…又, A跟B一样, 比…更, 极了, result and potential complements (看得懂) |
+| 1–2 | 100–160 | short, mostly under 20 characters, at most about 25 | aim 20–35% HSK 2, at least 14% | 比, 得 complements, 过, 着, 虽然…但是, 因为…所以, 一…就, 已经, 快要…了, 还是, 别, 从…, 往, 给, 是…的, 让/叫, simple direction complements |
+| 2–3 | 150–210 | most under 25 characters, at most about 30 | aim 18–30% HSK 3, at least 12% | 把, 被, 越来越, 越…越, 一边…一边, 除了…以外, 如果…就, 只要…就, 不但…而且, 为了, 先…然后, 才 / 就, 又…又, A跟B一样, 比…更, 极了, result and potential complements (看得懂) |
 | 3–4 | 170–240 | | 12–20% HSK 4 | 不仅…而且, 即使…也, 无论…都, 既…又, 尽管…却, 由于, 于是, 甚至, 否则, 连…都 |
 | 4–5 | 210–260 | | 10–20% HSK 5 | |
 | 5–6 | 240–330 | | 8–18% HSK 6 | |

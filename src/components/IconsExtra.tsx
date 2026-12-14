@@ -7,3 +7,8 @@ export const IconFriends = () => (
 export const IconMic = () => (
   <svg {...base}><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0" /><path d="M12 18v3" /></svg>
 );
+
+/** A phone-shaped video with a play mark, for the Watch tab. */
+export const IconWatch = () => (
+  <svg {...base}><rect x="6" y="2.5" width="12" height="19" rx="2.5" /><path d="M10.5 9.2v5.6l4.4-2.8z" /></svg>
+);

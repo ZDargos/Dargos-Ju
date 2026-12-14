@@ -14,7 +14,13 @@ import { IconBack, IconClose, IconSpeaker } from './Icons';
  * Bottom sheet with a word's dictionary entry. Chinese words: every reading and meaning, plus
  * the single characters. English words (English mode): phonetics, Chinese meanings and word forms.
  */
-export default function DictPanel({ word, lang = 'zh', onClose }: { word: string; lang?: LearnLang; onClose: () => void }) {
+export default function DictPanel({ word, lang = 'zh', entries, onClose }: {
+  word: string;
+  lang?: LearnLang;
+  /** Entries for words the app's own dictionary files may not have (the Watch feed's subtitles). */
+  entries?: Record<string, FullEntry[]>;
+  onClose: () => void;
+}) {
   const t = useT();
   const settings = useSettings();
   const [stack, setStack] = useState([lang === 'en' ? word.toLowerCase() : word]);
@@ -53,7 +59,7 @@ export default function DictPanel({ word, lang = 'zh', onClose }: { word: string
         {lang === 'en' ? (
           <EnglishEntry word={current} open={(w) => setStack((s) => [...s, w])} />
         ) : (
-          <ChineseEntry word={current} open={(w) => setStack((s) => [...s, w])} />
+          <ChineseEntry word={current} extra={entries} open={(w) => setStack((s) => [...s, w])} />
         )}
       </div>
     </div>,
@@ -61,17 +67,17 @@ export default function DictPanel({ word, lang = 'zh', onClose }: { word: string
   );
 }
 
-function ChineseEntry({ word, open }: { word: string; open: (w: string) => void }) {
+function ChineseEntry({ word, extra, open }: { word: string; extra?: Record<string, FullEntry[]>; open: (w: string) => void }) {
   const t = useT();
   const { lexicon } = useContent();
   const [dict, setDict] = useState<Record<string, FullEntry[]> | null>(null);
   useEffect(() => {
     // Words outside the sentences (HSK lists, passages) are in a second, larger file.
     loadDictionary()
-      .then((main) => (main[word] && [...word].every((c) => main[c]) ? main : loadFullDictionary()))
+      .then((main) => (main[word] && [...word].every((c) => main[c]) ? main : extra?.[word] ? { ...main, ...extra } : loadFullDictionary().then((full) => ({ ...extra, ...full }))))
       .then(setDict)
       .catch(() => setDict({}));
-  }, [word]);
+  }, [word, extra]);
   const entries: FullEntry[] = dict?.[word] ?? (lexicon[word] ? [{ py: lexicon[word].py, defs: lexicon[word].en.split('; ') }] : []);
   const chars = Array.from(word);
   return (

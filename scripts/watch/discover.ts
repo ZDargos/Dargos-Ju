@@ -19,7 +19,6 @@ import {
   quotaDay,
   readJson,
   writeJson,
-  type QueuedVideo,
 } from './state.ts';
 
 /** A varied mix: everyday life, food, places, humour, people, hobbies, some learning. */
@@ -45,6 +44,7 @@ const DAILY_UNITS = 9500;
 /** Stop searching once this many videos are waiting; the channels still get listed. */
 const QUEUE_MAX = 4000;
 const MAX_SECONDS = 180;
+const PYTHON = process.env.PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
 const CHANNEL_EVERY_DAYS = 3;
 
 const arg = (name: string) => {
@@ -204,7 +204,7 @@ async function main() {
     for (const q of order.slice(0, 6)) {
       if (queue.length >= QUEUE_MAX) break;
       try {
-        const out = execFileSync('yt-dlp', ['--flat-playlist', '--dump-single-json', '--no-warnings', `ytsearch40:${q} #shorts`], { encoding: 'utf8', timeout: 120_000, maxBuffer: 64 << 20 });
+        const out = execFileSync(PYTHON, ['-m', 'yt_dlp', '--flat-playlist', '--dump-single-json', '--no-warnings', `ytsearch40:${q} #shorts`], { encoding: 'utf8', timeout: 120_000, maxBuffer: 64 << 20 });
         const entries = (JSON.parse(out).entries ?? []) as { id: string; title?: string; channel?: string; channel_id?: string; duration?: number }[];
         let n = 0;
         for (const e of entries) {

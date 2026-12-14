@@ -17,10 +17,6 @@ on:
       minutes:
         description: Minutes to spend processing videos
         default: '150'
-  push:
-    paths:
-      - 'scripts/watch/**'
-      - '.github/workflows/watch.yml'
 
 permissions:
   contents: write
@@ -37,8 +33,7 @@ jobs:
       YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
       WATCH_DIR: ${{ github.workspace }}/watch-data
       WHISPER_MODEL: medium
-      # A short run after the pipeline itself changes, a long one on the schedule.
-      MINUTES: ${{ github.event_name == 'push' && '20' || inputs.minutes || '150' }}
+      MINUTES: ${{ inputs.minutes || '150' }}
     steps:
       - uses: actions/checkout@v4
       - name: Check out the feed data

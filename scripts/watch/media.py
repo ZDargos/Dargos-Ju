@@ -71,6 +71,8 @@ def ydl_options(**extra):
         "noprogress": True,
         "socket_timeout": 30,
         "retries": 3,
+        # yt-dlp needs a JavaScript runtime for YouTube: Deno if installed, otherwise Node.
+        "js_runtimes": {"deno": {}, "node": {}},
     }
     cookies = os.environ.get("YTDLP_COOKIES")
     if cookies and os.path.exists(cookies) and os.path.getsize(cookies) > 0:

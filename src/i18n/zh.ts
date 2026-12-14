@@ -799,6 +799,25 @@ const zh: Record<string, string> = {
   'Reading: pinyin, translate and listen from the bar at the bottom; tap any word': '阅读：用底部的按钮显示拼音、翻译和朗读；点任何词语都能查释义',
   'New HSK 5, 6 and 7–9 sentences taken from the passages': '新增 HSK 5、6 和 7–9 级句子，选自阅读文章',
   '15 XP the first time you finish a passage': '第一次读完一篇文章得 15 XP',
+  // Watch (Chinese Shorts with subtitles)
+  'Watch': '看视频',
+  'Videos': '视频',
+  'Watch has Chinese videos for now. Switch to learning Chinese in Settings to use it.': '“看视频”目前只有中文视频。在设置里切换为学习中文即可使用。',
+  'Could not load the videos. Check your connection and try again.': '无法加载视频。请检查网络后重试。',
+  'Try again': '重试',
+  'Loading videos…': '正在加载视频…',
+  'No videos yet. New ones are added every few hours.': '还没有视频。每隔几小时会添加新视频。',
+  'Auto subtitles': '自动字幕',
+  'Tap to start': '点击开始',
+  'Tap the video to start': '点一下视频开始播放',
+  'Pause': '暂停',
+  'Like': '喜欢',
+  'Unlike': '取消喜欢',
+  'Sound on': '打开声音',
+  'Sound off': '关闭声音',
+  'Open on YouTube': '在 YouTube 打开',
+  'Watch: swipe through Chinese Shorts with subtitles and pinyin; tap any word for its meaning': '看视频：刷中文短视频，带字幕和拼音；点任意词语查看释义',
+  'Watch: new videos are added every few hours, and the feed learns what you like': '看视频：每隔几小时添加新视频，并会根据你的喜好推荐',
 };
 
 export default zh;

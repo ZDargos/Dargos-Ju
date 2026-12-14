@@ -16,3 +16,9 @@ android/app/src/main/assets/public/
 android/capacitor-cordova-android-plugins/build/
 .claude/
 *.tsbuildinfo
+
+# Watch feed, when run from a computer (scripts/watch/run-local.ts)
+.watch-data/
+.watch-data.log
+scripts/watch/.env
+__pycache__/

@@ -88,8 +88,8 @@ HSK 1–2 connectors, no long modifiers before nouns, and no chains of three or 
 - Merging to main starts `audio.yml`, which makes Azure neural audio for every new passage line in
   both languages and redeploys the site; `deploy.yml` publishes the site.
 - Azure's free tier is about 500,000 characters a month. `data/audio-usage.json` shows what this
-  month has used. Roughly: one 1–2 passage costs about 600 characters (Chinese plus English), one 2–3
-  passage about 800. Make sure a big batch fits in what's left of the month.
+  month has used. Roughly: one 1–2 passage costs about 650 characters (Chinese plus English), one 2–3
+  passage about 900 (the 100 added on 2026-12-14 came to about 79,000). Make sure a big batch fits in what's left of the month.
 - After a merge made through the API, check that runs of `deploy.yml` and `audio.yml` started on the
   merge commit, and dispatch them by hand only if none did.
 - HSK 5 and up sentence cards are picked from the 4–5, 5–6 and 6–9 passages at build time, so adding

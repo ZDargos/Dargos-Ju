@@ -33,6 +33,8 @@ import { loadVoices } from './lib/voices';
 import { loadMyWords } from './lib/myWords';
 import { msg } from './i18n/msg';
 import Reader from './pages/Reader';
+import Watch from './pages/Watch';
+import { IconWatch } from './components/IconsExtra';
 
 /** Theme, text size and the page language (for screen readers) follow the settings. */
 function useDocumentSettings() {
@@ -53,6 +55,7 @@ function useDocumentSettings() {
 
 const tabs = [
   { to: '/', label: msg('Study'), icon: <IconCards />, end: true },
+  { to: '/watch', label: msg('Watch'), icon: <IconWatch />, zhOnly: true },
   { to: '/games', label: msg('Games'), icon: <IconGames /> },
   { to: '/friends', label: msg('Friends'), icon: <IconFriends /> },
   { to: '/stats', label: msg('Stats'), icon: <IconStats /> },
@@ -98,6 +101,7 @@ export default function App() {
           <Route path="/" element={<Study />} />
           <Route path="/review" element={<Review />} />
           <Route path="/read/:id" element={<Reader />} />
+          <Route path="/watch" element={<Watch />} />
           <Route path="/games" element={<Games />} />
           <Route path="/games/:id" element={<GameScreen />} />
           <Route path="/stats" element={<Stats />} />
@@ -124,7 +128,8 @@ export default function App() {
       {!immersive && (
         <nav className="tabbar" aria-label={t('Main')}>
           <div className="tabbar-inner">
-            {tabs.map((tab) => (
+            {/* Watch has Chinese videos only, so its tab is hidden while learning English. */}
+            {tabs.filter((tab) => !tab.zhOnly || settings.learning === 'zh').map((tab) => (
               <NavLink key={tab.to} to={tab.to} end={tab.end} className={({ isActive }) => `tab${isActive ? ' active' : ''}`}>
                 {tab.icon}
                 {t(tab.label)}

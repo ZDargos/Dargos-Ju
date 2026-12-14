@@ -1,0 +1,58 @@
+name: Find videos for the Watch feed
+
+# Finds new Chinese YouTube Shorts every 3 hours and adds them to the queue on the `watch-data`
+# branch (state/found/). Subtitles are made on a PC (scripts/watch/run-local.ts, set up with
+# scripts/watch/setup-windows.ps1), because YouTube won't give audio to GitHub's machines.
+#
+# Secret: YOUTUBE_API_KEY, a YouTube Data API key (10,000 free units a day, spread over the runs).
+# Without it, a few searches run through yt-dlp instead.
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: watch-find
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      WATCH_DIR: ${{ github.workspace }}/watch-data
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the feed data
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          url="https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$url" watch-data >/dev/null; then
+            git clone -q --depth 1 --branch watch-data "$url" watch-data
+          else
+            mkdir watch-data && cd watch-data && git init -q -b watch-data && git remote add origin "$url"
+            printf '# Watch feed data\n\nWritten by scripts/watch on main. Do not edit by hand.\n' > README.md
+          fi
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: yt-dlp (only used without an API key)
+        if: env.YOUTUBE_API_KEY == ''
+        run: python3 -m pip install --user --break-system-packages yt-dlp
+      - name: Find new videos
+        run: node scripts/watch/discover.ts
+      - name: Save
+        run: |
+          cd watch-data
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Find new videos"
+          # The PC may have pushed subtitles meanwhile; the two never touch the same files.
+          for i in 1 2 3 4; do git push -q origin HEAD:watch-data && exit 0; sleep $((i * 5)); git pull -q --rebase origin watch-data; done
+          exit 1

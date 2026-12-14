@@ -12,6 +12,13 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: '2026-12-14',
+    items: [
+      msg('Watch: swipe through Chinese Shorts with subtitles and pinyin; tap any word for its meaning'),
+      msg('Watch: new videos are added every few hours, and the feed learns what you like'),
+    ],
+  },
+  {
     date: '2026-12-12',
     items: [msg('Reading: a round speed button next to Listen (1.0x, 1.5x, 0.5x, 0.75x); it remembers your last speed')],
   },

@@ -570,3 +570,71 @@ html.kbd-tight .pinned-game .review-top { margin-bottom: 2px; }
   flex: 0 0 auto; width: 44px; height: 44px; min-height: 44px; padding: 0; border-radius: 50%;
   font-size: 13px; font-variant-numeric: tabular-nums; letter-spacing: -0.02em;
 }
+
+/* ---- Watch: Chinese Shorts with tappable subtitles ---- */
+.watch-note { min-height: 60dvh; display: grid; place-content: center; justify-items: center; gap: 12px; text-align: center; padding: 24px; }
+.watch {
+  position: fixed; top: 0; left: 0; right: 0; bottom: calc(58px + env(safe-area-inset-bottom));
+  width: min(100%, 560px); margin: 0 auto; background: #000; color: #fff; overflow: hidden;
+}
+.watch-feed {
+  position: relative; height: 100%; overflow-y: auto; overscroll-behavior: contain;
+  scroll-snap-type: y mandatory; scrollbar-width: none;
+}
+.watch-feed::-webkit-scrollbar { display: none; }
+.watch-slide { position: relative; z-index: 2; height: 100%; scroll-snap-align: start; scroll-snap-stop: always; overflow: hidden; }
+.watch-thumb { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.55; }
+/* The one player: moved to the active slide; sized like a 9:16 video covering the slide. */
+.watch-player { position: absolute; left: 0; right: 0; height: 100%; z-index: 1; overflow: hidden; container-type: size; pointer-events: none; }
+.watch-player iframe {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); border: 0;
+  width: max(100cqw, 100cqh * 9 / 16); height: max(100cqh, 100cqw * 16 / 9);
+}
+.watch.direct .watch-player { pointer-events: auto; z-index: 3; }
+.watch.direct .watch-slide.active > :not(.watch-hint) { pointer-events: none; }
+.watch-tap { position: absolute; inset: 0; width: 100%; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.watch-info {
+  position: absolute; top: 0; left: 0; right: 64px; padding: calc(env(safe-area-inset-top) + 12px) 14px 24px;
+  background: linear-gradient(rgba(0,0,0,0.55), transparent); pointer-events: none; text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+.watch-channel { font-weight: 700; font-size: 15px; }
+.watch-title { font-size: 13px; opacity: 0.9; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.watch-tags { display: flex; gap: 6px; margin-top: 6px; }
+.watch-tag { font-size: 11px; font-weight: 600; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,0.18); }
+.watch-start {
+  position: absolute; left: 50%; top: 45%; transform: translate(-50%, -50%); border: 0; cursor: pointer;
+  padding: 14px 22px; border-radius: 999px; background: rgba(0,0,0,0.6); color: #fff; font-size: 17px; font-weight: 600;
+  backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+}
+.watch-hint {
+  position: absolute; left: 50%; top: 18%; transform: translateX(-50%); z-index: 4; pointer-events: none;
+  padding: 8px 14px; border-radius: 999px; background: rgba(0,0,0,0.7); font-size: 14px; white-space: nowrap;
+}
+.watch-paused { position: absolute; left: 50%; top: 45%; transform: translate(-50%, -50%); font-size: 54px; opacity: 0.75; pointer-events: none; }
+.watch-rail { position: absolute; right: 8px; bottom: 34%; display: flex; flex-direction: column; gap: 14px; }
+.watch-btn {
+  width: 46px; height: 46px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer;
+  background: rgba(0,0,0,0.45); color: #fff; font-size: 19px; text-decoration: none;
+}
+.watch-btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.watch-btn.on { color: #ff4d6d; }
+.watch-btn.on svg { fill: currentColor; }
+.watch-btn.py.on { color: #fff; background: var(--accent); }
+.watch-subs {
+  position: absolute; left: 10px; right: 10px; bottom: 28px; display: flex; justify-content: center; pointer-events: none;
+}
+.watch-subs p {
+  margin: 0; padding: 6px 10px; border-radius: 12px; background: rgba(0,0,0,0.62); text-align: center;
+  font-size: 24px; line-height: 1.25; max-width: 100%; pointer-events: auto;
+}
+.watch-subs.empty { display: none; }
+.watch-word {
+  display: inline-flex; flex-direction: column; align-items: center; vertical-align: bottom;
+  background: none; border: 0; padding: 2px 1px; margin: 0; color: inherit; font: inherit; cursor: pointer; border-radius: 6px;
+}
+button.watch-word:active { background: rgba(255,255,255,0.2); }
+.watch-word .py { font-family: var(--font, system-ui), sans-serif; font-size: 12px; line-height: 1.2; opacity: 0.85; letter-spacing: 0; }
+.watch-word.punct { cursor: default; }
+.watch-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(255,255,255,0.2); pointer-events: none; }
+.watch-progress > div { height: 100%; background: #fff; transform-origin: left; transform: scaleX(0); }
+.watch-note a.btn { text-decoration: none; }

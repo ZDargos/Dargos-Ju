@@ -802,6 +802,25 @@ const zh: Record<string, string> = {
   'Reading speed': '朗读速度',
   'Reading speed {rate}. Tap to change.': '朗读速度 {rate}，点按切换。',
   'Reading: a round speed button next to Listen (1.0x, 1.5x, 0.5x, 0.75x); it remembers your last speed': '阅读：“听”旁边新增圆形速度按钮（1.0x、1.5x、0.5x、0.75x），会记住你上次用的速度',
+  // Watch (Chinese Shorts with subtitles)
+  'Watch': '看视频',
+  'Videos': '视频',
+  'Watch has Chinese videos for now. Switch to learning Chinese in Settings to use it.': '“看视频”目前只有中文视频。在设置里切换为学习中文即可使用。',
+  'Could not load the videos. Check your connection and try again.': '无法加载视频。请检查网络后重试。',
+  'Try again': '重试',
+  'Loading videos…': '正在加载视频…',
+  'No videos yet. New ones are added every few hours.': '还没有视频。每隔几小时会添加新视频。',
+  'Auto subtitles': '自动字幕',
+  'Tap to start': '点击开始',
+  'Tap the video to start': '点一下视频开始播放',
+  'Pause': '暂停',
+  'Like': '喜欢',
+  'Unlike': '取消喜欢',
+  'Sound on': '打开声音',
+  'Sound off': '关闭声音',
+  'Open on YouTube': '在 YouTube 打开',
+  'Watch: swipe through Chinese Shorts with subtitles and pinyin; tap any word for its meaning': '看视频：刷中文短视频，带字幕和拼音；点任意词语查看释义',
+  'Watch: new videos are added every few hours, and the feed learns what you like': '看视频：每隔几小时添加新视频，并会根据你的喜好推荐',
 };
 
 export default zh;

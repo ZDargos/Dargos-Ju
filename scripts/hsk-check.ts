@@ -3,7 +3,8 @@
 //   node scripts/hsk-check.ts                     how the current sentences spread over HSK levels
 //   node scripts/hsk-check.ts --range 1-2 FILE    grades a passage (plain text, Chinese) for a range:
 //                                                 words above the range, and the range's new words used
-//   node scripts/hsk-check.ts --passages [FILE…]  checks the passage files (data/passages/*.txt) the same way
+//   node scripts/hsk-check.ts --passages [FILE…]  checks the passage files (data/passages/*.txt) the same way,
+//                                                 with each passage's longest line (see docs/writing-passages.md)
 //
 // Words are split the same way as sentences (jieba checked against CC-CEDICT). Words the list
 // doesn't have are split into listed words (一个 → 一 + 个), then characters (没); anything still
@@ -55,8 +56,9 @@ if (args.includes('--passages')) {
       const text = [p.title, ...p.paragraphs.flat()].map((l) => l.zh).join('');
       const g = grade(text, hi);
       const chars = [...text].filter((c) => isHanWord(c)).length;
+      const longest = Math.max(...p.paragraphs.flat().map((l) => [...l.zh].filter((c) => isHanWord(c)).length));
       const flag = g.above.length || g.unlisted.length ? '  !!' : '';
-      console.log(`${p.title.zh} (${chars} chars, ${g.tokens.length} words): ${hskLabel(hi)} ${g.topCount} (${Math.round((g.topCount / g.tokens.length) * 100)}%, ${g.top.size} different)${flag}`);
+      console.log(`${p.title.zh} (${chars} chars, ${g.tokens.length} words, longest line ${longest}): ${hskLabel(hi)} ${g.topCount} (${Math.round((g.topCount / g.tokens.length) * 100)}%, ${g.top.size} different)${flag}`);
       if (g.above.length) console.log(`   above: ${[...new Set(g.above)].map((w) => `${w}(${hskLevelOf(w, words, chars_)})`).join(' ')}`);
       if (g.unlisted.length) console.log(`   no list: ${[...new Set(g.unlisted)].join(' ')}`);
     }

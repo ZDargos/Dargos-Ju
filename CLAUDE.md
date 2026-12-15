@@ -43,6 +43,12 @@ Before calling any feature done, check it in both modes.
 - Mark text in each language with `lang="zh-CN"` / `lang="en"` and the `zh` class for Chinese, so
   screen readers and fonts are right.
 
+## Reading passages
+
+- Passages are in `data/passages/hsk-<lo>-<hi>.txt`. Before writing new ones, read
+  `docs/writing-passages.md` and follow it: vocabulary and sentence structure must both fit the range,
+  checked with `node scripts/hsk-check.ts --passages FILE`.
+
 ## Words and vocabulary games
 
 - Word study items come from `src/lib/vocab.ts` (the sentences' word splits; in Chinese mode words

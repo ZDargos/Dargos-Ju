@@ -14,6 +14,7 @@ export const CHANGELOG: ChangelogEntry[] = [
   {
     date: '2026-12-14',
     items: [
+      msg('Reading: 100 new passages, 50 for HSK 1–2 and 50 for HSK 2–3'),
       msg('Watch: swipe through Chinese Shorts with subtitles and pinyin; tap any word for its meaning'),
       msg('Watch: new videos are added every few hours, and the feed learns what you like'),
     ],

@@ -821,6 +821,7 @@ const zh: Record<string, string> = {
   'Open on YouTube': '在 YouTube 打开',
   'Watch: swipe through Chinese Shorts with subtitles and pinyin; tap any word for its meaning': '看视频：刷中文短视频，带字幕和拼音；点任意词语查看释义',
   'Watch: new videos are added every few hours, and the feed learns what you like': '看视频：每隔几小时添加新视频，并会根据你的喜好推荐',
+  'Reading: 100 new passages, 50 for HSK 1–2 and 50 for HSK 2–3': '阅读：新增 100 篇短文，HSK 1–2 和 HSK 2–3 各 50 篇',
 };
 
 export default zh;

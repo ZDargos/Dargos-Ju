@@ -16,6 +16,7 @@ import {
   loadIndex,
   loadQueue,
   loadSeen,
+  looksCantonese,
   looksJapaneseOrKorean,
   quotaDay,
   readJson,
@@ -111,6 +112,7 @@ function usable(v: VideoResource): boolean {
   const w = Number(v.player?.embedWidth ?? 0);
   const h = Number(v.player?.embedHeight ?? 0);
   if (w && h && h <= w) return false; // not vertical: probably a clip of a regular video
+  if (looksCantonese(s.title)) return false;
   if (lang) return lang.startsWith('zh') && !/^zh-(hk|yue)/.test(lang);
   return hasHan(s.title) && !looksJapaneseOrKorean(s.title + s.description);
 }
@@ -226,7 +228,7 @@ async function main() {
         for (const e of entries) {
           const d = e.duration ?? 0;
           if (!e.id || known.has(e.id) || !d || d > MAX_SECONDS) continue;
-          if (!hasHan(e.title ?? '') || looksJapaneseOrKorean(e.title ?? '')) continue;
+          if (!hasHan(e.title ?? '') || looksJapaneseOrKorean(e.title ?? '') || looksCantonese(e.title ?? '')) continue;
           known.add(e.id);
           queue.push({ id: e.id, t: e.title ?? '', c: e.channel ?? '', ci: e.channel_id ?? '', d, k: q });
           if (e.channel_id && !channels[e.channel_id]) newChannels[e.channel_id] = e.channel ?? '';

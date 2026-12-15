@@ -88,6 +88,8 @@ export const quotaDay = () => new Date().toLocaleDateString('en-CA', { timeZone:
 /** Whether a title is likely Japanese or Korean rather than Chinese (kana or hangul in it). */
 export const looksJapaneseOrKorean = (s: string) => /[぀-ヿㇰ-ㇿ가-힯]/.test(s);
 export const hasHan = (s: string) => /\p{Script=Han}/u.test(s);
+/** Characters only written Cantonese uses (嘅 咗 睇 …): the audio would be Cantonese, so the pinyin would be wrong. */
+export const looksCantonese = (s: string) => /[嘅咗嚟喺啲睇嘢佢哋咩乜冇唔畀攞嗰]/.test(s);
 
 /** A batch of new videos from the finding step. */
 export interface Found {

@@ -189,7 +189,7 @@ def transcribe(video_id: str, workdir: str):
         # Mandarin only: Cantonese and other languages would get the wrong pinyin.
         _, info = m.transcribe(audio, language=None, beam_size=1, vad_filter=True, without_timestamps=True)
         lang, prob = info.language, info.language_probability
-        if lang != "zh" or prob < 0.6:
+        if lang != "zh" or prob < 0.6:  # Cantonese is "yue" in large-v3
             return None, f"not-chinese:{lang}:{prob:.2f}"
         segments, _ = m.transcribe(
             audio,
@@ -219,8 +219,10 @@ def process(video_id: str, workdir: str) -> dict:
     with yt_dlp.YoutubeDL(ydl_options(skip_download=True)) as ydl:
         info = ydl.extract_info(f"https://www.youtube.com/watch?v={video_id}", download=False)
     lang = (info.get("language") or "").lower()
-    if lang and not lang.startswith("zh"):
+    if lang and (not lang.startswith("zh") or lang in ("zh-hk", "yue")):
         return {"id": video_id, "reject": f"language:{lang}"}
+    if CANTONESE.search((info.get("title") or "") + (info.get("description") or "")[:300]):
+        return {"id": video_id, "reject": "cantonese"}
     cues = creator_subtitles(info)
     src = "cc"
     if not cues:
@@ -235,6 +237,8 @@ def process(video_id: str, workdir: str) -> dict:
     han = len(HAN.findall(text))
     if han < 12:
         return {"id": video_id, "reject": "no-speech"}
+    if len(CANTONESE.findall(text)) >= 3:
+        return {"id": video_id, "reject": "cantonese"}
     if KANA_HANGUL.search(text) or han < 0.5 * len(re.sub(r"[\s\W\d]", "", text)):
         return {"id": video_id, "reject": "not-chinese"}
     return {"id": video_id, "src": src, "cues": cues}

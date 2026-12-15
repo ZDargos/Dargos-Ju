@@ -311,6 +311,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "01398591fd50d788": {
+  "lang": "zh",
+  "text": "我相信她说的话。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "013f5c1ebc45c2a0": {
   "lang": "en",
   "text": "A: Have you said such things before? B: I have.",
@@ -712,6 +718,12 @@
   "text": "多少",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "03a6385f26930bae": {
+  "lang": "en",
+  "text": "Only then did I realize I'd been too nice to it!",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "03b6953eebf01110": {
   "lang": "zh",
@@ -1145,6 +1157,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "05b77b0ab7199344": {
+  "lang": "en",
+  "text": "She told me this kind didn't need much water but needed lots of sun.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "05c3b97c53c4e164": {
   "lang": "en",
   "text": "She said, \"Buy a ticket, then go to the left.\"",
@@ -1306,6 +1324,12 @@
   "text": "unstable",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "0697d58b97207da2": {
+  "lang": "zh",
+  "text": "朋友来了以后，说：“你的房间真干净！”",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "069bcaecb93b5d7a": {
   "lang": "en",
@@ -2087,6 +2111,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0af719ee76d4f3c8": {
+  "lang": "en",
+  "text": "I was worried, so I went to ask Mom.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "0b065bcaadcdf0c8": {
   "lang": "zh",
   "text": "我的电话几百块，但是我儿子的电话几千块。",
@@ -2579,6 +2609,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "0d90ed0e10c2c19c": {
+  "lang": "zh",
+  "text": "比赛开始了，我跑得特别快，可是最后十米，旁边的同学跑到了我的前面。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "0d9653da645ff9a4": {
   "lang": "zh",
   "text": "我住在东边，不过我在西边工作。",
@@ -2656,6 +2692,12 @@
   "text": "多媒体",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "0e08d675ed1c2330": {
+  "lang": "en",
+  "text": "After that, I watered it only once a week.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "0e106b714637ff82": {
   "lang": "zh",
@@ -3692,6 +3734,12 @@
  "1339209e5d747420": {
   "lang": "en",
   "text": "My neighbor",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "133a1a5c5bab6898": {
+  "lang": "en",
+  "text": "When we got home, I showed my classmates the photos, and they all said they want to go next time.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -4769,6 +4817,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "186ebe3a11a59e74": {
+  "lang": "zh",
+  "text": "后来我一个星期只给它一次水。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "18852dd15124a820": {
   "lang": "zh",
   "text": "现在的年轻人普遍感到压力很大。",
@@ -5273,6 +5327,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "1b281350057b0900": {
+  "lang": "zh",
+  "text": "第一天，天气特别好，太阳很大。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1b29c142ce498cd4": {
   "lang": "en",
   "text": "Dad smiles and says, \"I'm fine. Lots of people come to see the doctor, so I can't rest.\"",
@@ -5440,6 +5500,12 @@
   "text": "联",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "1c1e7fb20cccc89c": {
+  "lang": "en",
+  "text": "On the third day it rained, so we couldn't go to the beach.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "1c1f51645c0ed81e": {
   "lang": "zh",
@@ -6149,6 +6215,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "1f97f80d08a29aec": {
+  "lang": "zh",
+  "text": "我很着急，就去问妈妈。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "1fad3abd677cea38": {
   "lang": "zh",
   "text": "保护地球，不只是政府和科学家的责任，也是我们每个人的责任。",
@@ -6335,6 +6407,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "20cb0da48a0fb88c": {
+  "lang": "en",
+  "text": "It took me three hours altogether, and I was exhausted.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "20cdb6803a082320": {
   "lang": "zh",
   "text": "1977年恢复高考以后，无数出身贫寒的年轻人通过刻苦拼搏走出大山，走进大学，进而改变了整个家庭的处境。",
@@ -6482,6 +6560,12 @@
  "21a4d29acc354edc": {
   "lang": "zh",
   "text": "我马上去看了，房子不大，但是客厅、厨房、卫生间都有，而且家具也很新。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "21a713bfff7e2f3e": {
+  "lang": "zh",
+  "text": "老马对我说：“别难过，我们一起想办法。”",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -8423,6 +8507,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "2b0a6414f9e8b6d2": {
+  "lang": "en",
+  "text": "Cleaning my room",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "2b12d1014af7106c": {
   "lang": "zh",
   "text": "杂",
@@ -8555,6 +8645,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "2bdecfcb6cdd8b90": {
+  "lang": "en",
+  "text": "But a month later it had turned yellow and looked very unhealthy.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "2be047568490d332": {
   "lang": "en",
   "text": "Work is for adults!",
@@ -8650,6 +8746,12 @@
   "text": "久",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "2c384fc8b65b7e6c": {
+  "lang": "en",
+  "text": "Mom was pleased too and said with a smile, \"Your friend should come every week.\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "2c3bb36d13bcc6f4": {
   "lang": "zh",
@@ -9599,6 +9701,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "317c7de1bc876754": {
+  "lang": "zh",
+  "text": "爸爸教他游泳，妈妈在旁边给他们照相。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "31844f6643794aea": {
   "lang": "en",
   "text": "among",
@@ -9989,6 +10097,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "3353dfbb9da9dce4": {
+  "lang": "en",
+  "text": "Our school has a sports day every autumn.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "338539f79f02fcda": {
   "lang": "en",
   "text": "along",
@@ -10124,6 +10238,12 @@
  "343e4c80d162f8f4": {
   "lang": "zh",
   "text": "走的那天，我们一家人送他去机场。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "343f2032033451b4": {
+  "lang": "zh",
+  "text": "我真的很想谢谢他。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -10864,6 +10984,12 @@
   "text": "Suzhou owes much of its fine reputation to its exquisite classical gardens.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "37ef075c02f76a8c": {
+  "lang": "zh",
+  "text": "最后，我把地也扫了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "37f0c14c6bb8b3b0": {
   "lang": "en",
@@ -11903,6 +12029,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "3ceb6be2b391455c": {
+  "lang": "zh",
+  "text": "弟弟一到海边就跑进了水里。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "3cf54fb5d7263498": {
   "lang": "en",
   "text": "I get up at 8 in the morning.",
@@ -11968,6 +12100,12 @@
   "text": "逐渐",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "3d50407b3427aed8": {
+  "lang": "en",
+  "text": "I'm not much of a swimmer, so I sat by the sea reading and eating ice cream.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "3d505257f06136d8": {
   "lang": "zh",
@@ -12791,6 +12929,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "40aaba38b4eeab4c": {
+  "lang": "en",
+  "text": "On sports day the weather was cool, and there were people all over the school.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "40b26a625cda96ba": {
   "lang": "zh",
   "text": "视力",
@@ -13217,6 +13361,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "42476f0f24b6918c": {
+  "lang": "zh",
+  "text": "那天晚上，他跟我一起工作到十点，终于把问题解决了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "424fb9d24bf6391c": {
   "lang": "en",
   "text": "scared",
@@ -13427,6 +13577,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "43648fbc7fe18f24": {
+  "lang": "en",
+  "text": "Lao Ma said to me, \"Don't be upset. Let's figure it out together.\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "437485c44f4a9810": {
   "lang": "en",
   "text": "proportion",
@@ -13544,6 +13700,12 @@
  "444cd892607a7308": {
   "lang": "en",
   "text": "She always went to the shops, and sometimes had to walk a long way.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "44536874bdd495b0": {
+  "lang": "en",
+  "text": "This summer our family spent five days at the seaside.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -14722,6 +14884,12 @@
   "text": "院",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "4a2f8529cb873960": {
+  "lang": "en",
+  "text": "I hate cleaning, so my room is always a mess.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "4a305361f4b8312c": {
   "lang": "zh",
@@ -16163,6 +16331,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "518d85c2d8e24120": {
+  "lang": "en",
+  "text": "The first day the weather was great, with lots of sunshine.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "519c6915dc4b9376": {
   "lang": "en",
   "text": "Why can airplanes fly?",
@@ -16439,6 +16613,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "53231c75d12945c8": {
+  "lang": "zh",
+  "text": "我先把衣服放进洗衣机里，然后把桌子上的书都放好。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "532919f9eb323dbc": {
   "lang": "zh",
   "text": "甚",
@@ -16691,6 +16871,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "546cc119a090b97c": {
+  "lang": "zh",
+  "text": "运动会",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "5471e9b5a6a32a58": {
   "lang": "en",
   "text": "character",
@@ -16726,6 +16912,12 @@
   "text": "你最好明天回去。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "549a9d83ddf8e2ba": {
+  "lang": "en",
+  "text": "Sports day",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "54a30505ad229efe": {
   "lang": "zh",
@@ -16828,6 +17020,12 @@
   "text": "style",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "5519d4c5692bdd94": {
+  "lang": "zh",
+  "text": "今年春天，它终于开花了，非常漂亮。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "551dfc79805b2a5a": {
   "lang": "zh",
@@ -17384,6 +17582,12 @@
  "579346ca819e3e0a": {
   "lang": "en",
   "text": "confidence",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "57941ec5f3107208": {
+  "lang": "en",
+  "text": "This year I entered the hundred-meter race.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -18431,6 +18635,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "5c49accdae5c92e6": {
+  "lang": "zh",
+  "text": "我这才知道，我对它太好了！",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "5c4f934c7adc91c0": {
   "lang": "en",
   "text": "My first flight",
@@ -18490,6 +18700,12 @@
   "text": "大人",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "5c9567f515ae2368": {
+  "lang": "en",
+  "text": "We stayed at a hotel where you could see the sea from our room.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "5caddcea5ac8f912": {
   "lang": "zh",
@@ -19382,6 +19598,12 @@
  "60afa01e7a7b0ec6": {
   "lang": "zh",
   "text": "现象",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "60b425749af6c058": {
+  "lang": "zh",
+  "text": "上个周末，我的好朋友要来我家玩。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -20375,6 +20597,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "658f2bbeffb06e66": {
+  "lang": "en",
+  "text": "A trip to the seaside",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "6596ae94ed100454": {
   "lang": "zh",
   "text": "回家后，我吃了药，睡了一个下午。",
@@ -20516,6 +20744,12 @@
  "663a2ca074e1f480": {
   "lang": "en",
   "text": "unknown",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "6640214dff563ba4": {
+  "lang": "en",
+  "text": "My PE teacher said I ran fast but was too slow off the start.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -21524,6 +21758,12 @@
  "6ad1c18c499de5b8": {
   "lang": "en",
   "text": "Lots of people look at their phones whenever they have a spare moment, even while eating or walking.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "6ae45349f302d50c": {
+  "lang": "en",
+  "text": "This spring it finally bloomed, and it was beautiful.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -22763,6 +23003,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "710dd46dfdac22b8": {
+  "lang": "zh",
+  "text": "我把它放在桌子上，每天学习的时候都能看见它。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "7111ff3218f2b7a2": {
   "lang": "zh",
   "text": "酒店",
@@ -23723,6 +23969,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "7589ea5e39b86282": {
+  "lang": "zh",
+  "text": "我有点儿难过，但是老师说：“你已经比上个月快多了，明年一定能得第一！”",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "75a88be65fc61b80": {
   "lang": "zh",
   "text": "孔子的言论后来被弟子们整理成《论语》，对中国乃至整个东亚的教育都产生了深远的影响。",
@@ -24092,6 +24344,12 @@
  "778f1e9abb427828": {
   "lang": "en",
   "text": "It was a lovely day, and the zoo was packed with visitors.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "778f30daeb62ea60": {
+  "lang": "en",
+  "text": "I put it on my desk, so I can see it every day while I study.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -24989,6 +25247,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "7b50edd0713ab3f8": {
+  "lang": "en",
+  "text": "I looked after it carefully every day.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "7b6083a487a00610": {
   "lang": "zh",
   "text": "别人",
@@ -25499,6 +25763,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "7d81aa49dc326c84": {
+  "lang": "zh",
+  "text": "妈妈每次进来都会生气。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "7d84d10b0d27ba4c": {
   "lang": "en",
   "text": "But Mom hardly ever cooks, and the eggs didn't taste very good.",
@@ -25910,6 +26180,12 @@
  "7f7ff8b4ae30afa8": {
   "lang": "en",
   "text": "under",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "7f81e347bab09544": {
+  "lang": "en",
+  "text": "To get ready, I got up at six every morning to train.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -27155,6 +27431,18 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "84c548fd0b8d0eec": {
+  "lang": "zh",
+  "text": "所以我决定把房间打扫干净。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "84c9dd566cc74838": {
+  "lang": "en",
+  "text": "My mom loves growing flowers, and there are flowers all over our home.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "84d2c3ac42583334": {
   "lang": "en",
   "text": "head",
@@ -27395,6 +27683,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "85fb1ee39d690d3c": {
+  "lang": "en",
+  "text": "So we went to a famous restaurant nearby and ate lots of fresh fish.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "86043e35fc71aee0": {
   "lang": "zh",
   "text": "而且，路上的汽车太多，空气污染也越来越严重。",
@@ -27544,6 +27838,12 @@
   "text": "方便",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "869fa6268f3b85f0": {
+  "lang": "en",
+  "text": "She says flowers make you feel good inside.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "86b46ee099e95e94": {
   "lang": "zh",
@@ -27767,6 +28067,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "87bcc96953ca3d88": {
+  "lang": "zh",
+  "text": "我们住在一家宾馆里，从房间就能看见海。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "87c7c62e064e25a0": {
   "lang": "zh",
   "text": "下课的时候，很多同学去学校后面踢足球、打篮球。",
@@ -27850,6 +28156,12 @@
   "text": "teach",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "884076335446df30": {
+  "lang": "zh",
+  "text": "我妈妈很喜欢养花，家里到处都是花。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "88423c08b4b65ff0": {
   "lang": "en",
@@ -28364,6 +28676,12 @@
  "8aa397da45f36384": {
   "lang": "zh",
   "text": "它们在发展经济的同时，尽量保留古建筑和原有的风貌，避免千篇一律的改造。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "8aa532cd52dd7274": {
+  "lang": "zh",
+  "text": "为了准备比赛，我每天早上六点就起床去锻炼。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -29567,6 +29885,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "9097517362a70ce8": {
+  "lang": "zh",
+  "text": "回家以后，我把照片给同学们看，他们都说下次也想去。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "90a56fe77c69a5c6": {
   "lang": "en",
   "text": "anxious",
@@ -29962,6 +30286,12 @@
   "text": "四",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "925de258bb6a02e8": {
+  "lang": "en",
+  "text": "That night he worked with me until ten, and we finally solved the problem.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "9261e7844a75f288": {
   "lang": "en",
@@ -32345,6 +32675,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "9e7174f050057fa0": {
+  "lang": "en",
+  "text": "Finally, I swept the floor too.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "9e766612b9c74172": {
   "lang": "en",
   "text": "house",
@@ -32746,6 +33082,12 @@
   "text": "factory",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "a0a404dd60a74208": {
+  "lang": "zh",
+  "text": "去年春天，她送给我一种很小的花，让我自己养。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "a0a58e054a226b6a": {
   "lang": "en",
@@ -33164,6 +33506,12 @@
  "a27ed8e7f69a027e": {
   "lang": "en",
   "text": "lack",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "a27f11c4b228014c": {
+  "lang": "en",
+  "text": "So I decided to clean it.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -35027,6 +35375,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "ac2ed26eca6fc42a": {
+  "lang": "zh",
+  "text": "去海边",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ac2f3fa5d1c487f4": {
   "lang": "zh",
   "text": "时尚",
@@ -35417,6 +35771,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "adf5b5dfa5c19fdc": {
+  "lang": "en",
+  "text": "When the race started I ran really fast, but in the last ten meters, the student next to me got ahead.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "ae0023cdcae6c784": {
   "lang": "zh",
   "text": "视",
@@ -35558,6 +35918,12 @@
  "aeab609b6ac5d484": {
   "lang": "zh",
   "text": "我早上9点去公司，下午5点回家。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "aebca648437a0fb4": {
+  "lang": "zh",
+  "text": "体育老师说我跑得很快，但是开始的时候太慢了。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -36353,6 +36719,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b2a74419bc0c01c0": {
+  "lang": "zh",
+  "text": "虽然下雨，但是大家都玩得很开心。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "b2b344287970d0f0": {
   "lang": "en",
   "text": "She asked, \"When did the headache start?\"",
@@ -36575,6 +36947,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b37c0d15551ee124": {
+  "lang": "en",
+  "text": "Last weekend, my best friend was coming over.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b381acc11eec3d12": {
   "lang": "zh",
   "text": "奶奶笑着说：“谢谢你，孩子！”",
@@ -36638,6 +37016,12 @@
  "b3d24da8096aadf6": {
   "lang": "zh",
   "text": "办好",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b3e4e2738bd21528": {
+  "lang": "zh",
+  "text": "可是一个月以后，花变成了黄色，看起来很不健康。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -36772,6 +37156,12 @@
   "text": "过年",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b46a56f943991688": {
+  "lang": "en",
+  "text": "I'm really grateful to him.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "b4719e2b59d6154a": {
   "lang": "zh",
@@ -37193,6 +37583,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b6f9b423a142ce84": {
+  "lang": "en",
+  "text": "I came second.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b70e5cf850c389c6": {
   "lang": "zh",
   "text": "英",
@@ -37469,6 +37865,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "b8685c6c0af0f5c4": {
+  "lang": "en",
+  "text": "I practiced for a month and got faster and faster.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "b86c536051c951ac": {
   "lang": "zh",
   "text": "他今年十六岁，家离学校很远。",
@@ -37504,6 +37906,12 @@
   "text": "房价",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b8940c2d3144311c": {
+  "lang": "en",
+  "text": "I thought, \"My room's such a mess. How embarrassing.\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "b89af6f030f45740": {
   "lang": "zh",
@@ -37742,6 +38150,12 @@
  "b9c09acfb14d30b0": {
   "lang": "zh",
   "text": "上个星期天，她第一次让他来我们家吃饭。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "b9c0d407387a45f0": {
+  "lang": "zh",
+  "text": "今年我参加了一百米跑步。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -38825,6 +39239,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "bf0c29faa916a8f0": {
+  "lang": "zh",
+  "text": "她告诉我，这种花不需要很多水，但是需要很多太阳。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "bf0f00fd70213fe4": {
   "lang": "zh",
   "text": "时",
@@ -38960,6 +39380,12 @@
  "bfda89977d271976": {
   "lang": "zh",
   "text": "公司的司机今天上班吗？",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "bfdff5f01b6c1554": {
+  "lang": "zh",
+  "text": "我们学校每年秋天都有运动会。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -39269,6 +39695,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "c133f2ce9cfc159c": {
+  "lang": "zh",
+  "text": "我一共花了三个小时，累极了。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "c1354293e4f1ffdc": {
   "lang": "en",
   "text": "At 10:30 in the morning, I ate one and a half pieces of bread.",
@@ -39424,6 +39856,12 @@
   "text": "我想：“它可能生病了。”",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "c1e0735e5c296958": {
+  "lang": "en",
+  "text": "I was a bit disappointed, but my teacher said, \"You're already much faster than last month. You'll definitely win next year!\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
  "c1f44035622f1074": {
   "lang": "zh",
@@ -40028,6 +40466,12 @@
  "c498ebe450922e20": {
   "lang": "en",
   "text": "From that day on, I rode to school too.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "c4a8ffbcde4a2694": {
+  "lang": "en",
+  "text": "Mom gets annoyed every time she comes in.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -41987,6 +42431,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "cdfb42d4a64ef184": {
+  "lang": "en",
+  "text": "As soon as we reached the beach, my little brother ran into the water.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "cdfccf172b6a3c5c": {
   "lang": "zh",
   "text": "颜色",
@@ -42047,6 +42497,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "ce1440753cee77f0": {
+  "lang": "zh",
+  "text": "桌子上到处都是书和本子，床下面还有很多衣服。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ce15449512d9c10c": {
   "lang": "zh",
   "text": "回到家以后，我难免有些灰心，好几天都不愿意出门。",
@@ -42058,6 +42514,12 @@
   "text": "sign",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "ce1b88a143149298": {
+  "lang": "zh",
+  "text": "今年夏天，我们一家人去海边玩了五天。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "ce1f3fe1e9396286": {
   "lang": "zh",
@@ -42452,6 +42914,12 @@
  "cfcd45a5d1995ff8": {
   "lang": "en",
   "text": "Climbing the mountain",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "cfd7a67a913bec8c": {
+  "lang": "en",
+  "text": "Last spring she gave me a little flower to grow myself.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -43037,6 +43505,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "d26a6a434cd78080": {
+  "lang": "zh",
+  "text": "我不爱打扫房间，所以我的房间总是很脏。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "d26b16d4d0e72f2e": {
   "lang": "zh",
   "text": "风险",
@@ -43148,6 +43622,12 @@
  "d2d3dc671e6a88d8": {
   "lang": "en",
   "text": "westward",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "d2d83e1297457598": {
+  "lang": "en",
+  "text": "Even though it rained, everyone had a great time.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -43360,6 +43840,12 @@
   "text": "wait",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "d414a2078fe53520": {
+  "lang": "zh",
+  "text": "我练习了一个月，越跑越快。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "d4167a804c850bc0": {
   "lang": "en",
@@ -43928,6 +44414,12 @@
  "d6a701ff6adbdc4e": {
   "lang": "zh",
   "text": "感受",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "d6aa1aa12442b186": {
+  "lang": "zh",
+  "text": "我想：“房间这么脏，太不好意思了。”",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -45416,6 +45908,12 @@
  "def2835a145d5350": {
   "lang": "en",
   "text": "I wanted to stop, but my friend said, \"Keep going, we're nearly there!\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "def5c9103aac45a8": {
+  "lang": "en",
+  "text": "Dad taught him to swim, and Mom took photos of them.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -47987,6 +48485,18 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "ec4a2c2aec3a3210": {
+  "lang": "en",
+  "text": "Once I made a mistake on something important, and the manager was very angry.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "ec50123a833630b6": {
+  "lang": "zh",
+  "text": "妈妈看了看说：“你给它的水太多了。”",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "ec5165d4e99a9cfe": {
   "lang": "zh",
   "text": "待",
@@ -48431,6 +48941,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "ee3dfa234f8eb2f2": {
+  "lang": "en",
+  "text": "Growing flowers",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "ee4689a7c334c57e": {
   "lang": "zh",
   "text": "愿意",
@@ -48484,6 +49000,12 @@
   "text": "So for ordinary people, the key is to keep learning new skills and to be good at using AI to work more efficiently.",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "ee8aeb12afca02e8": {
+  "lang": "zh",
+  "text": "我得了第二名。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "eeaf264a03a5ed3c": {
   "lang": "en",
@@ -48677,6 +49199,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "ef8d7fb1eb46094c": {
+  "lang": "en",
+  "text": "There are books and notebooks all over my desk, and lots of clothes under the bed.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "ef8e6429cdb7af72": {
   "lang": "en",
   "text": "key",
@@ -48833,6 +49361,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "f05ec2ac32c4230c": {
+  "lang": "zh",
+  "text": "打扫房间",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "f05fdccced57cbd0": {
   "lang": "zh",
   "text": "解释",
@@ -48874,6 +49408,12 @@
   "text": "exist",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "f0a44767c9c34b5c": {
+  "lang": "zh",
+  "text": "我不太会游泳，所以我坐在海边看书、吃冰激凌。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "f0ae74c15426e1dc": {
   "lang": "en",
@@ -49130,6 +49670,12 @@
  "f1f6a6e8cd2b988e": {
   "lang": "zh",
   "text": "自由",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "f1fa0815cd473632": {
+  "lang": "zh",
+  "text": "养花",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -50051,6 +50597,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "f6d585b21f6768b8": {
+  "lang": "en",
+  "text": "When my friend arrived, she said, \"Your room is so clean!\"",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "f6e113a7bcc62394": {
   "lang": "zh",
   "text": "我有点儿难过，但是我坚持每天放学以后练习。",
@@ -50387,9 +50939,21 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "f877102b7ac2b8dc": {
+  "lang": "zh",
+  "text": "我们就去了附近一个有名的饭馆，吃了很多新鲜的鱼。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "f882581e36454c00": {
   "lang": "en",
   "text": "I knocked this dog off the table.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "f8829dc083ebafe4": {
+  "lang": "en",
+  "text": "Mom took a look and said, \"You've been giving it too much water.\"",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
@@ -50921,6 +51485,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "faf50389ca9392fc": {
+  "lang": "zh",
+  "text": "运动会那天，天气很凉快，学校里到处都是人。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "fafdfa29d33ba394": {
   "lang": "en",
   "text": "special",
@@ -51425,6 +51995,12 @@
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
+ "fd55c32b785edfa0": {
+  "lang": "en",
+  "text": "First I put my clothes in the washing machine, then I put away all the books on my desk.",
+  "source": "neural",
+  "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
  "fd5ba28b3d73d4e8": {
   "lang": "zh",
   "text": "A: 你看，那个穿着白衣服的女人，我想过去看看她好不好看。B: 不用去！我看过了，不太好看。",
@@ -51436,6 +52012,12 @@
   "text": "Last week, for the first time, she walked all the way over from the door by herself!",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "fd8447034680b40e": {
+  "lang": "zh",
+  "text": "妈妈也很满意，她笑着说：“你的朋友应该每个星期都来。”",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "fd99375ed974e676": {
   "lang": "en",
@@ -51563,6 +52145,12 @@
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
  },
+ "fe1baa33b3e072b8": {
+  "lang": "zh",
+  "text": "她说，花能让人心里舒服。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
  "fe1d8f2a5b45b36a": {
   "lang": "zh",
   "text": "纷",
@@ -51602,6 +52190,12 @@
  "fe3c0687d46ebf0c": {
   "lang": "zh",
   "text": "古人",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
+ },
+ "fe473e5665de0bd0": {
+  "lang": "zh",
+  "text": "第三天下雨了，我们不能去海边。",
   "source": "neural",
   "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
@@ -51748,6 +52342,12 @@
   "text": "astonishing",
   "source": "neural",
   "voice": "en-US-AvaNeural+en-US-AndrewNeural"
+ },
+ "feb88264729af800": {
+  "lang": "zh",
+  "text": "我每天都很认真地照顾它。",
+  "source": "neural",
+  "voice": "zh-CN-XiaoxiaoNeural+zh-CN-YunxiNeural"
  },
  "fed3a6eeada71db8": {
   "lang": "en",

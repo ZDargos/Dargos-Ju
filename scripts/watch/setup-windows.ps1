@@ -2,7 +2,6 @@
 # won't give their audio to GitHub's machines). It:
 #   - keeps its own copy of the app's code in %LOCALAPPDATA%\DargosJuWatch (so your own working
 #     folder is never touched) and updates it before every run;
-#   - installs the Python packages, plus the NVIDIA ones when there's an NVIDIA GPU;
 #   - adds a scheduled task, "Dargos Ju Watch feed", that runs every hour while the PC is on and
 #     plugged in, for up to 50 minutes, at low priority.
 #
@@ -31,12 +30,9 @@ Push-Location $code
 npm ci --no-audit --no-fund
 Pop-Location
 
-Write-Host 'Installing Python packages (faster-whisper, yt-dlp, OpenCC)...'
-python -m pip install --upgrade -r "$code\scripts\watch\requirements.txt"
-if (Get-Command nvidia-smi -ErrorAction SilentlyContinue) {
-  Write-Host 'NVIDIA GPU found: installing CUDA libraries for Whisper...'
-  python -m pip install --upgrade -r "$code\scripts\watch\requirements-gpu.txt"
-}
+# Python packages (faster-whisper, yt-dlp, OpenCC, and on NVIDIA PCs the CUDA libraries and torch)
+# are installed by run-local.ts itself, into its own environment (code\.watch-venv), on its first run
+# and again whenever the requirement files change.
 
 $node = (Get-Command node).Source
 $run = "cd /d `"$code`" && git pull -q --ff-only origin main & `"$node`" scripts\watch\run-local.ts --minutes 50 >> `"$log`" 2>&1"

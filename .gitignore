@@ -20,5 +20,7 @@ android/capacitor-cordova-android-plugins/build/
 # Watch feed, when run from a computer (scripts/watch/run-local.ts)
 .watch-data/
 .watch-data.log
+.watch-pip-stamp
+.watch-venv/
 scripts/watch/.env
 __pycache__/

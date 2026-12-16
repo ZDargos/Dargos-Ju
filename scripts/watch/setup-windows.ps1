@@ -1,6 +1,6 @@
 # Sets up this Windows PC to make the Watch feed's subtitles (GitHub finds the videos; YouTube
 # won't give their audio to GitHub's machines). It:
-#   - keeps its own copy of the app's code in %LOCALAPPDATA%\DargosJuWatch (so your own working
+#   - keeps its own copy of the app's code in %USERPROFILE%\DargosJuWatch (so your own working
 #     folder is never touched) and updates it before every run;
 #   - adds a scheduled task, "Dargos Ju Watch feed", that runs every hour while the PC is on and
 #     plugged in, for up to 50 minutes, at low priority.
@@ -8,11 +8,13 @@
 #   powershell -ExecutionPolicy Bypass -File scripts\watch\setup-windows.ps1
 #
 # Needs git (signed in to GitHub, able to push to the repository), Node 22+ and Python 3.10+.
-# Output of each run: %LOCALAPPDATA%\DargosJuWatch\watch.log
+# Output of each run: %USERPROFILE%\DargosJuWatch\watch.log
+# (Not under AppData: run from inside a packaged app such as Claude, Windows quietly moves AppData
+# folders into that app's private storage, where the scheduled task can't see them.)
 # To remove it: Unregister-ScheduledTask -TaskName "Dargos Ju Watch feed" -Confirm:$false
 
 $ErrorActionPreference = 'Stop'
-$base = Join-Path $env:LOCALAPPDATA 'DargosJuWatch'
+$base = Join-Path $env:USERPROFILE 'DargosJuWatch'
 $code = Join-Path $base 'code'
 $log = Join-Path $base 'watch.log'
 

@@ -48,6 +48,13 @@ export interface WatchVideo {
   cues: WatchCue[];
   /** CC-CEDICT entries for every word and character in the subtitles. */
   dict: Record<string, FullEntry[]>;
+  /** English for each sentence: cues a to b (missing until the translation step has run). */
+  sents?: { a: number; b: number; en: string }[];
+}
+
+/** The English for the sentence a subtitle line belongs to. */
+export function englishFor(video: WatchVideo, cue: number): string | undefined {
+  return video.sents?.find((s) => s.a <= cue && cue <= s.b)?.en || undefined;
 }
 
 let indexCache: Promise<WatchEntry[]> | null = null;

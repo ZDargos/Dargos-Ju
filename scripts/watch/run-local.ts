@@ -7,8 +7,8 @@
 // Usage: node scripts/watch/run-local.ts [--minutes 50] [--discover]
 //   --discover  also look for new videos from here (normally GitHub does that)
 //
-// Needs git (able to push to this repository), Node 22+ and Python 3.10+ with
-// scripts/watch/requirements.txt installed. Settings can go in scripts/watch/.env as KEY=value
+// Needs git (able to push to this repository), Node 22+ and Python 3.10+; it installs its Python
+// packages itself. After each batch it also adds English translations (translate.py). Settings can go in scripts/watch/.env as KEY=value
 // lines (never committed), e.g. YOUTUBE_API_KEY for --discover, or WHISPER_DEVICE=cpu.
 
 import { execFileSync, spawnSync } from 'node:child_process';
@@ -20,7 +20,16 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..', '..');
 const dataDir = process.env.WATCH_DIR ?? join(root, '.watch-data');
-const python = process.env.PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
+// Python packages live in their own environment next to the code, so they never change the
+// versions other projects on this computer use. Set PYTHON to use a different interpreter.
+const win = process.platform === 'win32';
+const venv = join(root, '.watch-venv');
+const venvPython = join(venv, win ? 'Scripts\\python.exe' : 'bin/python');
+if (!process.env.PYTHON && !existsSync(venvPython)) {
+  console.log(`Making a Python environment in ${venv}`);
+  execFileSync(win ? 'python' : 'python3', ['-m', 'venv', venv], { stdio: 'inherit' });
+}
+const python = process.env.PYTHON ?? venvPython;
 const minutesArg = process.argv.indexOf('--minutes');
 const minutes = Number(minutesArg > 0 ? process.argv[minutesArg + 1] : 50);
 const deadline = Date.now() + minutes * 60_000;
@@ -39,6 +48,26 @@ const node = (...args: string[]) => spawnSync(process.execPath, args, { cwd: roo
 
 function log(msg: string) {
   console.log(`[${new Date().toLocaleTimeString()}] ${msg}`);
+}
+
+// Python packages: installed again whenever the requirement files change (new pieces arrive by
+// themselves this way). torch, for translations, comes from PyTorch's CUDA index on NVIDIA PCs.
+const reqs = ['requirements.txt', 'requirements-gpu.txt'].map((f) => readFileSync(join(here, f), 'utf8')).join('\n');
+const stamp = join(process.env.PYTHON ? root : venv, '.watch-pip-stamp');
+const gpu = spawnSync('nvidia-smi', [], { stdio: 'ignore' }).status === 0;
+const want = `${reqs}\ngpu=${gpu}\ntorch=cu126`;
+if (!existsSync(stamp) || readFileSync(stamp, 'utf8') !== want) {
+  log('Installing Python packages');
+  const pip = (...args: string[]) => {
+    const r = spawnSync(python, ['-m', 'pip', 'install', '--upgrade', ...args], { stdio: 'inherit' });
+    if (r.status !== 0) throw new Error(`pip install ${args.join(' ')} failed`);
+  };
+  pip('-r', join(here, 'requirements.txt'));
+  if (gpu) {
+    pip('-r', join(here, 'requirements-gpu.txt'));
+    pip('torch', '--index-url', 'https://download.pytorch.org/whl/cu126');
+  }
+  writeFileSync(stamp, want);
 }
 
 // Packages changed since the last run (the scheduled task pulls new code first): reinstall them.
@@ -81,6 +110,13 @@ if (process.argv.includes('--discover')) {
   save('Find new videos');
 }
 
+/** English for videos that don't have it yet (translate.py), for up to `cap` minutes of what's left. */
+function translate(cap: number) {
+  const left = Math.min(cap, (deadline - Date.now()) / 60_000);
+  if (left < 1) return;
+  spawnSync(python, [join(here, 'translate.py'), dataDir, '--minutes', left.toFixed(1)], { cwd: root, env, stdio: 'inherit' });
+}
+
 const work = mkdtempSync(join(tmpdir(), 'watch-'));
 try {
   while (Date.now() < deadline) {
@@ -102,8 +138,11 @@ try {
       break;
     }
     if (built.status !== 0) throw new Error(`build.ts failed (${built.status})`);
+    translate(10);
     save('Add videos');
   }
+  // Time left (or a queue that's empty): translate videos that don't have English yet.
+  translate(15);
   save('Add videos');
 } finally {
   rmSync(work, { recursive: true, force: true });

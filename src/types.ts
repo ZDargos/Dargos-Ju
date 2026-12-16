@@ -129,6 +129,8 @@ export interface Settings {
   readPassages?: Record<string, string>;
   /** Playback speed for reading passages (the round speed button in the reader); 1 when unset. */
   readingRate?: number;
+  /** Watch feed: English translation under the subtitles (off when unset). */
+  watchEnglish?: boolean;
   /** Daily XP goal changes (lib/xp.ts); each applies from its day on, so past days keep their goal. */
   goalHistory?: { from: string; xp: number }[];
 }

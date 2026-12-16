@@ -6,6 +6,7 @@ import { hskLabel } from '../lib/hsk';
 import { loadYouTube, YT_STATE, type YTPlayer } from '../lib/youtube';
 import {
   cueAt,
+  englishFor,
   loadHistory,
   loadWatchIndex,
   loadWatchVideo,
@@ -44,6 +45,7 @@ function Feed() {
   const t = useT();
   const settings = useSettings();
   const showPinyin = settings.pinyin?.watch ?? true;
+  const showEnglish = settings.watchEnglish ?? false;
   const [all, setAll] = useState<WatchEntry[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [items, setItems] = useState<WatchEntry[]>([]);
@@ -327,6 +329,14 @@ function Feed() {
                   >
                     <span className="zh" aria-hidden>拼</span>
                   </button>
+                  <button
+                    className={`watch-btn py${showEnglish ? ' on' : ''}`}
+                    onClick={() => updateSettings({ watchEnglish: !showEnglish })}
+                    aria-pressed={showEnglish}
+                    aria-label={showEnglish ? t('Hide English translation') : t('Show English translation')}
+                  >
+                    <span className="watch-en" aria-hidden>EN</span>
+                  </button>
                   <button className="watch-btn" onClick={toggleMute} aria-label={muted ? t('Sound on') : t('Sound off')}>
                     <svg viewBox="0 0 24 24" aria-hidden>
                       <path d="M11 5L6 9H2v6h4l5 4V5z" />
@@ -337,7 +347,12 @@ function Feed() {
                     <svg viewBox="0 0 24 24" aria-hidden><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" /></svg>
                   </a>
                 </div>
-                <Subtitle cue={subs && subs !== 'error' ? subs.cues[cue] : undefined} pinyin={showPinyin} onWord={openWord} />
+                <Subtitle
+                  cue={subs && subs !== 'error' ? subs.cues[cue] : undefined}
+                  pinyin={showPinyin}
+                  english={showEnglish && subs && subs !== 'error' ? englishFor(subs, cue) : undefined}
+                  onWord={openWord}
+                />
                 <div className="watch-progress"><div ref={progress} /></div>
               </>
             )}
@@ -352,10 +367,11 @@ function Feed() {
 const HAN_WORD = /^\p{Script=Han}+$/u;
 
 /** The line being said, each word with its pinyin above; Chinese words can be tapped. */
-const Subtitle = memo(function Subtitle({ cue, pinyin, onWord }: { cue?: WatchCue; pinyin: boolean; onWord: (w: string) => void }) {
+const Subtitle = memo(function Subtitle({ cue, pinyin, english, onWord }: { cue?: WatchCue; pinyin: boolean; english?: string; onWord: (w: string) => void }) {
   if (!cue) return <div className="watch-subs empty" />;
   return (
     <div className={`watch-subs${pinyin ? ' py' : ''}`}>
+      <div className="watch-subs-box">
       <p className="zh" lang="zh-CN">
         {cue.w.map((w, i) =>
           HAN_WORD.test(w) ? (
@@ -371,6 +387,8 @@ const Subtitle = memo(function Subtitle({ cue, pinyin, onWord }: { cue?: WatchCu
           ),
         )}
       </p>
+      {english && <p className="watch-en-line" lang="en">{english}</p>}
+      </div>
     </div>
   );
 });

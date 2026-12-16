@@ -1,5 +1,8 @@
 faster-whisper>=1.1
+# PyAV 15+ dropped an argument faster-whisper 1.2 passes to av.open(); 14.2.0 has Windows wheels.
+av==14.2.0
 yt-dlp[default]>=2025.11.12
 opencc-python-reimplemented>=0.1.7
-transformers>=4.45
+# transformers 5 fetches kernels that need triton, which Windows doesn't have.
+transformers>=4.45,<5
 accelerate>=1.0

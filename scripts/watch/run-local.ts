@@ -51,22 +51,30 @@ function log(msg: string) {
 }
 
 // Python packages: installed again whenever the requirement files change (new pieces arrive by
-// themselves this way). torch, for translations, comes from PyTorch's CUDA index on NVIDIA PCs.
+// themselves this way).
 const reqs = ['requirements.txt', 'requirements-gpu.txt'].map((f) => readFileSync(join(here, f), 'utf8')).join('\n');
 const stamp = join(process.env.PYTHON ? root : venv, '.watch-pip-stamp');
 const gpu = spawnSync('nvidia-smi', [], { stdio: 'ignore' }).status === 0;
-const want = `${reqs}\ngpu=${gpu}\ntorch=cu126`;
+const want = `${reqs}\ngpu=${gpu}\ntorch=cuda-check`;
 if (!existsSync(stamp) || readFileSync(stamp, 'utf8') !== want) {
   log('Installing Python packages');
   const pip = (...args: string[]) => {
     const r = spawnSync(python, ['-m', 'pip', 'install', '--upgrade', ...args], { stdio: 'inherit' });
     if (r.status !== 0) throw new Error(`pip install ${args.join(' ')} failed`);
   };
-  pip('-r', join(here, 'requirements.txt'));
+  // torch first, from PyTorch's own CUDA index: anything that installs it later from PyPI gets the
+  // CPU-only build on Windows. The newest CUDA build this driver runs wins; checked by asking torch.
   if (gpu) {
+    const cuda = () => spawnSync(python, ['-c', 'import sys, torch; sys.exit(0 if torch.cuda.is_available() else 1)'], { stdio: 'ignore' }).status === 0;
+    for (const index of ['cu130', 'cu128', 'cu126']) {
+      if (cuda()) break;
+      log(`Installing torch for CUDA (${index})`);
+      spawnSync(python, ['-m', 'pip', 'install', '--upgrade', '--force-reinstall', 'torch', '--index-url', `https://download.pytorch.org/whl/${index}`], { stdio: 'inherit' });
+    }
+    if (!cuda()) log('torch cannot use the GPU; English translations will be skipped.');
     pip('-r', join(here, 'requirements-gpu.txt'));
-    pip('torch', '--index-url', 'https://download.pytorch.org/whl/cu126');
   }
+  pip('-r', join(here, 'requirements.txt'));
   writeFileSync(stamp, want);
 }
 

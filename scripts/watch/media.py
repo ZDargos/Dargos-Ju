@@ -40,6 +40,10 @@ def to_simplified(text: str) -> str:
 
 HAN = re.compile(r"[㐀-鿿豈-﫿]")
 KANA_HANGUL = re.compile(r"[぀-ヿ가-힯]")
+# Characters only written Cantonese uses (the same as looksCantonese in state.ts). Whisper writes
+# Cantonese speech as standard Chinese, so the title and creator subtitles are the clue; Mandarin
+# pinyin would be wrong for it.
+CANTONESE = re.compile(r"[嘅咗嚟喺啲睇嘢佢哋咩乜冇唔畀攞嗰]")
 # Whisper's well-known inventions over music or silence in Chinese.
 HALLUCINATIONS = re.compile(
     r"(请不吝|点赞|订阅|转发|打赏|明镜|字幕由|字幕志愿者|感谢观看|谢谢观看|欢迎订阅|中文字幕|Amara|YoYo Television|优优独播剧场)"

@@ -6,3 +6,5 @@ opencc-python-reimplemented>=0.1.7
 # transformers 5 fetches kernels that need triton, which Windows doesn't have.
 transformers>=4.45,<5
 accelerate>=1.0
+# 4-bit loading for the 7B translation model (Windows wheels since 0.43).
+bitsandbytes>=0.45

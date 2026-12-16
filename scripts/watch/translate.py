@@ -17,18 +17,22 @@ without a CUDA GPU it does nothing (a 3B model on the CPU would take most of the
 
 import json
 import os
+import difflib
 import re
 import sys
 import time
 
-MODEL = os.environ.get("TRANSLATE_MODEL", "Qwen/Qwen2.5-3B-Instruct")
+# Qwen2.5-7B in 4 bits fits an 8 GB GPU and follows instructions far better than the 3B model,
+# which drifted between lines and rarely punctuated cleanly. The 3B model is the fallback.
+MODEL = os.environ.get("TRANSLATE_MODEL", "Qwen/Qwen2.5-7B-Instruct")
+FALLBACK_MODEL = "Qwen/Qwen2.5-3B-Instruct"
 END = "。！？!?…"
 PAUSE = "，,；;："
 # Long unpunctuated runs (common in creators' subtitles) are cut at a cue boundary once this long,
 # or at a comma once half as long, so a sentence's English stays with the lines it belongs to.
 MAX_GROUP_CHARS = 30
 # Bumped when translations get better: videos translated by an older version are done again.
-VERSION = 3
+VERSION = 4
 HAN = re.compile(r"[\u3400-\u9fff]")
 # Letters, digits and Han characters: what punctuation restoring must leave exactly as it was.
 CONTENT = re.compile(r"[\w\u3400-\u9fff]")
@@ -37,7 +41,9 @@ PUNCT_ASK = (
     "(，。？！、) where the sentences and pauses are. Do not add, remove, replace or reorder any "
     "other character. Reply with the punctuated text only."
 )
-ADVERT = re.compile(r"微信号|加微信|加我微信|免费咨询|互联网创业教练")
+ADVERT = re.compile(r"微信号|加微信|加我微信|免费咨询|互联网创业|本人联系|秒结到账|\d{6,}")
+CHATTER = re.compile(r"translat|here'?s|here is|specified part|numbered line|the (given|following) (line|text)", re.I)
+PUNCT_PART = 40
 MAX_CUE_CHARS = 18
 
 SYSTEM = (
@@ -73,6 +79,11 @@ def bad(zh: str, en: str) -> bool:
     another line's: numbers or Latin words that only one side has (580, TVBS, Google)."""
     if not en.strip() or HAN.search(en) or en.strip() == zh.strip():
         return True
+    if CHATTER.search(en):
+        return True
+    # A long run of pinyin-like words with tone marks: the Chinese spelled out, not translated.
+    if len(re.findall(r"[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]", en)) > 3:
+        return True
     zh_marks = set(re.findall(r"\d+|[A-Za-z]{2,}", zh))
     en_text = en.lower().replace(",", "")
     if any(m.lower() not in en_text for m in zh_marks):
@@ -90,7 +101,36 @@ def sparse_punctuation(cues: list) -> bool:
     text = "".join("".join(c["w"]) for c in cues)
     han = len(HAN.findall(text))
     marks = sum(text.count(ch) for ch in END + PAUSE + "、")
-    return han >= 20 and marks * 25 < han
+    longest = max((len(run) for run in re.split(f"[{END}{PAUSE}、]", text)), default=0)
+    return (han >= 20 and marks * 25 < han) or longest >= 40
+
+
+def transfer_punctuation(original: str, reply: str) -> tuple:
+    """Puts the punctuation of `reply` (the model's punctuated copy) into `original`, matching
+    the two character by character, so small changes the model makes to the words don't matter.
+    Returns the punctuated original and how much of it matched (0 to 1)."""
+    o = content(original)
+    chars, after = [], {}
+    for ch in reply:
+        if CONTENT.match(ch):
+            chars.append(ch)
+        elif ch.strip() and chars and ch in END + PAUSE + "、":
+            after[len(chars) - 1] = ch
+    m = difflib.SequenceMatcher(None, o, "".join(chars), autojunk=False)
+    marks, matched = {}, 0
+    for a, b, size in m.get_matching_blocks():
+        matched += size
+        for k in range(size):
+            if b + k in after:
+                marks[a + k] = after[b + k]
+    out, idx = "", 0
+    for ch in original:
+        out += ch
+        if CONTENT.match(ch):
+            if idx in marks and idx < len(o) - 1:
+                out += marks[idx]
+            idx += 1
+    return out, matched / max(1, len(o))
 
 
 def recue(cues: list, punctuated: str) -> list:
@@ -136,7 +176,7 @@ def recue(cues: list, punctuated: str) -> list:
         cur, length = [], 0
 
     for idx, it in enumerate(out):
-        if cur and content(it[0]) and it[2] - cur[-1][3] > 0.6:
+        if cur and content(it[0]) and it[2] - cur[-1][3] > 0.6 and length >= 4:
             flush()
         if cur and content(it[0]) and length + len(it[0]) > MAX_CUE_CHARS:
             flush()
@@ -149,14 +189,24 @@ def recue(cues: list, punctuated: str) -> list:
     return new
 
 
-def han_to_pinyin(en: str, dictionary: dict) -> str:
-    """Last resort for Chinese words the model kept: their pinyin instead (相声 → xiàngsheng)."""
+def fix_leftover_chinese(en: str, dictionary: dict) -> str:
+    """Last resort for a word or two the model kept in Chinese: the word's first English meaning
+    from the dictionary (葱 → scallion), or its pinyin for names (相声 → xiàngsheng). Lines with
+    more Chinese than that are left for the retry."""
     def sub(m):
         word = m.group(0)
-        entry = dictionary.get(word)
-        py = entry[0]["py"].replace(" ", "") if entry else "".join((dictionary.get(ch) or [{"py": ch}])[0]["py"] for ch in word)
-        return f" {py} "
-    return re.sub(r"\s+([,.!?;:])", r"\1", re.sub(r"\s{2,}", " ", re.sub(r"[\u3400-\u9fff]+", sub, en))).strip()
+        entry = (dictionary.get(word) or [None])[0]
+        if entry:
+            gloss = re.sub(r"\(.*?\)|\[.*?\]", "", entry["defs"][0]).split(";")[0].strip() if entry.get("defs") else ""
+            if gloss and not re.match(r"^(surname|variant|see |old variant|abbr|CL:)", gloss, re.I) and len(gloss) <= 30:
+                return f" {gloss} "
+            return f" {entry['py'].replace(' ', '')} "
+        return f" {''.join((dictionary.get(ch) or [{'py': ch}])[0]['py'] for ch in word)} "
+
+    if len(HAN.findall(en)) > 4:
+        return en
+    out = re.sub(r"[\u3400-\u9fff]+", sub, en)
+    return re.sub(r"\s+([,.!?;:])", r"\1", re.sub(r"\s{2,}", " ", out)).strip()
 
 
 class Translator:
@@ -165,10 +215,20 @@ class Translator:
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
         self.torch = torch
-        self.tok = AutoTokenizer.from_pretrained(MODEL)
-        self.model = AutoModelForCausalLM.from_pretrained(MODEL, torch_dtype=torch.float16, device_map="cuda")
+        try:
+            from transformers import BitsAndBytesConfig
+
+            quant = BitsAndBytesConfig(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=torch.float16)
+            self.tok = AutoTokenizer.from_pretrained(MODEL)
+            self.model = AutoModelForCausalLM.from_pretrained(MODEL, quantization_config=quant, device_map="cuda")
+            name = MODEL + " (4-bit)"
+        except Exception as e:
+            print(f"Could not load {MODEL} in 4 bits ({str(e).splitlines()[0][:200]}); using {FALLBACK_MODEL}", flush=True)
+            self.tok = AutoTokenizer.from_pretrained(FALLBACK_MODEL)
+            self.model = AutoModelForCausalLM.from_pretrained(FALLBACK_MODEL, torch_dtype=torch.float16, device_map="cuda")
+            name = FALLBACK_MODEL
         self.model.eval()
-        print(f"Loaded {MODEL} on the GPU", flush=True)
+        print(f"Loaded {name} on the GPU", flush=True)
 
     def ask(self, title: str, lines: list) -> list:
         numbered = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(lines))
@@ -204,23 +264,32 @@ class Translator:
         reply = reply.splitlines()[0] if reply else ""
         return re.sub(r'^(english|translation)\s*[:：]\s*', "", reply, flags=re.I).strip().strip('"“”')
 
-    def punctuate(self, cues: list) -> list:
-        """Adds punctuation to subtitles that run on without it, in parts of about 120 characters,
-        keeping a part only when its characters come back unchanged."""
-        words = [w for c in cues for w in c["w"]]
+    def punctuate(self, vid: str, cues: list) -> list:
+        """Adds punctuation to subtitles that run on without it, in parts of about 40 characters
+        ending at a subtitle line. Returns the cues split again at it, or the cues unchanged when
+        nothing could be added."""
         parts, cur = [], ""
-        for w in words:
-            cur += w
-            if len(cur) >= 120:
+        for c in cues:
+            cur += "".join(c["w"])
+            if len(cur) >= PUNCT_PART:
                 parts.append(cur)
                 cur = ""
         if cur:
             parts.append(cur)
-        result = ""
+        result, kept = "", 0
         for part in parts:
+            if len(re.findall(f"[{END}{PAUSE}、]", part)) * 15 >= len(part):
+                result += part  # already punctuated
+                continue
             reply = self.generate([{"role": "system", "content": PUNCT_ASK}, {"role": "user", "content": part}], len(part) * 2 + 40)
-            result += reply if content(reply) == content(part) else part
-        return recue(cues, result)
+            fixed, share = transfer_punctuation(part, reply)
+            if share >= 0.85 and fixed != part:
+                result += fixed
+                kept += 1
+            else:
+                print(f"{vid}: punctuation refused ({share:.0%} matched): {part}", flush=True)
+                result += part
+        return recue(cues, result) if kept else cues
 
     def translate(self, title: str, lines: list) -> list:
         result = []
@@ -235,8 +304,9 @@ class Translator:
                 wrong = list(range(len(part)))
             for i in wrong:
                 again = self.single(title, part, i)
-                if not bad(part[i], again) or not got[i].strip() or len(wrong) == len(part):
-                    got[i] = again or got[i]
+                # Keep the new English unless it's worse: the old one was fine and the new one isn't.
+                if again and (not bad(part[i], again) or bad(part[i], got[i])):
+                    got[i] = again
             result.extend(got)
         return result
 
@@ -274,10 +344,13 @@ def main():
         if time.time() > deadline:
             break
         # Advert lines over the end of a clip, then punctuation for subtitles that have none.
-        v["cues"] = [c for c in v["cues"] if not ADVERT.search("".join(c["w"]))]
+        # (and the lines either side, which hold the rest of the advert).
+        hit = {i for i, c in enumerate(v["cues"]) if ADVERT.search("".join(c["w"]))}
+        hit |= {i + d for i in hit for d in (-1, 1)} if hit else set()
+        v["cues"] = [c for i, c in enumerate(v["cues"]) if i not in hit]
         if sparse_punctuation(v["cues"]):
             try:
-                v["cues"] = tr.punctuate(v["cues"])
+                v["cues"] = tr.punctuate(v["id"], v["cues"])
             except Exception as e:
                 print(f"{v['id']}: punctuation failed ({str(e).splitlines()[0][:200]})", flush=True)
         spans = groups(v["cues"])
@@ -287,7 +360,7 @@ def main():
         except Exception as e:  # one bad video never stops the rest
             print(f"{v['id']}: translation failed ({str(e).splitlines()[0][:200]})", flush=True)
             continue
-        english = [han_to_pinyin(en, v.get("dict", {})) if HAN.search(en) else en for en in english]
+        english = [fix_leftover_chinese(en, v.get("dict", {})) if HAN.search(en) else en for en in english]
         v["sents"] = [{"a": a, "b": b, "en": en} for (a, b), en in zip(spans, english)]
         v["tv"] = VERSION
         left = sum(bad(zh, en) for zh, en in zip(lines, english))

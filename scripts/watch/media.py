@@ -47,6 +47,8 @@ CANTONESE = re.compile(r"[嘅咗嚟喺啲睇嘢佢哋咩乜冇唔畀攞嗰]")
 # Whisper's well-known inventions over music or silence in Chinese.
 HALLUCINATIONS = re.compile(
     r"(请不吝|点赞|订阅|转发|打赏|明镜|字幕由|字幕志愿者|感谢观看|谢谢观看|欢迎订阅|中文字幕|Amara|YoYo Television|优优独播剧场)"
+    # Advert lines read out or invented over the end of a clip.
+    r"|微信号|加微信|加我微信|免费咨询|互联网创业教练"
 )
 # Cues are split at these, or when they get long, so each fits under the video.
 BREAK_AFTER = "。！？!?；;，,、…"

@@ -28,8 +28,17 @@ PAUSE = "，,；;："
 # or at a comma once half as long, so a sentence's English stays with the lines it belongs to.
 MAX_GROUP_CHARS = 30
 # Bumped when translations get better: videos translated by an older version are done again.
-VERSION = 2
+VERSION = 3
 HAN = re.compile(r"[\u3400-\u9fff]")
+# Letters, digits and Han characters: what punctuation restoring must leave exactly as it was.
+CONTENT = re.compile(r"[\w\u3400-\u9fff]")
+PUNCT_ASK = (
+    "This is a transcript of Chinese speech with little or no punctuation. Add Chinese punctuation "
+    "(，。？！、) where the sentences and pauses are. Do not add, remove, replace or reorder any "
+    "other character. Reply with the punctuated text only."
+)
+ADVERT = re.compile(r"微信号|加微信|加我微信|免费咨询|互联网创业教练")
+MAX_CUE_CHARS = 18
 
 SYSTEM = (
     "You translate the subtitles of short Chinese videos into natural, simple English for a "
@@ -60,8 +69,94 @@ def groups(cues: list) -> list:
 
 
 def bad(zh: str, en: str) -> bool:
-    """English that's missing, still has Chinese in it, or is the Chinese copied over."""
-    return not en.strip() or bool(HAN.search(en)) or en.strip() == zh.strip()
+    """English that's missing, still has Chinese in it, is the Chinese copied over, or looks like
+    another line's: numbers or Latin words that only one side has (580, TVBS, Google)."""
+    if not en.strip() or HAN.search(en) or en.strip() == zh.strip():
+        return True
+    zh_marks = set(re.findall(r"\d+|[A-Za-z]{2,}", zh))
+    en_text = en.lower().replace(",", "")
+    if any(m.lower() not in en_text for m in zh_marks):
+        return True
+    zh_digits = set(re.findall(r"\d+", zh))
+    return any(d not in zh_digits for d in re.findall(r"\d+", en.replace(",", "")) if len(d) >= 2)
+
+
+def content(text: str) -> str:
+    return "".join(CONTENT.findall(text))
+
+
+def sparse_punctuation(cues: list) -> bool:
+    """Whether the subtitles run on without punctuation (Whisper does that now and then)."""
+    text = "".join("".join(c["w"]) for c in cues)
+    han = len(HAN.findall(text))
+    marks = sum(text.count(ch) for ch in END + PAUSE + "、")
+    return han >= 20 and marks * 25 < han
+
+
+def recue(cues: list, punctuated: str) -> list:
+    """Splits the words again into subtitle lines at the punctuation in `punctuated` (the same
+    text with punctuation added): lines end at a sentence end, at a pause once 8 characters
+    long, at a gap in the speech or at 18 characters, and never inside a word. Times within an
+    old line are shared out by characters."""
+    items = []  # (word, pinyin, start, end)
+    for c in cues:
+        n = sum(len(w) for w in c["w"]) or 1
+        pos = 0
+        for w, py in zip(c["w"], c["p"]):
+            t0 = c["s"] + (c["e"] - c["s"]) * pos / n
+            pos += len(w)
+            items.append((w, py, t0, c["s"] + (c["e"] - c["s"]) * pos / n))
+    # Walk the punctuated text alongside the words, adding the punctuation it has after each word.
+    out, k = [], 0
+    for idx, (w, py, t0, t1) in enumerate(items):
+        if not content(w):
+            out.append((w, py, t0, t1))
+            continue
+        for ch in w:
+            if not CONTENT.match(ch):
+                continue
+            while k < len(punctuated) and not CONTENT.match(punctuated[k]):
+                k += 1
+            k += 1  # the character itself (the texts were checked to match)
+        out.append((w, py, t0, t1))
+        added = ""
+        while k < len(punctuated) and not CONTENT.match(punctuated[k]):
+            added += punctuated[k]
+            k += 1
+        added = added.strip()
+        nxt = items[idx + 1][0] if idx + 1 < len(items) else ""
+        if added and content(nxt):  # don't double punctuation the subtitles already had
+            out.append((added, "", t1, t1))
+    new, cur, length = [], [], 0
+
+    def flush():
+        nonlocal cur, length
+        if cur:
+            new.append({"s": round(cur[0][2], 2), "e": round(max(cur[-1][3], cur[0][2] + 0.3), 2), "w": [x[0] for x in cur], "p": [x[1] for x in cur]})
+        cur, length = [], 0
+
+    for idx, it in enumerate(out):
+        if cur and content(it[0]) and it[2] - cur[-1][3] > 0.6:
+            flush()
+        if cur and content(it[0]) and length + len(it[0]) > MAX_CUE_CHARS:
+            flush()
+        cur.append(it)
+        length += len(it[0]) if content(it[0]) else 0
+        last = it[0][-1]
+        if last in END or (last in PAUSE + "、" and length >= 8):
+            flush()
+    flush()
+    return new
+
+
+def han_to_pinyin(en: str, dictionary: dict) -> str:
+    """Last resort for Chinese words the model kept: their pinyin instead (相声 → xiàngsheng)."""
+    def sub(m):
+        word = m.group(0)
+        entry = dictionary.get(word)
+        py = entry[0]["py"].replace(" ", "") if entry else "".join((dictionary.get(ch) or [{"py": ch}])[0]["py"] for ch in word)
+        return f" {py} "
+    return re.sub(r"\s+([,.!?;:])", r"\1", re.sub(r"\s{2,}", " ", re.sub(r"[\u3400-\u9fff]+", sub, en))).strip()
 
 
 class Translator:
@@ -109,18 +204,39 @@ class Translator:
         reply = reply.splitlines()[0] if reply else ""
         return re.sub(r'^(english|translation)\s*[:：]\s*', "", reply, flags=re.I).strip().strip('"“”')
 
+    def punctuate(self, cues: list) -> list:
+        """Adds punctuation to subtitles that run on without it, in parts of about 120 characters,
+        keeping a part only when its characters come back unchanged."""
+        words = [w for c in cues for w in c["w"]]
+        parts, cur = [], ""
+        for w in words:
+            cur += w
+            if len(cur) >= 120:
+                parts.append(cur)
+                cur = ""
+        if cur:
+            parts.append(cur)
+        result = ""
+        for part in parts:
+            reply = self.generate([{"role": "system", "content": PUNCT_ASK}, {"role": "user", "content": part}], len(part) * 2 + 40)
+            result += reply if content(reply) == content(part) else part
+        return recue(cues, result)
+
     def translate(self, title: str, lines: list) -> list:
         result = []
         # Long videos in parts, so the reply stays short enough to keep its numbering.
         for k in range(0, len(lines), 25):
             part = lines[k:k + 25]
             got = self.ask(title, part)
-            # Anything skipped or left in Chinese, one line at a time with a stricter ask.
-            for i, en in enumerate(got):
-                if bad(part[i], en):
-                    again = self.single(title, part, i)
-                    if not bad(part[i], again) or not en.strip():
-                        got[i] = again
+            # Lines that look wrong, one at a time with the lines around them. When several do,
+            # the reply has probably drifted, so every line of the part is asked on its own.
+            wrong = [i for i, en in enumerate(got) if bad(part[i], en)]
+            if len(wrong) >= 2:
+                wrong = list(range(len(part)))
+            for i in wrong:
+                again = self.single(title, part, i)
+                if not bad(part[i], again) or not got[i].strip() or len(wrong) == len(part):
+                    got[i] = again or got[i]
             result.extend(got)
         return result
 
@@ -157,6 +273,13 @@ def main():
     for path, v in todo:
         if time.time() > deadline:
             break
+        # Advert lines over the end of a clip, then punctuation for subtitles that have none.
+        v["cues"] = [c for c in v["cues"] if not ADVERT.search("".join(c["w"]))]
+        if sparse_punctuation(v["cues"]):
+            try:
+                v["cues"] = tr.punctuate(v["cues"])
+            except Exception as e:
+                print(f"{v['id']}: punctuation failed ({str(e).splitlines()[0][:200]})", flush=True)
         spans = groups(v["cues"])
         lines = ["".join("".join(c["w"]) for c in v["cues"][a:b + 1]) for a, b in spans]
         try:
@@ -164,6 +287,7 @@ def main():
         except Exception as e:  # one bad video never stops the rest
             print(f"{v['id']}: translation failed ({str(e).splitlines()[0][:200]})", flush=True)
             continue
+        english = [han_to_pinyin(en, v.get("dict", {})) if HAN.search(en) else en for en in english]
         v["sents"] = [{"a": a, "b": b, "en": en} for (a, b), en in zip(spans, english)]
         v["tv"] = VERSION
         left = sum(bad(zh, en) for zh, en in zip(lines, english))

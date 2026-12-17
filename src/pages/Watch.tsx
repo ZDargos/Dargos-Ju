@@ -1,8 +1,10 @@
-import { memo, useCallback, useEffect, useRef, useState } from 'react';
+import { memo, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Link } from 'react-router-dom';
 import { updateSettings, useSettings } from '../lib/store';
 import { useT } from '../i18n';
-import { hskLabel } from '../lib/hsk';
+import { HSK_LEVELS, hskLabel } from '../lib/hsk';
+import { IconClose, IconSettings } from '../components/Icons';
 import { loadYouTube, YT_STATE, type YTPlayer } from '../lib/youtube';
 import {
   cueAt,
@@ -46,6 +48,8 @@ function Feed() {
   const settings = useSettings();
   const showPinyin = settings.pinyin?.watch ?? true;
   const showEnglish = settings.watchEnglish ?? false;
+  const levels = useMemo(() => settings.watchLevels ?? [], [settings.watchLevels]);
+  const [filterOpen, setFilterOpen] = useState(false);
   const [all, setAll] = useState<WatchEntry[] | null>(null);
   const [failed, setFailed] = useState(false);
   const [items, setItems] = useState<WatchEntry[]>([]);
@@ -74,21 +78,29 @@ function Feed() {
   const load = useCallback(() => {
     setFailed(false);
     loadWatchIndex()
-      .then((list) => {
-        setAll(list);
-        setItems((cur) => (cur.length ? cur : pickNext(list, history.current, new Set(), BATCH)));
-      })
+      .then(setAll)
       .catch(() => setFailed(true));
   }, []);
   useEffect(load, [load]);
+
+  // The videos the level filter lets through (all of them when no level is picked).
+  const pool = useMemo(() => (all && levels.length ? all.filter((v) => levels.includes(Math.min(v.h, 7))) : all), [all, levels]);
+  // A new filter: keep the video playing now, and replace the ones after it.
+  useEffect(() => {
+    if (!pool) return;
+    setItems((cur) => {
+      const kept = cur.slice(0, activeRef.current + 1);
+      return [...kept, ...pickNext(pool, history.current, new Set(kept.map((v) => v.id)), BATCH, kept[kept.length - 1]?.ci)];
+    });
+  }, [pool]);
 
   const current = items[active];
 
   // Keep a few videos ready below the one playing, and their subtitles loaded.
   useEffect(() => {
-    if (!all) return;
+    if (!pool) return;
     if (active + 3 >= items.length) {
-      const more = pickNext(all, history.current, new Set(items.map((v) => v.id)), BATCH, items[items.length - 1]?.ci);
+      const more = pickNext(pool, history.current, new Set(items.map((v) => v.id)), BATCH, items[items.length - 1]?.ci);
       if (more.length) setItems((cur) => [...cur, ...more]);
     }
     for (const v of items.slice(active, active + 2)) {
@@ -97,7 +109,7 @@ function Feed() {
         .then((data) => setVideos((m) => ({ ...m, [v.id]: data })))
         .catch(() => setVideos((m) => ({ ...m, [v.id]: 'error' })));
     }
-  }, [all, active, items, videos]);
+  }, [pool, active, items, videos]);
 
   /** Updates what's remembered about a video (how far it was watched, liked, words looked up). */
   const record = useCallback((v: WatchEntry, patch: (r: WatchHistory['videos'][string]) => void) => {
@@ -285,10 +297,19 @@ function Feed() {
       </div>
     );
   if (!all) return <div className="watch-note"><p className="muted">{t('Loading videos…')}</p></div>;
+  const filter = filterOpen && <LevelFilter all={all} levels={levels} onClose={() => setFilterOpen(false)} />;
   if (!items.length)
     return (
       <div className="watch-note">
-        <p>{t('No videos yet. New ones are added every few hours.')}</p>
+        {levels.length ? (
+          <>
+            <p>{t('No videos at the levels you picked yet.')}</p>
+            <button className="btn" onClick={() => setFilterOpen(true)}>{t('Change levels')}</button>
+          </>
+        ) : (
+          <p>{t('No videos yet. New ones are added every few hours.')}</p>
+        )}
+        {filter}
       </div>
     );
 
@@ -302,6 +323,10 @@ function Feed() {
             {i === active && (
               <>
                 <button className="watch-tap" onClick={togglePlay} aria-label={paused || gate !== 'none' ? t('Play') : t('Pause')} />
+                <button className={`watch-filter${levels.length ? ' on' : ''}`} onClick={() => setFilterOpen(true)} aria-label={t('Choose HSK levels')}>
+                  <IconSettings />
+                  {levels.length > 0 && <span className="watch-filter-count">{levels.length}</span>}
+                </button>
                 <header className="watch-info">
                   <div className="watch-channel">{v.c}</div>
                   <div className="watch-title" lang="zh-CN">{v.t}</div>
@@ -359,6 +384,7 @@ function Feed() {
           </section>
         ))}
       </div>
+      {filter}
       {word && <DictPanel word={word} lang="zh" entries={subs && subs !== 'error' ? subs.dict : undefined} onClose={closeWord} />}
     </div>
   );
@@ -392,3 +418,54 @@ const Subtitle = memo(function Subtitle({ cue, pinyin, english, onWord }: { cue?
     </div>
   );
 });
+
+/** Levels shown in the filter: HSK 1–6, 7–9, and videos that couldn't be graded. */
+const FILTER_LEVELS = [...HSK_LEVELS, 0];
+
+/** Sheet for choosing which HSK levels the feed shows; any number of them, none for all. */
+function LevelFilter({ all, levels, onClose }: { all: WatchEntry[]; levels: number[]; onClose: () => void }) {
+  const t = useT();
+  const counts = useMemo(() => {
+    const c: Record<number, number> = {};
+    for (const v of all) c[Math.min(v.h, 7)] = (c[Math.min(v.h, 7)] ?? 0) + 1;
+    return c;
+  }, [all]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
+  const toggle = (l: number) => updateSettings({ watchLevels: levels.includes(l) ? levels.filter((x) => x !== l) : [...levels, l].sort((a, b) => a - b) });
+  const shown = levels.length ? levels.reduce((n, l) => n + (counts[l] ?? 0), 0) : all.length;
+  return createPortal(
+    <div className="sheet-backdrop" onClick={onClose}>
+      <div className="sheet" role="dialog" aria-label={t('Choose HSK levels')} onClick={(e) => e.stopPropagation()}>
+        <div className="spread">
+          <h2 style={{ margin: 0, fontSize: 20 }}>{t('Levels')}</h2>
+          <button className="icon-btn" onClick={onClose} aria-label={t('Close')}>
+            <IconClose />
+          </button>
+        </div>
+        <p className="small muted">{t('Show only videos at the levels you pick. Pick none to see every video.')}</p>
+        <div className="watch-levels">
+          {FILTER_LEVELS.map((l) => (
+            <button key={l} className={`chip${levels.includes(l) ? ' on' : ''}`} aria-pressed={levels.includes(l)} onClick={() => toggle(l)}>
+              {l ? hskLabel(l) : t('Not graded')}
+              <span className="count">{counts[l] ?? 0}</span>
+            </button>
+          ))}
+        </div>
+        <div className="spread" style={{ marginTop: 16 }}>
+          <span className="small muted">{t('{n} videos', { n: shown })}</span>
+          <div className="row">
+            {levels.length > 0 && (
+              <button className="btn ghost" onClick={() => updateSettings({ watchLevels: [] })}>{t('Show all')}</button>
+            )}
+            <button className="btn accent" onClick={onClose}>{t('Done')}</button>
+          </div>
+        </div>
+      </div>
+    </div>,
+    document.body,
+  );
+}

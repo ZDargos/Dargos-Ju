@@ -16,7 +16,7 @@ import { createRequire } from 'node:module';
 import { pinyin } from 'pinyin-pro';
 import { fullEntries, isHanWord, parseCedict, segment } from '../../src/lib/segmenter.ts';
 import { hskLevelOf, parseHskChars, parseHskWords } from '../../src/lib/hsk.ts';
-import { loadChannels, loadIndex, loadQueue, loadSeen, mergeFound, readJson, writeJson, type IndexEntry, type QueuedVideo } from './state.ts';
+import { isBeginnerSource, loadChannels, loadIndex, loadQueue, loadSeen, mergeFound, readJson, writeJson, type IndexEntry, type QueuedVideo } from './state.ts';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
@@ -49,9 +49,22 @@ if (process.argv[2] === '--pick') {
     writeJson('state/seen.json', seen);
     writeJson('state/channels.json', channels);
   }
-  // Videos that failed before go after the rest, so one broken video doesn't hold up the queue.
-  const waiting = queue.filter((q) => !(q.id in seen) || seen[q.id].startsWith('error'));
-  const ids = [...waiting.filter((q) => !(q.id in seen)), ...waiting.filter((q) => q.id in seen)].slice(0, n).map((q) => q.id);
+  // Easy videos first: from the easy-Chinese searches, or from channels whose videos so far came
+  // out at HSK 3 or below. Then the rest in order. Videos that failed before go last, so one
+  // broken video doesn't hold up the queue.
+  const levels: Record<string, number[]> = {};
+  for (const v of loadIndex().videos) if (v.h) (levels[v.ci] ??= []).push(v.h);
+  const easyChannel = (ci: string) => {
+    const l = levels[ci];
+    return !!l && l.length >= 2 && l.reduce((a, b) => a + b, 0) / l.length <= 3.5;
+  };
+  const rank = (q: QueuedVideo) => (q.id in seen ? 2 : isBeginnerSource(q.k) || easyChannel(q.ci) ? 0 : 1);
+  const ids = queue
+    .filter((q) => !(q.id in seen) || seen[q.id].startsWith('error'))
+    .map((q, i) => ({ q, i, r: rank(q) }))
+    .sort((a, b) => a.r - b.r || a.i - b.i)
+    .slice(0, n)
+    .map((x) => x.q.id);
   console.log(ids.join('\n'));
   process.exit(0);
 }

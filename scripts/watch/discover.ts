@@ -161,15 +161,17 @@ async function main() {
 
     // Searches, least recently run first, each with a random order and time window for variety.
     {
-      // Easy-Chinese searches first and always (a third of the budget), then the general mix
-      // while the queue isn't too long.
+      // Easy-Chinese searches first and always, then the general mix while the queue isn't too
+      // long; once it is, the easy searches get the whole budget.
       const byAge = (list: string[]) => [...list].sort((a, b) => (searches[a] ?? '').localeCompare(searches[b] ?? '') || Math.random() - 0.5);
       const easy = byAge(BEGINNER_QUERIES);
       const order = [...easy, ...byAge(QUERIES)];
       for (const q of order) {
         const beginner = easy.includes(q);
         if (spent() + 100 + 5 > budget) break;
-        if (beginner && spent() + 100 > budget / 3 + 100 && easy.indexOf(q) > 0) continue;
+        // A third of the budget, or all of it while the queue is too long for the general mix.
+        const easyShare = queue.length + found.size >= QUEUE_MAX ? budget : budget / 3;
+        if (beginner && spent() + 100 > easyShare + 100 && easy.indexOf(q) > 0) continue;
         if (!beginner && queue.length + found.size >= QUEUE_MAX) break;
         const sort = ['relevance', 'date', 'viewCount', 'rating'][Math.floor(Math.random() * 4)];
         const params: Record<string, string | number> = {

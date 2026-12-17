@@ -16,6 +16,7 @@ import {
   loadIndex,
   loadQueue,
   loadSeen,
+  BEGINNER_QUERIES,
   looksCantonese,
   looksJapaneseOrKorean,
   quotaDay,
@@ -159,14 +160,21 @@ async function main() {
     }
 
     // Searches, least recently run first, each with a random order and time window for variety.
-    if (queue.length < QUEUE_MAX) {
-      const order = [...QUERIES].sort((a, b) => (searches[a] ?? '').localeCompare(searches[b] ?? '') || Math.random() - 0.5);
+    {
+      // Easy-Chinese searches first and always (a third of the budget), then the general mix
+      // while the queue isn't too long.
+      const byAge = (list: string[]) => [...list].sort((a, b) => (searches[a] ?? '').localeCompare(searches[b] ?? '') || Math.random() - 0.5);
+      const easy = byAge(BEGINNER_QUERIES);
+      const order = [...easy, ...byAge(QUERIES)];
       for (const q of order) {
-        if (spent() + 100 + 5 > budget || queue.length + found.size >= QUEUE_MAX) break;
+        const beginner = easy.includes(q);
+        if (spent() + 100 + 5 > budget) break;
+        if (beginner && spent() + 100 > budget / 3 + 100 && easy.indexOf(q) > 0) continue;
+        if (!beginner && queue.length + found.size >= QUEUE_MAX) break;
         const sort = ['relevance', 'date', 'viewCount', 'rating'][Math.floor(Math.random() * 4)];
         const params: Record<string, string | number> = {
           part: 'id', type: 'video', videoDuration: 'short', videoEmbeddable: 'true', maxResults: 50,
-          q, order: sort, relevanceLanguage: 'zh-Hans', safeSearch: 'moderate',
+          q, order: sort, relevanceLanguage: 'zh-Hans', safeSearch: beginner ? 'strict' : 'moderate',
         };
         // Half the time, a random year from the last four, so results don't repeat.
         if (sort !== 'date' && Math.random() < 0.5) {
@@ -218,8 +226,8 @@ async function main() {
     console.log(`Used ${spent()} units this run, ${quota.used} today.`);
   } else {
     console.log('No YOUTUBE_API_KEY: using yt-dlp search instead.');
-    const order = [...QUERIES].sort((a, b) => (searches[a] ?? '').localeCompare(searches[b] ?? '') || Math.random() - 0.5);
-    for (const q of order.slice(0, 6)) {
+    const byAge = (list: string[]) => [...list].sort((a, b) => (searches[a] ?? '').localeCompare(searches[b] ?? '') || Math.random() - 0.5);
+    for (const q of [...byAge(BEGINNER_QUERIES).slice(0, 3), ...byAge(QUERIES).slice(0, 3)]) {
       if (queue.length >= QUEUE_MAX) break;
       try {
         const out = execFileSync(PYTHON, ['-m', 'yt_dlp', '--flat-playlist', '--dump-single-json', '--no-warnings', `ytsearch40:${q} #shorts`], { encoding: 'utf8', timeout: 120_000, maxBuffer: 64 << 20 });

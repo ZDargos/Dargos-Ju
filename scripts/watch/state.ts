@@ -126,3 +126,18 @@ export function mergeFound(queue: QueuedVideo[], seen: Record<string, string>, c
   }
   return added;
 }
+
+/**
+ * Searches for easy Chinese: slow, simple, everyday speech, children's content and learner
+ * material. They run every time (even when the queue is long), and what they find is made
+ * into subtitles before the rest of the queue.
+ */
+export const BEGINNER_QUERIES = [
+  '简单中文', '慢速中文', '慢速中文听力', '中文听力 初级', '初级中文', 'HSK1 听力', 'HSK2 听力', 'HSK3 听力',
+  '中文入门', '汉语入门 对话', '日常中文对话', '简单中文对话', '中文小故事', '中文儿童故事', '睡前故事',
+  '儿童故事', '幼儿园', '宝宝学说话', '亲子对话', '小朋友对话', '绘本故事', '绘本朗读', '儿歌',
+  '动画片 中文', '小猪佩奇 中文', '汪汪队 中文', '中文 comprehensible input', 'learn chinese slow',
+  'chinese for beginners shorts', 'easy chinese', '一句话中文', '每日一句中文', '中文口语 一分钟',
+  '点菜 中文', '买东西 中文对话', '问路 中文', '自我介绍 中文',
+];
+export const isBeginnerSource = (k: string) => BEGINNER_QUERIES.includes(k);

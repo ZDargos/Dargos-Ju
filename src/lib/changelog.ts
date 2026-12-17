@@ -12,6 +12,13 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: '2026-12-17',
+    items: [
+      msg('Watch: pick which HSK levels to see with the button at the top right'),
+      msg('Watch: many more easy videos for beginners'),
+    ],
+  },
+  {
     date: '2026-12-15',
     items: [msg('Watch: an EN button shows the English translation under the subtitles')],
   },

@@ -131,6 +131,8 @@ export interface Settings {
   readingRate?: number;
   /** Watch feed: English translation under the subtitles (off when unset). */
   watchEnglish?: boolean;
+  /** Watch feed: only videos at these HSK levels (1–7, 7 = HSK 7–9; 0 = not graded). Empty or unset: all. */
+  watchLevels?: number[];
   /** Daily XP goal changes (lib/xp.ts); each applies from its day on, so past days keep their goal. */
   goalHistory?: { from: string; xp: number }[];
 }

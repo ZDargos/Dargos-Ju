@@ -12,6 +12,13 @@ export interface ChangelogEntry {
 
 export const CHANGELOG: ChangelogEntry[] = [
   {
+    date: '2026-12-28',
+    items: [
+      msg('Reading: tap a level to go straight to the next passage you haven’t read'),
+      msg('Reading: the ✓ button at the top of a passage lists the ones you’ve read'),
+    ],
+  },
+  {
     date: '2026-12-17',
     items: [
       msg('Watch: pick which HSK levels to see with the button at the top right'),

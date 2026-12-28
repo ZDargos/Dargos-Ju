@@ -9,7 +9,7 @@ import { XP_RULES } from '../lib/xp';
 import { langName, useT } from '../i18n';
 import { PinyinText, usePinyinSwitch } from '../components/Pinyin';
 import DictPanel from '../components/DictPanel';
-import { readKey } from '../components/ReadingList';
+import { nextUnread, PassageSheet, rangePassages, readKey } from '../components/ReadingList';
 import { IconBack } from '../components/Icons';
 
 /** Speeds the round button cycles through, in tap order. */
@@ -23,8 +23,13 @@ export const rateLabel = (rate: number) => `${Number.isInteger(rate) ? rate.toFi
  * to your own language and back, or have it read aloud sentence by sentence.
  */
 export default function Reader() {
-  const t = useT();
   const { id } = useParams();
+  // A fresh reader for each passage, so moving to the next one starts at the top with nothing playing.
+  return <PassageReader key={id} id={id} />;
+}
+
+function PassageReader({ id }: { id?: string }) {
+  const t = useT();
   const navigate = useNavigate();
   const content = useContent();
   const settings = useSettings();
@@ -35,6 +40,7 @@ export default function Reader() {
   const [translated, setTranslated] = useState(false);
   const [now, setNow] = useState<number | null>(null);
   const [dict, setDict] = useState<string | null>(null);
+  const [listOpen, setListOpen] = useState(false);
   const run = useRef(0);
   const anchor = useRef<{ index: number; top: number } | null>(null);
   // Stays at the speed last picked (saved in settings). Read through a ref so a change made while
@@ -54,6 +60,9 @@ export default function Reader() {
   // Title first, then the sentences, numbered in reading order.
   const lines = useMemo(() => (passage ? [passage.title, ...passage.paragraphs.flat()].map((l) => projectLine(l, lang)) : []), [passage, lang]);
   const done = passage ? !!settings.readPassages?.[readKey(lang, passage.id)] : false;
+  const range = passage ? rangePassages(content.passages!, passage.lo, passage.hi) : [];
+  const readHere = range.filter((p) => settings.readPassages?.[readKey(lang, p.id)]).length;
+  const next = passage ? nextUnread(range, settings.readPassages, lang, passage.id) : undefined;
 
   useEffect(() => () => {
     run.current++;
@@ -120,6 +129,11 @@ export default function Reader() {
         <IconBack />
       </button>
       <span className="small muted grow">{passage ? rangeLabel(passage.lo, passage.hi) : ''}</span>
+      {passage && (
+        <button className="btn sm" onClick={() => setListOpen(true)} aria-label={t('Passages at this level, {n} read', { n: readHere })}>
+          <span className="passage-done" aria-hidden>✓</span> {t('{n} read', { n: readHere })}
+        </button>
+      )}
     </div>
   );
   if (!content.passages) return <>{header}<p className="muted center">{t('Loading…')}</p></>;
@@ -153,7 +167,16 @@ export default function Reader() {
       </div>
       <div className="center" style={{ margin: '24px 0 8px' }}>
         {done ? (
-          <p className="small muted">✓ {t('Read')}</p>
+          <div className="reader-next">
+            <p className="small muted" style={{ margin: 0 }}>✓ {t('Read')}</p>
+            {next ? (
+              <button className="btn accent" onClick={() => navigate(`/read/${next.id}`, { replace: true })}>
+                {t('Next passage')} ›
+              </button>
+            ) : (
+              <p className="small muted" style={{ margin: 0 }}>{t('You’ve read every passage at this level.')}</p>
+            )}
+          </div>
         ) : (
           <button className="btn accent" onClick={finish}>
             {t('Finished reading (+{n} XP)', { n: XP_RULES.passage })}
@@ -181,6 +204,7 @@ export default function Reader() {
           )}
         </div>
       </nav>
+      {listOpen && <PassageSheet lo={passage.lo} hi={passage.hi} current={passage.id} onClose={() => setListOpen(false)} />}
       {dict && <DictPanel word={dict} lang={lang} onClose={() => setDict(null)} />}
     </div>
   );

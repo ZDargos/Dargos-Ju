@@ -32,7 +32,7 @@ describe('sessions', () => {
   });
 
   it('has the bundled levels', () => {
-    expect(content.sentences.length).toBe(970);
+    expect(content.sentences.length).toBe(1802);
     expect(levels).toEqual([13, 14, 15, 16, 17, 18, 19]);
   });
 

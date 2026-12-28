@@ -14,6 +14,9 @@ on:
       - 'scripts/make-audio.ts'
       - 'src/lib/audioKey.ts'
   workflow_dispatch:
+  # Once a month, so audio that a month's budget couldn't cover is made when the next month's starts.
+  schedule:
+    - cron: '0 6 1 * *'
 
 permissions:
   contents: write

@@ -16,6 +16,9 @@ export const CHANGELOG: ChangelogEntry[] = [
     items: [
       msg('Reading: tap a level to go straight to the next passage you haven’t read'),
       msg('Reading: the ✓ button at the top of a passage lists the ones you’ve read'),
+      msg('Reading: 600 new passages, 100 for each HSK range'),
+      msg('Many more HSK 5, 6 and 7–9 sentences, taken from the new passages'),
+      msg('Natural-voice audio for the new passages is added over the next two months'),
     ],
   },
   {

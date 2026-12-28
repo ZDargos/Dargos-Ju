@@ -847,6 +847,9 @@ const zh: Record<string, string> = {
   '{range} passages': '{range} 短文',
   'Reading: tap a level to go straight to the next passage you haven’t read': '阅读：点一个级别，直接打开还没读过的下一篇',
   'Reading: the ✓ button at the top of a passage lists the ones you’ve read': '阅读：短文顶部的 ✓ 按钮会列出你读过的短文',
+  'Reading: 600 new passages, 100 for each HSK range': '阅读：新增 600 篇短文，每个 HSK 级别各 100 篇',
+  'Many more HSK 5, 6 and 7–9 sentences, taken from the new passages': '新增大量 HSK 5、6 和 7–9 级句子，选自新的短文',
+  'Natural-voice audio for the new passages is added over the next two months': '新短文的真人风格语音会在接下来两个月内陆续加入',
 };
 
 export default zh;

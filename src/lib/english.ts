@@ -76,7 +76,9 @@ export function joinEnglish(tokens: string[]): string {
   let out = '';
   tokens.forEach((t, i) => {
     const prev = tokens[i - 1];
-    const noSpaceBefore = /^[,.!?;:%)]$/.test(t) || (t === '"' && (out.match(/"/g)?.length ?? 0) % 2 === 1);
+    // A plural possessive ("parents' care") keeps its apostrophe on the word.
+    const possessive = /^['’]$/.test(t) && /s$/i.test(prev ?? '');
+    const noSpaceBefore = possessive || /^[,.!?;:%)]$/.test(t) || (t === '"' && (out.match(/"/g)?.length ?? 0) % 2 === 1);
     const noSpaceAfterPrev = prev === '(' || (prev === '"' && (out.match(/"/g)?.length ?? 0) % 2 === 1);
     if (i > 0 && !noSpaceBefore && !noSpaceAfterPrev) out += ' ';
     out += t;

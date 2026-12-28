@@ -6,7 +6,7 @@ import { buildExtraPractice, buildFullDeck, buildSession, cardKey, fullDeckProgr
 import { termDifficulty } from './stats';
 import { mutate, vocabOf } from '../games/common';
 import { opsFor, project, tilesFor, wordsFor } from './learn';
-import { cleanEnglish, normalizeEnglish, tokenizeEnglish } from './english';
+import { cleanEnglish, joinEnglish, normalizeEnglish, tokenizeEnglish } from './english';
 import { DEFAULT_SETTINGS } from '../types';
 import { drawSentence } from './deck';
 import { glossOf, vocabFor } from './vocab';
@@ -32,7 +32,7 @@ describe('sessions', () => {
   });
 
   it('has the bundled levels', () => {
-    expect(content.sentences.length).toBe(970);
+    expect(content.sentences.length).toBe(1799);
     expect(levels).toEqual([13, 14, 15, 16, 17, 18, 19]);
   });
 
@@ -108,6 +108,7 @@ describe('English mode', () => {
 
   it('tokenizes words, contractions and numbers', () => {
     expect(tokenizeEnglish("Don't take the A380 at 3:30.")).toEqual(["Don't", 'take', 'the', 'A380', 'at', '3:30', '.']);
+    expect(joinEnglish(tokenizeEnglish("Their parents' care, the ancients' wisdom."))).toBe("Their parents' care, the ancients' wisdom.");
   });
 
   it('compares answers ignoring case, punctuation and contractions', () => {

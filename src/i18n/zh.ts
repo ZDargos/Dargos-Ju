@@ -833,6 +833,20 @@ const zh: Record<string, string> = {
   'Watch: swipe through Chinese Shorts with subtitles and pinyin; tap any word for its meaning': '看视频：刷中文短视频，带字幕和拼音；点任意词语查看释义',
   'Watch: new videos are added every few hours, and the feed learns what you like': '看视频：每隔几小时添加新视频，并会根据你的喜好推荐',
   'Reading: 100 new passages, 50 for HSK 1–2 and 50 for HSK 2–3': '阅读：新增 100 篇短文，HSK 1–2 和 HSK 2–3 各 50 篇',
+  'All read. Tap to pick one to read again.': '已全部读完。点一下选一篇再读。',
+  'Already read ({n})': '已读（{n}）',
+  'Next passage': '下一篇',
+  'Next:': '下一篇：',
+  'Not read yet ({n})': '未读（{n}）',
+  'Open now': '正在阅读',
+  'Passages at this level, {n} read': '本级短文，已读 {n} 篇',
+  'Tap a level to open the next passage you haven’t read.': '点一个级别，直接打开你还没读过的下一篇短文。',
+  'You haven’t finished any passages at this level yet.': '这个级别你还没有读完任何短文。',
+  'You’ve read every passage at this level.': '这个级别的短文你已经全部读完了。',
+  '{n} read': '已读 {n}',
+  '{range} passages': '{range} 短文',
+  'Reading: tap a level to go straight to the next passage you haven’t read': '阅读：点一个级别，直接打开还没读过的下一篇',
+  'Reading: the ✓ button at the top of a passage lists the ones you’ve read': '阅读：短文顶部的 ✓ 按钮会列出你读过的短文',
 };
 
 export default zh;
